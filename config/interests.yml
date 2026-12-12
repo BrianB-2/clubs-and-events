@@ -1,0 +1,59 @@
+# Interests decide which events show under "Suggested for you" and which category buttons appear.
+# Every event is checked against every category's keywords (title, description and the source's own
+# categories, ignoring capitals, whole words only). An event can match several categories.
+#
+# mine: true   = shown under "Suggested for you" (the starting view)
+# mine: false  = still a category button anyone can pick, just not suggested by default
+#
+# To add an interest: copy a block, change name and keywords, Commit. The page updates within minutes.
+
+categories:
+  - name: Cycling
+    mine: true
+    keywords: [cycling, bike, bicycle, cyclist, gravel ride, fat bike, bike swap]
+  - name: Tennis
+    mine: true
+    keywords: [tennis]
+  - name: Pickleball
+    mine: true
+    keywords: [pickleball]
+  - name: Board games
+    mine: true
+    keywords: [board game, boardgame, game night, games night, tabletop, catan, warhammer, magic the gathering, magic commander, pokemon tcg, lorcana, card game, x-wing, games & play, grown-up games, cribbage, chess]
+  - name: D&D and role-playing
+    mine: true
+    keywords: ["d&d", "dungeons & dragons", "dungeons and dragons", role-playing, roleplaying, rpg, pathfinder, adventurers league]
+  - name: Hiking and outdoors
+    mine: true
+    keywords: [hike, hiking, walk, snowshoe, trail, nature, outdoor, outdoors, skating, skate, cross-country ski]
+  - name: Meet and greet
+    mine: true
+    keywords: [social, meet and greet, meet-and-greet, mixer, newcomer, coffee, conversation, community, networking, meetup]
+  - name: Festivals and one-of-a-kind
+    mine: true
+    keywords: [festival, fest, lights, light display, parade, fireworks, new year, carnival, rodeo, stampede, chinook blast, market, christmas]
+  - name: Music
+    mine: false
+    keywords: [concert, music, symphony, orchestra, jazz, folk, band, choir, live music, dj]
+  - name: Arts and theatre
+    mine: false
+    keywords: [theatre, theater, play, comedy, improv, dance, ballet, opera, art, gallery, exhibition, film, cinema]
+  - name: Food and drink
+    mine: false
+    keywords: [food, drink, beer, wine, brunch, breakfast, dinner, tasting, chocolate, cooking, dining]
+  - name: Sports to watch
+    mine: false
+    keywords: [flames, wranglers, roughnecks, stampeders, cavalry, hitmen, surge, game vs, hockey, football, soccer, basketball, lacrosse]
+  - name: Fitness and recreation
+    mine: false
+    keywords: [fitness, yoga, swim, swimming, running, fun run, race, marathon, skating lesson]
+  - name: Learning and talks
+    mine: false
+    keywords: [workshop, class, lecture, talk, course, seminar, library, lesson]
+  - name: Family and kids
+    mine: false
+    keywords: [kids, children, child, family, youth, toddler, preschool, story time, storytelling, puppet, little ones, baby, teen]
+
+# Events matching these words are left out of "Suggested for you" even when they match an interest
+# (they stay visible under "Everything" and under their category button).
+not_suggested: [kids, children, toddler, preschool, story time, puppet, little ones, baby, youth, teen, family resource]

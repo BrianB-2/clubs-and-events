@@ -1,0 +1,7 @@
+# Page settings.
+title: Clubs and events
+default_city: Calgary
+days_ahead: 180          # how far ahead the nightly update looks for events
+timezone: America/Edmonton
+# A repeating event (same name, same source) with this many dates or more becomes one "Regular" entry.
+repeat_threshold: 3

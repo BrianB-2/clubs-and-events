@@ -1,0 +1,68 @@
+# Where events come from. The nightly update reads every source marked enabled: true.
+#
+# To add a source: copy a block, give it a new id (lowercase, no spaces), set enabled: true, Commit.
+# To pause a source: set enabled: false. Its events disappear at the next update.
+#
+# type tells the updater how to read it:
+#   calgary-open-data  City of Calgary open data events (Socrata JSON)
+#   events-calendar    WordPress sites using "The Events Calendar" (address ends /wp-json/tribe/events/v1/events)
+#   ical               Any public calendar file (.ics), including public Google Calendars
+#   web-page           A page whose HTML includes schema.org Event markup
+#   ticketmaster       Ticketmaster Discovery API. Needs a free key stored as the repository secret
+#                      TICKETMASTER_KEY (Settings > Secrets and variables > Actions). Never paste the key here.
+#
+# tags: categories every event from this source gets, on top of the keyword matches in interests.yml.
+# terms: where the source's terms of use or robots rules were checked, and when.
+
+sources:
+  - id: calgary-city
+    name: City of Calgary events
+    city: Calgary
+    type: calgary-open-data
+    url: https://data.calgary.ca/resource/n625-9k5x.json
+    home: https://data.calgary.ca/d/n625-9k5x
+    tags: []
+    terms: "Open data, 'free to use, re-use and redistribute' (calgary.ca/research/open-data/getting-started.html); robots.txt allows. Checked 2026-12-12."
+    enabled: true
+
+  - id: heritage-park
+    name: Heritage Park
+    city: Calgary
+    type: events-calendar
+    url: https://heritagepark.ca/wp-json/tribe/events/v1/events
+    home: https://heritagepark.ca/events/
+    tags: [Unique and local]
+    terms: "Public events API published by the site; robots.txt allows all. Checked 2026-12-12."
+    enabled: true
+
+  - id: yw-calgary
+    name: YW Calgary
+    city: Calgary
+    type: events-calendar
+    url: https://www.ywcalgary.ca/wp-json/tribe/events/v1/events
+    home: https://www.ywcalgary.ca/
+    tags: []
+    terms: "Public events API linked from the site; robots.txt allows all. Checked 2026-12-12."
+    enabled: true
+
+  - id: sentry-box
+    name: The Sentry Box (games store)
+    city: Calgary
+    type: ical
+    url: https://calendar.google.com/calendar/ical/sentryboxevents%40gmail.com/public/basic.ics
+    home: https://www.sentrybox.com/events
+    location: The Sentry Box, 1835 10 Ave SW, Calgary
+    tags: [Board games]
+    terms: "Public Google Calendar embedded on sentrybox.com/events; robots.txt allows. Checked 2026-12-12."
+    enabled: true
+
+  - id: ticketmaster-calgary
+    name: Ticketmaster (concerts, sports, theatre)
+    city: Calgary
+    type: ticketmaster
+    url: https://app.ticketmaster.com/discovery/v2/events.json
+    home: https://www.ticketmaster.ca/
+    params: {city: Calgary, countryCode: CA}
+    tags: []
+    terms: "Needs a free Ticketmaster developer key (developer.ticketmaster.com). Skipped until the key is added as a repository secret."
+    enabled: true

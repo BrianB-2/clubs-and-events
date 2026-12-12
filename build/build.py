@@ -1,0 +1,259 @@
+"""Build the page: merge hand-picked data with the nightly feeds, sort events into interest
+categories, drop past events, and write site/index.html.
+
+Usage: python build/build.py [output_dir]   (default: site/_out)
+Fails loudly (non-zero exit) on bad data, so a broken edit never replaces the live page.
+"""
+import datetime as dt
+import glob
+import hashlib
+import json
+import os
+import re
+import sys
+from zoneinfo import ZoneInfo
+
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "site", "_out")
+REPO = os.environ.get("GITHUB_REPOSITORY", "BrianB-2/clubs-and-events")
+
+load = lambda p: yaml.safe_load(open(os.path.join(ROOT, p)))
+SETTINGS = load("config/settings.yml")
+TZ = ZoneInfo(SETTINGS.get("timezone", "America/Edmonton"))
+NOW = dt.datetime.now(TZ)
+TODAY = NOW.date()
+REPEAT = int(SETTINGS.get("repeat_threshold", 3))
+MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+errors = []
+
+
+def check(cond, msg):
+    if not cond:
+        errors.append(msg)
+
+
+def iso(s):
+    return dt.date.fromisoformat(str(s)[:10])
+
+
+def nice_day(s, year=False):
+    d = iso(s)
+    return f"{DOW[d.weekday()]} {MN[d.month - 1]} {d.day}" + (f", {d.year}" if year else "")
+
+
+def clock(s):
+    if "T" not in s:
+        return ""
+    h, m = map(int, s[11:16].split(":"))
+    mer = "a.m." if h < 12 else "p.m."
+    h = h % 12 or 12
+    return f"{h}:{m:02d} {mer}" if m else f"{h} {mer}"
+
+
+def time_range(a, b):
+    ta, tb = clock(a), clock(b) if b and b[:10] == a[:10] else ""
+    if ta and tb:
+        if ta[-4:] == tb[-4:]:
+            ta = ta[:-5]
+        return f"{ta} to {tb}"
+    return ta
+
+
+def cost_band(cost):
+    c = (cost or "").lower()
+    if not c.strip():
+        return "Not published"
+    nums = [float(x.replace(",", "")) for x in re.findall(r"\$\s*(\d[\d,]*(?:\.\d+)?)", c)]
+    if nums:
+        lo = min(nums)
+        return "Free" if lo == 0 else "Under $50" if lo < 50 else "$50 and up"
+    if re.search(r"\bfree\b", c):
+        return "Free"
+    return "Varies"
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
+
+
+def short_hash(*parts):
+    return hashlib.sha1("|".join(parts).encode()).hexdigest()[:8]
+
+
+# ------------------------------------------------------------------ interests
+INT = load("config/interests.yml")
+CATS = INT["categories"]
+check(isinstance(CATS, list) and CATS, "interests.yml: categories list is missing")
+for c in CATS:
+    check(c.get("name") and isinstance(c.get("keywords"), list), f"interests.yml: category needs name and keywords: {c}")
+    c["_re"] = [(k, re.compile(r"(?<![\w])" + re.escape(str(k).lower()) + r"(?![\w])")) for k in c.get("keywords", [])]
+MINE = [c["name"] for c in CATS if c.get("mine")]
+NOT_SUG = [re.compile(r"(?<![\w])" + re.escape(str(k).lower()) + r"(?![\w])") for k in INT.get("not_suggested", [])]
+LEGACY = {"Festival": "Festivals and one-of-a-kind", "Unique": "Festivals and one-of-a-kind", "Outdoors": "Hiking and outdoors",
+          "Hiking & walking": "Hiking and outdoors", "Arts": "Arts and theatre", "Film": "Arts and theatre",
+          "Comedy": "Arts and theatre", "Food & drink": "Food and drink", "Social": "Meet and greet", "Music": "Music",
+          "Sports": "Sports to watch", "Games": "Board games", "Cycling": "Cycling", "Science": "Learning and talks",
+          "Pop culture": "Festivals and one-of-a-kind"}
+CAT_NAMES = {c["name"] for c in CATS}
+
+
+def classify(text, extra=()):
+    """Return (categories, first matching keyword per category)."""
+    t = text.lower()
+    cats, hits = [], {}
+    for c in CATS:
+        for k, rx in c["_re"]:
+            if rx.search(t):
+                cats.append(c["name"])
+                hits[c["name"]] = str(k)
+                break
+    for x in extra:
+        x = LEGACY.get(x, x)
+        if x in CAT_NAMES and x not in cats:
+            cats.append(x)
+    return cats, hits
+
+
+def why_text(cats, hits, base):
+    mine = [c for c in cats if c in MINE]
+    if mine:
+        parts = [f"{c} (“{hits[c]}”)" if c in hits else c for c in mine]
+        return f"Matches your interests: {', '.join(parts)}."
+    if cats:
+        return f"Not one of your suggested interests. Listed under {', '.join(cats)}; {base}"
+    return f"Doesn't match any interest category yet; {base}"
+
+
+# ------------------------------------------------------------------ clubs
+CLUBS = load("data/clubs.yml")
+ids = [c.get("id") for c in CLUBS]
+check(len(ids) == len(set(ids)), "clubs.yml: two clubs share an id")
+for c in CLUBS:
+    for k in ("id", "city", "activity", "name", "url", "checked"):
+        check(c.get(k), f"clubs.yml: {c.get('id', '?')} is missing {k}")
+    check(str(c.get("url", "")).startswith("http"), f"clubs.yml: {c.get('id')} url must start with http")
+    check(c.get("tier") in {"T1", "T2", "T3"}, f"clubs.yml: {c.get('id')} tier must be T1, T2 or T3")
+    if c.get("tier") == "T3":
+        check(c.get("risk"), f"clubs.yml: {c.get('id')} is a community listing and needs a risk note")
+    c["checked"] = str(c.get("checked"))
+    for k in ("cost", "act_by", "signup_date", "flags", "risk", "season_note", "rules", "schedule", "level", "fit", "kind"):
+        c[k] = "" if c.get(k) is None else str(c[k])
+CHECKED = max(c["checked"] for c in CLUBS)
+
+# ------------------------------------------------------------------ events: hand-picked
+EVENTS = []
+for e in load("data/curated-events.yml"):
+    for k in ("id", "city", "name", "url", "checked", "when"):
+        check(e.get(k), f"curated-events.yml: {e.get('id', '?')} is missing {k}")
+    s, en = str(e.get("start") or ""), str(e.get("end") or "")
+    if s:
+        try:
+            iso(s)
+            en and iso(en)
+        except ValueError:
+            errors.append(f"curated-events.yml: {e['id']} has a date that is not YYYY-MM-DD")
+            continue
+    if (en or s) and iso(en or s) < TODAY:
+        continue  # past
+    text = " ".join([e["name"], e.get("why", ""), e.get("when", ""), e.get("cost_note", "")])
+    cats, hits = classify(text, e.get("tags", []))
+    kind = {"Recurring": "Regular", "One-off": "One-time"}.get(e.get("kind"), e.get("kind", "One-time"))
+    EVENTS.append(dict(
+        id=e["id"], city=e["city"], name=e["name"], kind=kind, start=s, end=en, time="", when=e["when"],
+        date_status=e.get("date_status", "Confirmed"), cost=e.get("cost") or "", cost_band=cost_band(e.get("cost")) if e.get("cost") else (e.get("cost_band") or "Not published"),
+        cost_note=e.get("cost_note") or "", location=e.get("location") or "", url=e["url"], src=e.get("src", ""),
+        source="hand-picked", auto=False, checked=str(e["checked"]), risk=e.get("risk") or "", tier=e.get("tier", "T1"),
+        cats=cats, why=(e.get("why") or "").strip() + " " + why_text(cats, hits, "hand-picked as a notable city event."),
+        desc="", dates=[]))
+
+# ------------------------------------------------------------------ events: nightly feeds
+SOURCES = {s["id"]: s for s in load("config/sources.yml").get("sources", [])}
+STATUS = json.load(open(os.path.join(ROOT, "data", "status.json"))) if os.path.exists(os.path.join(ROOT, "data", "status.json")) else {}
+seen = {(re.sub(r"\W+", "", e["name"].lower()), e["start"][:10]) for e in EVENTS}
+for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
+    feed = json.load(open(path))
+    src = SOURCES.get(feed["source"])
+    if not src or not src.get("enabled"):
+        continue
+    occs = [o for o in feed["events"] if iso(o["end"] or o["start"]) >= TODAY and o["title"]]
+    groups = {}
+    for o in sorted(occs, key=lambda o: o["start"]):
+        groups.setdefault(re.sub(r"\W+", " ", o["title"].lower()).strip(), []).append(o)
+    for key, grp in groups.items():
+        series = len(grp) >= REPEAT
+        items = [grp] if series else [[o] for o in grp]
+        for g in items:
+            o = g[0]
+            k = (re.sub(r"\W+", "", o["title"].lower()), o["start"][:10])
+            if k in seen:
+                continue
+            seen.add(k)
+            text = " ".join([o["title"], o["desc"], " ".join(o.get("cats", [])), o["location"]])
+            cats, hits = classify(text, src.get("tags") or [])
+            if series:
+                days = [x["start"] for x in g]
+                more = len(days) - 4
+                when = f"Next: {nice_day(days[0])}" + (f", {time_range(days[0], g[0]['end'])}" if clock(days[0]) else "")
+                when += "; then " + ", ".join(nice_day(d) for d in days[1:4]) + (f" and {more} more dates to {nice_day(days[-1])}" if more > 0 else "")
+                start, end, kind = days[0][:10], days[-1][:10], "Regular"
+                eid = f"{feed['source']}-{slug(o['title'])}-{short_hash(key)}"
+            else:
+                start, end, kind = o["start"][:10], (o["end"][:10] if o["end"] and o["end"][:10] != o["start"][:10] else ""), "One-time"
+                when = nice_day(o["start"], True) + (f", {time_range(o['start'], o['end'])}" if clock(o["start"]) else "")
+                if end:
+                    when = f"{nice_day(o['start'], True)} to {nice_day(o['end'], True)}"
+                eid = f"{feed['source']}-{short_hash(o['uid'], o['start'])}"
+            cost = o.get("cost") or ""
+            EVENTS.append(dict(
+                id=eid, city=src.get("city", ""), name=o["title"], kind=kind, start=start, end=end if kind == "One-time" else end,
+                time=time_range(o["start"], o["end"]), when=when, date_status="Confirmed", cost=cost, cost_band=cost_band(cost),
+                cost_note="", location=o["location"] or src.get("location", ""), url=o["url"] or src.get("home", ""),
+                src=src.get("name", feed["source"]), source=feed["source"], auto=True, checked=feed["fetched"][:10],
+                risk="", tier="T1", cats=cats, why=why_text(cats, hits, f"it is on {src.get('name')}'s own calendar."),
+                desc=o["desc"], dates=[x["start"] for x in g[:12]] if series else []))
+
+eids = [e["id"] for e in EVENTS]
+dupes = {x for x in eids if eids.count(x) > 1}
+for e in EVENTS:  # make ids unique if two feed items collide
+    if e["id"] in dupes:
+        e["id"] += "-" + short_hash(e["start"], e["name"])
+
+for e in EVENTS:
+    t = " ".join([e["name"], e.get("desc", "")]).lower()
+    e["sug"] = any(c in MINE for c in e["cats"]) and not any(rx.search(t) for rx in NOT_SUG)
+
+if errors:
+    print("BUILD STOPPED. Fix these and commit again:\n- " + "\n- ".join(errors))
+    sys.exit(1)
+
+# ------------------------------------------------------------------ status for the page
+src_rows = []
+for sid, s in SOURCES.items():
+    st = STATUS.get(sid, {})
+    live = sum(1 for e in EVENTS if e["source"] == sid)
+    src_rows.append(dict(id=sid, name=s.get("name", sid), city=s.get("city", ""), home=s.get("home", ""),
+                         enabled=bool(s.get("enabled")), state=st.get("state", "new"), last_success=st.get("last_success", ""),
+                         note=st.get("note", ""), shown=live))
+src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons", city="", home="", enabled=True, state="manual",
+                     last_success="", note="", shown=sum(1 for e in EVENTS if e["source"] == "hand-picked")))
+META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
+            cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],
+            not_suggested=[str(x) for x in INT.get("not_suggested", [])], sources=src_rows,
+            days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=SETTINGS.get("default_city", "Calgary"))
+
+os.makedirs(OUT, exist_ok=True)
+js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+tpl = open(os.path.join(ROOT, "site", "template.html")).read()
+for k, v in {"__DATA__": js(CLUBS), "__EVENTS__": js(EVENTS), "__META__": js(META), "__CHECKED__": CHECKED}.items():
+    check(k in tpl, f"template.html is missing {k}")
+    tpl = tpl.replace(k, v)
+open(os.path.join(OUT, "index.html"), "w").write(tpl)
+open(os.path.join(OUT, ".nojekyll"), "w").write("")
+n_auto = sum(e["auto"] for e in EVENTS)
+print(f"Built {OUT}/index.html: {len(CLUBS)} clubs, {len(EVENTS)} events ({n_auto} from feeds, "
+      f"{len(EVENTS) - n_auto} hand-picked), {sum(e['sug'] for e in EVENTS)} suggested.")
+for r in src_rows:
+    print(f"  {r['state']:<11} {r['shown']:>4} shown  {r['name']}  {r['note']}")
