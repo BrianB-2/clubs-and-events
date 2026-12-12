@@ -100,13 +100,16 @@ LEGACY = {"Festival": "Festivals and one-of-a-kind", "Unique": "Festivals and on
 CAT_NAMES = {c["name"] for c in CATS}
 
 
-def classify(text, extra=()):
-    """Return (categories, first matching keyword per category)."""
-    t = text.lower()
+def classify(text, extra=(), desc=""):
+    """Return (categories, first matching keyword per category).
+    Single words match the title and the source's own categories; phrases (two or more words)
+    also match the description. This keeps stray words in long descriptions from mis-sorting events."""
+    t, d = text.lower(), desc.lower()
     cats, hits = [], {}
     for c in CATS:
         for k, rx in c["_re"]:
-            if rx.search(t):
+            phrase = bool(re.search(r"[\s&]", str(k)))
+            if rx.search(t) or (phrase and rx.search(d)):
                 cats.append(c["name"])
                 hits[c["name"]] = str(k)
                 break
@@ -178,7 +181,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
     src = SOURCES.get(feed["source"])
     if not src or not src.get("enabled"):
         continue
-    occs = [o for o in feed["events"] if iso(o["end"] or o["start"]) >= TODAY and o["title"]]
+    skip = [re.compile(r"(?<![\w-])" + re.escape(str(w).lower()) + r"(?![\w-])") for w in src.get("skip_words") or []]
+    occs = [o for o in feed["events"] if iso(o["end"] or o["start"]) >= TODAY and o["title"]
+            and not o["title"].upper().startswith(("CANCELLED", "CANCELED")) and not any(rx.search(o["title"].lower()) for rx in skip)]
     groups = {}
     for o in sorted(occs, key=lambda o: o["start"]):
         groups.setdefault(re.sub(r"\W+", " ", o["title"].lower()).strip(), []).append(o)
@@ -191,8 +196,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
             if k in seen:
                 continue
             seen.add(k)
-            text = " ".join([o["title"], o["desc"], " ".join(o.get("cats", [])), o["location"]])
-            cats, hits = classify(text, src.get("tags") or [])
+            text = " ".join([o["title"], " ".join(o.get("cats", []))])
+            cats, hits = classify(text, src.get("tags") or [], o["desc"])
             if series:
                 days = [x["start"] for x in g]
                 more = len(days) - 4
@@ -222,7 +227,7 @@ for e in EVENTS:  # make ids unique if two feed items collide
         e["id"] += "-" + short_hash(e["start"], e["name"])
 
 for e in EVENTS:
-    t = " ".join([e["name"], e.get("desc", "")]).lower()
+    t = e["name"].lower()
     e["sug"] = any(c in MINE for c in e["cats"]) and not any(rx.search(t) for rx in NOT_SUG)
 
 if errors:

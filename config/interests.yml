@@ -1,6 +1,7 @@
 # Interests decide which events show under "Suggested for you" and which category buttons appear.
-# Every event is checked against every category's keywords (title, description and the source's own
-# categories, ignoring capitals, whole words only). An event can match several categories.
+# Every event is checked against every category's keywords, ignoring capitals, whole words only.
+# Single words are checked in the title and the source's own categories; phrases of two or more words
+# are also checked in the description. An event can match several categories.
 #
 # mine: true   = shown under "Suggested for you" (the starting view)
 # mine: false  = still a category button anyone can pick, just not suggested by default
@@ -28,7 +29,7 @@ categories:
     keywords: [hike, hiking, walk, snowshoe, trail, nature, outdoor, outdoors, skating, skate, cross-country ski]
   - name: Meet and greet
     mine: true
-    keywords: [social, meet and greet, meet-and-greet, mixer, newcomer, coffee, conversation, community, networking, meetup]
+    keywords: [social night, social hour, social event, socials, singles, mingle, meet and greet, meet-and-greet, mixer, newcomer, newcomers, coffee, conversation, community, networking, meetup]
   - name: Festivals and one-of-a-kind
     mine: true
     keywords: [festival, fest, lights, light display, parade, fireworks, new year, carnival, rodeo, stampede, chinook blast, market, christmas]
@@ -54,6 +55,6 @@ categories:
     mine: false
     keywords: [kids, children, child, family, youth, toddler, preschool, story time, storytelling, puppet, little ones, baby, teen]
 
-# Events matching these words are left out of "Suggested for you" even when they match an interest
+# Events with these words in the title are left out of "Suggested for you" even when they match an interest
 # (they stay visible under "Everything" and under their category button).
-not_suggested: [kids, children, toddler, preschool, story time, puppet, little ones, baby, youth, teen, family resource]
+not_suggested: [kids, children, child, "child's", parent, parents, toddler, preschool, story time, puppet, little ones, baby, playtime, youth, teen, teens, family resource]

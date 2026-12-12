@@ -12,6 +12,7 @@
 #                      TICKETMASTER_KEY (Settings > Secrets and variables > Actions). Never paste the key here.
 #
 # tags: categories every event from this source gets, on top of the keyword matches in interests.yml.
+# skip_words: events whose title contains any of these words are left out (for example staff-only meetings).
 # terms: where the source's terms of use or robots rules were checked, and when.
 
 sources:
@@ -52,6 +53,8 @@ sources:
     url: https://events.ucalgary.ca/live/ical/events
     home: https://events.ucalgary.ca/
     tags: [Learning and talks]
+    # Most of this calendar is for students and staff; these words remove those listings.
+    skip_words: [rounds, demo, seminar, colloquium, thesis, defense, defence, exam, exams, "pass:", lab, labs, faculty, staff, resident, residents, promotion, sabbatical, advising, advisor, closure, closed, deadline, deadlines, teaching, instruction, instructors, copyright, zoom, peer support, convocation, grad students, graduate students, undergraduate, students, student, prayers, orientation, info session, information session, research update, journal club, grand rounds, webinar, office hours, registration, alumni career, career, ethics, postdoc, tutorial, review session, dissertation, symposium, mentorship, onboarding]
     terms: "LiveWhale public calendar feed for events.ucalgary.ca; robots.txt allows. Checked 2026-12-12."
     enabled: true
 

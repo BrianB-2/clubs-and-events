@@ -570,7 +570,7 @@ const on=onNow(d);const ue=on&&d.end?d.end.split('-').map(Number):null;
 const cal=on?`<div class="cal rep" aria-hidden="true"><b>Until</b><span class="nx">${ue?`${MN[ue[1]-1]} ${ue[2]}`:'Today'}</span></div>`:nd?`<div class="cal${rp?' rep':''}" aria-hidden="true"><b>${rp?'Next':MN[m-1]}</b><span${rp?' class="nx"':''}>${rp?`${MN[m-1]} ${dd}`:dd}</span></div>`:`<div class="cal on" aria-hidden="true"><b>Regular</b><span>Ongoing</span></div>`;
 return `<li class="it${p?' past':''}${ehidden.has(d.id)?' gone':''}" data-id="${esc(d.id)}">${cal}
 <div class="nm">${pick('e',d.id,d.name)}${rp?'<span class="tag">Repeats</span>':''}${p?'<span class="tag">Past</span>':''}${ehidden.has(d.id)?'<span class="tag">Hidden</span>':''}
-<div class="su"><span class="clip">${esc(d.when.replace(/\.+$/,''))}${DS[d.date_status]?`. ${esc(DS[d.date_status])}.`:''}</span></div>
+<div class="su"><span class="clip">${esc(d.when.replace(/(?<![ap]\.m)\.+$/,''))}${DS[d.date_status]?`. ${esc(DS[d.date_status])}.`:''}</span></div>
 <span class="kick fr">${esc(d.src)}</span></div>
 ${cell('Where',d.location?esc(d.location):notListed)}
 ${cell('Cost',d.cost?esc(d.cost):notListed)}
