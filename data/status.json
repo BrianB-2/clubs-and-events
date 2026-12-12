@@ -4,9 +4,9 @@
   "city": "Calgary",
   "home": "https://data.calgary.ca/d/n625-9k5x",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:15-06:00",
+  "last_success": "2026-12-12T08:18-06:00",
   "count": 22,
   "note": ""
  },
@@ -15,9 +15,9 @@
   "city": "Calgary",
   "home": "https://heritagepark.ca/events/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:15-06:00",
+  "last_success": "2026-12-12T08:18-06:00",
   "count": 55,
   "note": ""
  },
@@ -26,9 +26,9 @@
   "city": "Calgary",
   "home": "https://www.ywcalgary.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:15-06:00",
+  "last_success": "2026-12-12T08:18-06:00",
   "count": 47,
   "note": ""
  },
@@ -46,7 +46,7 @@
   "city": "Calgary",
   "home": "https://www.ticketmaster.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "not-set-up",
   "note": "No key added yet",
   "count": 0
@@ -56,10 +56,10 @@
   "city": "Calgary",
   "home": "https://events.ucalgary.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "ok",
   "note": "",
-  "last_success": "2026-12-12T08:15-06:00",
+  "last_success": "2026-12-12T08:18-06:00",
   "count": 796
  },
  "nature-calgary": {
@@ -67,9 +67,9 @@
   "city": "Calgary",
   "home": "https://naturecalgary.com/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:15-06:00",
+  "last_attempt": "2026-12-12T08:18-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:15-06:00",
+  "last_success": "2026-12-12T08:18-06:00",
   "count": 1,
   "note": ""
  }
