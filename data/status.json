@@ -4,9 +4,9 @@
   "city": "Calgary",
   "home": "https://data.calgary.ca/d/n625-9k5x",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:06-06:00",
+  "last_attempt": "2026-12-12T08:08-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:06-06:00",
+  "last_success": "2026-12-12T08:08-06:00",
   "count": 22,
   "note": ""
  },
@@ -15,9 +15,9 @@
   "city": "Calgary",
   "home": "https://heritagepark.ca/events/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:06-06:00",
+  "last_attempt": "2026-12-12T08:08-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:06-06:00",
+  "last_success": "2026-12-12T08:08-06:00",
   "count": 55,
   "note": ""
  },
@@ -26,9 +26,9 @@
   "city": "Calgary",
   "home": "https://www.ywcalgary.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:06-06:00",
+  "last_attempt": "2026-12-12T08:08-06:00",
   "state": "ok",
-  "last_success": "2026-12-12T08:06-06:00",
+  "last_success": "2026-12-12T08:08-06:00",
   "count": 47,
   "note": ""
  },
@@ -36,17 +36,17 @@
   "name": "The Sentry Box (games store)",
   "city": "Calgary",
   "home": "https://www.sentrybox.com/events",
-  "enabled": true,
+  "enabled": false,
   "last_attempt": "2026-12-12T08:06-06:00",
-  "state": "failed",
-  "note": "RuntimeError: robots.txt does not allow this address"
+  "state": "paused",
+  "note": "Turned off in sources.yml"
  },
  "ticketmaster-calgary": {
   "name": "Ticketmaster (concerts, sports, theatre)",
   "city": "Calgary",
   "home": "https://www.ticketmaster.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-12T08:06-06:00",
+  "last_attempt": "2026-12-12T08:08-06:00",
   "state": "not-set-up",
   "note": "No key added yet",
   "count": 0
