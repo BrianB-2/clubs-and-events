@@ -1,0 +1,747 @@
+# Hand-picked events (festivals, seasons, one-offs) checked on the organizer's site.
+# Events found automatically each night are NOT here; they come from config/sources.yml.
+# Past events hide themselves; delete them here whenever convenient.
+# Dates: YYYY-MM-DD. date_status: Confirmed | Dates TBC | Year not stated | Schedule not published
+- id: zoolights
+  city: Calgary
+  name: ZOOLIGHTS (30th year)
+  kind: Seasonal
+  tags:
+  - Festival
+  - Outdoors
+  start: '2026-11-13'
+  end: '2027-01-03'
+  when: "Nightly Nov 13, 2026 to Jan 3, 2027, 5:30 to 9:30 pm, last entry 9 pm. Closed Dec 25."
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Price not shown on the event page. Page says prices may change daily and buying earlier generally costs less.
+  location: Wilder Institute/Calgary Zoo, 210 St. George's Dr NE
+  tier: T1
+  why: Calgary's long-running light festival; ends Jan 3, 2027.
+  src: Calgary Zoo, ZOOLIGHTS
+  url: "https://www.calgaryzoo.com/events/zoolights"
+  checked: '2026-12-11'
+  risk: ""
+- id: hprodeo
+  city: Calgary
+  name: High Performance Rodeo
+  kind: Festival
+  tags:
+  - Arts
+  - Unique
+  start: '2027-01-13'
+  end: '2027-02-06'
+  when: Jan 15 to Feb 6, 2027 per the festival page; its week-one listings start Jan 13.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Page says tickets are on sale; prices are per show and not listed on the overview page.
+  location: Venues across Calgary (rooms, theatres and unexpected spaces)
+  tier: T1
+  why: Calgary's international festival of experimental theatre, music and performance; unusual one-off shows.
+  src: One Yellow Rabbit, HPRodeo 2027
+  url: "https://www.oyr.org/hprodeo/2027"
+  checked: '2026-12-11'
+  risk: ""
+- id: hotchoc
+  city: Calgary
+  name: YYC Hot Chocolate Fest
+  kind: Festival
+  tags:
+  - Food & drink
+  - Social
+  start: '2027-02-01'
+  end: '2027-02-28'
+  when: All of February 2027 (Feb 1 to 28).
+  date_status: Confirmed
+  cost: Price of each drink, set by the cafe
+  cost_band: Varies
+  cost_note: $1 to $3 from each cup goes to Calgary Meals on Wheels.
+  location: Participating cafes and restaurants across the city
+  tier: T2
+  why: Easy self-guided crawl; works solo or as a meetup idea.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-11'
+  risk: ""
+- id: blockheater
+  city: Calgary
+  name: Block Heater (Calgary Folk Music Festival winter edition)
+  kind: Festival
+  tags:
+  - Music
+  - Festival
+  start: '2027-02-04'
+  end: '2027-02-06'
+  when: "Thu Feb 4, 7:30 pm to Sat Feb 6, 2027, 11 pm."
+  date_status: Confirmed
+  cost: $35.95 to $168.14
+  cost_band: Under $50
+  cost_note: Range across single-night, Saturday afternoon/evening and weekend passes. No refunds. Youth, student and senior discounts; 12 and under free.
+  location: The Confluence (where the Bow and Elbow rivers meet)
+  tier: T1
+  why: Small winter music festival from the Folk Fest team.
+  src: Calgary Folk Fest, Block Heater info; Showpass ticket page
+  url: "https://calgaryfolkfest.com/block-heater/info"
+  checked: '2026-12-11'
+  risk: ""
+- id: chinookblast
+  city: Calgary
+  name: Chinook Blast
+  kind: Festival
+  tags:
+  - Festival
+  - Outdoors
+  - Free
+  start: '2027-02-01'
+  end: '2027-02-28'
+  when: February 2027, exact dates not yet announced. The 2026 edition ran Jan 30 to Feb 16 over three weekends.
+  date_status: Dates TBC
+  cost: Free (2026 edition)
+  cost_band: Free
+  cost_note: 2026 was billed as all free; 2027 pricing not yet published.
+  location: Eau Claire Plaza, 101 Barclay Parade SW (2026 hub)
+  tier: T2
+  why: "Downtown winter festival: lights, outdoor stages, markets."
+  src: Visit Calgary (2027 TBC); City of Calgary newsroom, Dec 11, 2025 (2026 details)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-11'
+  risk: ""
+- id: cuff
+  city: Calgary
+  name: Calgary Underground Film Festival (24th)
+  kind: Festival
+  tags:
+  - Film
+  - Unique
+  start: '2027-04-15'
+  end: '2027-04-25'
+  when: Apr 15 to 25, 2027.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Ticket prices not yet published.
+  location: Venues announced closer to the festival
+  tier: T1
+  why: Offbeat genre, comedy and documentary films; strong social crowd.
+  src: CUFF, call for submissions page
+  url: "https://www.calgaryundergroundfilm.org/call-for-submission/"
+  checked: '2026-12-11'
+  risk: ""
+- id: expo
+  city: Calgary
+  name: Calgary Expo (comics and entertainment)
+  kind: Festival
+  tags:
+  - Games
+  - Pop culture
+  - Social
+  start: '2027-04-22'
+  end: '2027-04-25'
+  when: Apr 22 to 25, 2027.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Tickets on sale; prices not shown on the main page. Visit Calgary says tickets sell out fast.
+  location: Stampede Park
+  tier: T1
+  why: Largest pop-culture convention in the city; fits games and D&D interests.
+  src: Fan Expo HQ, Calgary Expo
+  url: "https://fanexpohq.com/CalgaryExpo/"
+  checked: '2026-12-11'
+  risk: ""
+- id: beerfest
+  city: Calgary
+  name: Calgary International Beerfest
+  kind: Festival
+  tags:
+  - Food & drink
+  - Social
+  start: '2027-05-07'
+  end: '2027-05-08'
+  when: "Fri May 7, 5:30 to 10 pm; Sat May 8, 12:30 to 4:30 pm and 6 to 10 pm, 2027."
+  date_status: Confirmed
+  cost: $29.99 GA admission; $89.99 GA package
+  cost_band: Under $50
+  cost_note: 18+, government ID required. Band uses the admission price.
+  location: BMO Centre, Stampede Park, 20 Roundup Way SE
+  tier: T1
+  why: Big social tasting event.
+  src: Alberta Beer Festivals, Calgary International Beerfest
+  url: "http://albertabeerfestivals.com/festivals/calgary-international-beerfest/"
+  checked: '2026-12-11'
+  risk: ""
+- id: funnyfest
+  city: Calgary
+  name: FunnyFest Comedy Festival
+  kind: Festival
+  tags:
+  - Comedy
+  - Social
+  start: '2027-05-28'
+  end: '2027-06-07'
+  when: May 28 to June 7; the source does not state the year.
+  date_status: Year not stated
+  cost: ""
+  cost_band: Not published
+  cost_note: No prices given.
+  location: Theatres, hotels and pubs around the city
+  tier: T2
+  why: Early-summer comedy festival, if the dates are for 2027.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-11'
+  risk: ""
+- id: parkrun
+  city: Calgary
+  name: Nose Hill parkrun (5 km run or walk)
+  kind: Recurring
+  tags:
+  - Hiking & walking
+  - Social
+  - Free
+  start: ""
+  end: ""
+  when: "Every Saturday, 9:00 am."
+  date_status: Confirmed
+  cost: Free
+  cost_band: Free
+  cost_note: Register once before your first visit and bring a scannable barcode, or you get no time.
+  location: Nose Hill Park; coffee afterwards at Friends cafe, 104-45 Edenwold Dr NW
+  tier: T1
+  why: Free weekly social outing with a built-in coffee meetup. The Slow and Steady Hikers group lists it as a 'Leisurely ParkWalk' on Meetup.
+  src: parkrun Canada, Nose Hill
+  url: "https://www.parkrun.ca/nosehill/"
+  checked: '2026-12-11'
+  risk: ""
+- id: fallcon-fri
+  city: Calgary
+  name: Online Friday Night Board Games (FallCon group)
+  kind: Recurring
+  tags:
+  - Games
+  - Social
+  - Free
+  - Online
+  start: ""
+  end: ""
+  when: Weekly, Fridays 7 to 10 pm (time zone not stated; group is Calgary-based). Also monthly in-person game days at Heritage Co-op.
+  date_status: Confirmed
+  cost: Free (Discord and Board Game Arena)
+  cost_band: Free
+  cost_note: No event fee listed.
+  location: Online; in-person days at Heritage Co-op
+  tier: T3
+  why: Online, so you can meet Calgary gamers from anywhere.
+  src: Meetup, Calgary Board Gaming Events (fallcon365)
+  url: "https://www.meetup.com/fallcon365/join"
+  checked: '2026-12-11'
+  risk: Meetup page only (1 source). Schedules on Meetup change without notice and the time zone is not stated. Same group appears on the Clubs tab.
+- id: cpl-games
+  city: Calgary
+  name: Calgary Public Library Tabletop Game Cafe
+  kind: Recurring
+  tags:
+  - Games
+  - Social
+  start: ""
+  end: ""
+  when: Recurring adult program; dates, branches and times are on the library's event calendar, not the program page.
+  date_status: Schedule not published
+  cost: ""
+  cost_band: Not published
+  cost_note: Program page does not state a cost. Bring your own game or use the library's collection.
+  location: Calgary Public Library branches (see library calendar)
+  tier: T1
+  why: Low-key way to meet people over games; adults 18+.
+  src: Calgary Public Library, Tabletop Game Cafe
+  url: "https://calgarylibrary.ca/events-and-programs/programs/tabletop-game-cafe"
+  checked: '2026-12-11'
+  risk: ""
+- id: city-walks
+  city: Calgary
+  name: City of Calgary Community Nature Walks
+  kind: Recurring
+  tags:
+  - Hiking & walking
+  - Free
+  start: ""
+  end: ""
+  when: 90-minute guided walks; dates and parks are posted on the City event calendar (none listed on the page).
+  date_status: Schedule not published
+  cost: Free
+  cost_band: Free
+  cost_note: Register online through the City event calendar.
+  location: Neighbourhood green spaces (varies)
+  tier: T1
+  why: Free guided walks; a good way to learn the city's parks.
+  src: City of Calgary, Free nature activities (updated Dec 10, 2026)
+  url: "https://www.calgary.ca/parks-rec-programs/nature/free-nature-activities.html"
+  checked: '2026-12-11'
+  risk: ""
+- id: holidaywonder
+  city: Calgary
+  name: Holiday Wonder
+  kind: Seasonal
+  tags:
+  - Festival
+  - Unique
+  start: '2026-12-03'
+  end: '2026-12-31'
+  when: Dec 3 to 31, 2026. Hours vary by day; closed Dec 25, Dec 24 10 am to 4 pm, Dec 31 noon to 6 pm.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Tickets sold on the event site; price not shown in the page text.
+  location: BMO Centre, Stampede Park
+  tier: T1
+  why: Large indoor holiday lights festival; a warm option on cold nights.
+  src: Holiday Wonder
+  url: "https://holidaywonder.ca/"
+  checked: '2026-12-12'
+  risk: ""
+- id: enchanted
+  city: Calgary
+  name: Enchanted Festival at Spruce Meadows
+  kind: Seasonal
+  tags:
+  - Festival
+  - Outdoors
+  start: '2026-12-12'
+  end: '2026-12-23'
+  when: Nightly Dec 12 to 23, 2026, 5 to 9 pm. Dec 15 is sold out.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Price not shown in the page text; 20% off for groups of 4 or more.
+  location: Spruce Meadows, 18011 Spruce Meadows Way SW
+  tier: T1
+  why: Outdoor Christmas lights and attractions at the show-jumping grounds.
+  src: Spruce Meadows, Enchanted
+  url: "https://sprucemeadows.com/enchanted/"
+  checked: '2026-12-12'
+  risk: ""
+- id: lionslights
+  city: Calgary
+  name: Lions Festival of Lights
+  kind: Seasonal
+  tags:
+  - Outdoors
+  - Free
+  start: '2026-11-21'
+  end: '2027-01-08'
+  when: "Nightly Nov 21, 2026 to Jan 8, 2027, 5:30 pm to midnight."
+  date_status: Confirmed
+  cost: Free
+  cost_band: Free
+  cost_note: ""
+  location: Confederation Park Golf Course, 14 St NW
+  tier: T2
+  why: Free, long-running neighbourhood light display; easy evening walk.
+  src: Visit Calgary, Where to see Christmas lights (Oct 14, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/where-to-see-christmas-lights-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: nye
+  city: Calgary
+  name: New Year's Eve at Eau Claire and Prince's Island
+  kind: One-off
+  tags:
+  - Festival
+  - Music
+  - Social
+  - Free
+  start: '2026-12-31'
+  end: '2026-12-31'
+  when: "Dec 31, 2026, 7 pm to midnight; fireworks midnight to 12:15 am."
+  date_status: Confirmed
+  cost: Free
+  cost_band: Free
+  cost_note: "Free shuttles 9 pm to 1:30 am; CTrain runs until 4 am."
+  location: Eau Claire Plaza and Prince's Island Park
+  tier: T1
+  why: City's free New Year's party with live music, DJ, skating and fireworks.
+  src: City of Calgary, New Year's Eve
+  url: "https://calgary.ca/events/new-years-eve.html"
+  checked: '2026-12-12'
+  risk: ""
+- id: bobsled
+  city: Calgary
+  name: Bob-Sled (Sled Island winter festival)
+  kind: Festival
+  tags:
+  - Music
+  - Festival
+  start: '2027-01-20'
+  end: '2027-01-23'
+  when: Jan 20 to 23, 2027.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Price not shown on the Sled Island home page.
+  location: The Palomino, downtown
+  tier: T1
+  why: Small indie music festival in a downtown bar; good midwinter night out.
+  src: Sled Island
+  url: "https://sledisland.com/"
+  checked: '2026-12-12'
+  risk: ""
+- id: sparkdark
+  city: Calgary
+  name: Spark After Dark, Valentine's edition (18+)
+  kind: One-off
+  tags:
+  - Social
+  - Science
+  start: '2027-02-12'
+  end: '2027-02-12'
+  when: Feb 12, 6 pm to midnight. Tickets on sale Dec 18. Spark After Dark runs on other dates through the year.
+  date_status: Year not stated
+  cost: ""
+  cost_band: Not published
+  cost_note: Price not listed on the page; 18+ only.
+  location: TELUS Spark Science Centre, 220 St. George's Dr NE
+  tier: T1
+  why: Adults-only night at the science centre with drinks and exhibits; easy social outing.
+  src: TELUS Spark, Spark After Dark
+  url: "https://www.sparkscience.ca/spark-after-dark"
+  checked: '2026-12-12'
+  risk: ""
+- id: homegarden
+  city: Calgary
+  name: Calgary Home + Garden Show
+  kind: One-off
+  tags:
+  - Unique
+  start: '2027-02-25'
+  end: '2027-02-28'
+  when: Feb 25 to 28, 2027 (per ticket resale listings).
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Not published
+  cost_note: ""
+  location: BMO Centre, Stampede Park
+  tier: T3
+  why: Big annual home and garden show; useful when settling into a new home.
+  src: TickPick listing, Calgary Home and Garden Show
+  url: "https://www.tickpick.com/buy-calgary-home-and-garden-show-tickets-bmo-centre-calgary-2-27-27-10am/8057026/"
+  checked: '2026-12-12'
+  risk: Dates come from a ticket-resale site and trade-fair directories, not the show's own site (not opened). Confirm on the organizer's site before planning.
+- id: foodexp
+  city: Calgary
+  name: YYC Food & Drink Experience
+  kind: Festival
+  tags:
+  - Food & drink
+  - Social
+  start: '2027-03-01'
+  end: '2027-03-31'
+  when: Usually mid to late March; the 2026 edition ran Mar 13 to 29. 2027 dates not yet announced.
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Varies
+  cost_note: Set-price menus at participating restaurants.
+  location: Participating restaurants across the city
+  tier: T2
+  why: City-wide dine-out festival; easy way to try new restaurants with friends.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: grapeescape
+  city: Calgary
+  name: Grape Escape wine festival (18+)
+  kind: Festival
+  tags:
+  - Food & drink
+  - Social
+  start: '2027-03-01'
+  end: '2027-03-31'
+  when: Usually March; the 2026 edition ran Mar 20 to 21. 2027 dates not yet announced.
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Not published
+  cost_note: 18+.
+  location: BMO Centre, Stampede Park
+  tier: T2
+  why: Large wine-tasting event; social night out.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: salsa
+  city: Calgary
+  name: Calgary International Salsa Congress
+  kind: Festival
+  tags:
+  - Music
+  - Social
+  start: '2027-03-01'
+  end: '2027-03-31'
+  when: Usually late March; the 2026 edition ran Mar 26 to 30. 2027 dates not yet announced.
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Not published
+  cost_note: ""
+  location: Hyatt Regency Calgary (2026 venue)
+  tier: T2
+  why: Dance workshops and social dancing; beginner-friendly way to meet people.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: bikeswap
+  city: Calgary
+  name: Calgary Bike Swap
+  kind: One-off
+  tags:
+  - Cycling
+  - Unique
+  start: '2027-05-01'
+  end: '2027-05-31'
+  when: Spring; the 2026 swap was Sat May 2. 2027 date not yet announced.
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Not published
+  cost_note: Buy or sell safety-checked used bikes.
+  location: Vivo for Healthier Generations, 11950 Country Village Link NE (2026 venue)
+  tier: T1
+  why: Good place to buy a used road or commuter bike before the riding season.
+  src: Sport Calgary, Calgary Bike Swap returns (Apr 14, 2026)
+  url: "https://sportcalgary.ca/calgary-bike-swap-returns-with-verified-safety-checked-bikes-as-a-trusted-community-marketplace/"
+  checked: '2026-12-12'
+  risk: ""
+- id: marathon
+  city: Calgary
+  name: Calgary Marathon race weekend (5K to marathon)
+  kind: One-off
+  tags:
+  - Outdoors
+  - Social
+  - Sports
+  start: '2027-05-29'
+  end: '2027-05-30'
+  when: "Sat May 29, 2027 (5K, 10K) and Sun May 30, 2027 (half and full marathon); starts 6:45 am."
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Prices are shown only as an image on the registration page; 5% GST added.
+  location: 635 13 Ave SE, Stampede Park area
+  tier: T1
+  why: A 5K or 10K is an easy goal race with a big social atmosphere.
+  src: Race Roster, 2027 Calgary Marathon
+  url: "https://raceroster.com/events/2027/140597/2027-beneva-calgary-marathon"
+  checked: '2026-12-12'
+  risk: ""
+- id: lilac
+  city: Calgary
+  name: 4th Street Lilac Festival
+  kind: Festival
+  tags:
+  - Festival
+  - Food & drink
+  - Free
+  - Social
+  start: '2027-06-01'
+  end: '2027-06-07'
+  when: One Sunday in early June; the 2026 festival was June 7. 2027 date not yet announced.
+  date_status: Dates TBC
+  cost: Free
+  cost_band: Free
+  cost_note: ""
+  location: 4 St SW between 12 Ave SW and Elbow Dr
+  tier: T2
+  why: Calgary's big street festival that kicks off summer.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: sledisland
+  city: Calgary
+  name: Sled Island Music & Arts Festival
+  kind: Festival
+  tags:
+  - Music
+  - Festival
+  start: '2027-06-16'
+  end: '2027-06-20'
+  when: June 16 to 20, 2027. Early-bird passes (20% off) on sale Dec 15, 2026 at noon.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: Full pass price not shown on the home page.
+  location: 30+ venues across the city
+  tier: T1
+  why: City-wide indie music festival in bars and halls.
+  src: Sled Island
+  url: "https://sledisland.com/"
+  checked: '2026-12-12'
+  risk: ""
+- id: jazzyyc
+  city: Calgary
+  name: JazzYYC Summer Festival
+  kind: Festival
+  tags:
+  - Music
+  - Festival
+  start: '2027-06-15'
+  end: '2027-06-30'
+  when: Late June; the 2026 edition ran June 23 to 29. 2027 dates not yet announced.
+  date_status: Dates TBC
+  cost: ""
+  cost_band: Not published
+  cost_note: ""
+  location: Various venues
+  tier: T2
+  why: Week of jazz concerts, some free outdoor shows.
+  src: Visit Calgary, Festivals in Calgary (Oct 20, 2026)
+  url: "https://www.visitcalgary.com/things-to-do/stories-from-calgary/festivals-in-calgary"
+  checked: '2026-12-12'
+  risk: ""
+- id: roughnecks
+  city: Calgary
+  name: Calgary Roughnecks lacrosse home games
+  kind: Seasonal
+  tags:
+  - Sports
+  - Social
+  start: '2026-12-19'
+  end: '2027-04-17'
+  when: Home games Dec 19, 2026 to Apr 17, 2027, mostly Saturdays at 7 pm.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: ""
+  location: Scotiabank Saddledome
+  tier: T2
+  why: Loud, fun indoor lacrosse; a good group outing.
+  src: Roughnecks schedule release via OurSports Central (Sep 22, 2026)
+  url: "https://www.oursportscentral.com/services/releases/roughnecks-announce-2026-27-season-schedule/n-6415617"
+  checked: '2026-12-12'
+  risk: ""
+- id: flames
+  city: Calgary
+  name: Calgary Flames home games (Saddledome farewell season)
+  kind: Recurring
+  tags:
+  - Sports
+  - Social
+  start: ""
+  end: ""
+  when: Regular season from Oct 1, 2026 into spring 2027; Battle of Alberta home games Mar 3 and Mar 23.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Varies
+  cost_note: Single-game tickets on Ticketmaster; prices vary by game.
+  location: Scotiabank Saddledome
+  tier: T1
+  why: Last season in the Saddledome before the new arena.
+  src: Calgary Flames, Single game tickets on sale (Aug 31, 2026)
+  url: "https://www.nhl.com/flames/news/single-game-tickets-on-sale-for-saddledome-farewell-season"
+  checked: '2026-12-12'
+  risk: ""
+- id: wranglers
+  city: Calgary
+  name: Calgary Wranglers AHL hockey
+  kind: Recurring
+  tags:
+  - Sports
+  - Social
+  start: ""
+  end: ""
+  when: Home games through the 2026-27 season, for example Dec 12, 2026 and Feb 6, 2027.
+  date_status: Confirmed
+  cost: $36 adult single-game ticket
+  cost_band: Under $50
+  cost_note: Child $21.
+  location: Scotiabank Saddledome
+  tier: T1
+  why: Cheaper pro hockey than the Flames, same arena.
+  src: Calgary Wranglers, schedule
+  url: "https://calgarywranglers.com/?p=19543"
+  checked: '2026-12-12'
+  risk: ""
+- id: hitmen
+  city: Calgary
+  name: Calgary Hitmen WHL hockey
+  kind: Recurring
+  tags:
+  - Sports
+  - Social
+  start: ""
+  end: ""
+  when: Home games from Sep 18, 2026 through the WHL season.
+  date_status: Confirmed
+  cost: ""
+  cost_band: Not published
+  cost_note: ""
+  location: Scotiabank Saddledome
+  tier: T2
+  why: Junior hockey with a lively crowd and lower prices.
+  src: Hitmen schedule release via OurSports Central (Aug 14, 2026)
+  url: "https://www.oursportscentral.com/services/releases/hitmen-announce-schedule-and-ticket-information/n-6401143"
+  checked: '2026-12-12'
+  risk: ""
+- id: cpo
+  city: Calgary
+  name: Calgary Philharmonic concerts
+  kind: Recurring
+  tags:
+  - Music
+  start: ""
+  end: ""
+  when: "2027 highlights: Studio Ghibli music Jan 30; Rachmaninoff Mar 6; Angelique Kidjo May 15; Jurassic Park in Concert May 21 to 22; Best of the 90s May 28 to 29."
+  date_status: Confirmed
+  cost: ""
+  cost_band: Varies
+  cost_note: Tickets at calgaryphil.com.
+  location: Jack Singer Concert Hall (orchestra's home hall)
+  tier: T2
+  why: Mix of classical and pop-culture concerts.
+  src: BroadwayWorld, Calgary Philharmonic 2026-27 season (May 15, 2026)
+  url: "https://www.broadwayworld.com/article/Calgary-Philharmonic-Reveals-20262027-Season-Lineup-20260515"
+  checked: '2026-12-12'
+  risk: ""
+- id: farmersmkt
+  city: Calgary
+  name: Calgary Farmers' Market
+  kind: Recurring
+  tags:
+  - Food & drink
+  - Free
+  start: ""
+  end: ""
+  when: "West: Wed to Sat 9 am to 7 pm, Sun 9 am to 5 pm. South: Thu to Sun 9 am to 5 pm."
+  date_status: Confirmed
+  cost: Free entry
+  cost_band: Free
+  cost_note: Free parking at West.
+  location: "West: 25 Greenbriar Dr NW. South: 510 77 Ave SE."
+  tier: T1
+  why: Year-round indoor market; easy weekend outing.
+  src: Calgary Farmers' Market, West location
+  url: "https://calgaryfarmersmarket.ca/cfm-west/"
+  checked: '2026-12-12'
+  risk: ""
+- id: bowness
+  city: Calgary
+  name: Bowness Park skating, ice trail and crokicurl
+  kind: Seasonal
+  tags:
+  - Outdoors
+  - Free
+  start: '2026-11-15'
+  end: '2027-03-15'
+  when: Mid-November to mid-March, weather permitting; 5 am to 11 pm daily.
+  date_status: Dates TBC
+  cost: Free
+  cost_band: Free
+  cost_note: Skate and ice-bike rentals extra (price not listed).
+  location: Bowness Park, NW Calgary
+  tier: T1
+  why: 1.6 km ice trail along the river; a classic Calgary winter outing.
+  src: City of Calgary, Bowness Park winter features
+  url: "https://www.calgary.ca/parks/bowness-park-winter-activities.html"
+  checked: '2026-12-12'
+  risk: ""

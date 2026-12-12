@@ -1,0 +1,560 @@
+# Clubs and groups. Edit on github.com (pencil icon), then Commit. The page rebuilds within minutes.
+# Each club needs: id (unique, no spaces), city, activity, name, url (club's own page), checked (date you checked it).
+# Leave cost as "" when the club does not publish a price; the page shows "Not listed online".
+# tier: T1 = club/venue/City own site, T2 = independent publication, T3 = community listing (needs a risk note).
+- id: evcc
+  city: Calgary
+  activity: Cycling
+  name: Elbow Valley Cycle Club
+  kind: Club
+  tier: T1
+  cost: $40 per year
+  cost_band: Under $50/yr
+  cost_num: 40
+  season: Summer
+  season_note: Rides from early spring 'as soon as weather permits'; busiest May to September.
+  level: Easy to Advanced+ (graded by pace, distance, climbing). Not a racing club.
+  schedule: About 500 rides and events a year, through the week in season. Road, urban and mountain bike; 20 to 200 km at 18 to 30 km/h average.
+  location: Start points vary by ride; listed on the club calendar
+  rules: Membership year Jan 1 to Dec 31. Page does not state the year the $40 fee applies to, or any ABA licence or helmet rule.
+  act_by: Join from Jan 1 for the season.
+  signup_date: '2027-01-01'
+  fit: "Strong: social, graded easy rides, low cost."
+  src: Elbow Valley Cycle Club, Our Club
+  url: "https://elbowvalleycc.wildapricot.org/Our-Club"
+  flags: Fee year not stated
+  checked: '2026-12-11'
+- id: bcc
+  city: Calgary
+  activity: Cycling
+  name: Bow Cyclist Club
+  kind: Club (bike shop)
+  tier: T1
+  cost: $250 for the 2027 season
+  cost_band: Over $200/yr
+  cost_num: 250
+  season: Year-round
+  season_note: Road season plus winter fat-bike (Dec-Feb) and Zwift (Nov-Feb) rides.
+  level: "All-levels no-drop rides; C pace 21-24 km/h, B 25-29, A 29+. Entry bar: average 21 km/h over 2 hours with 400 m climbing."
+  schedule: "No-drop road rides Mon 6:30pm, Wed 6:30pm, Sun 10am (9am Jul-Aug); Tue 6:30pm MTB; Thu 6:45pm gravel; monthly ice cream ride."
+  location: Rides leave from Bow Cycle, 6501 Bowness Rd NW
+  rules: Club membership required to ride (insurance). Includes Cycling Alberta general membership, jersey, wrap-up party, 20% off clothing and 15% off parts at Bow Cycle. Road bike for road rides; e-bikes allowed. Shop address from Visit Calgary's Bow Cycle & Sports listing, checked Dec 11, 2026.
+  act_by: Registration likely opens Feb 1, 2027 and usually fills within a few days. Check the page in January.
+  signup_date: '2027-02-01'
+  fit: Strong for regular no-drop rides; most expensive cycling option; fills fast.
+  src: Bow Cycle, Bow Cyclist Club page
+  url: "https://bowcycle.com/articles/bow-cyclist-club-pg85.htm"
+  flags: Opens Feb 1, 2027 (likely); fills in days
+  checked: '2026-12-11'
+- id: tcr
+  city: Calgary
+  activity: Cycling
+  name: TCR Sport Lab Social Club
+  kind: Club (shop)
+  tier: T1
+  cost: ""
+  cost_band: Not published
+  cost_num: null
+  season: Summer
+  season_note: Starts early May, weather permitting; rain or shine.
+  level: "Two guided groups: 20-25 km/h and 25-28 km/h. Billed as all levels."
+  schedule: "Wednesdays 6:30pm. Page also mentions Sunday and gravel rides without times."
+  location: YMCA Rocky Ridge parking lot, north-west corner (NW Calgary)
+  rules: Requires a TCR membership (price not stated), an ABA Citizen licence, a drop-bar road bike in good order, and a helmet.
+  act_by: Before early May.
+  fit: Good if living NW; cost unknown.
+  src: TCR Sport Lab, Social Club
+  url: "https://tcrsportlab.com/pages/social-club"
+  flags: Cost not published; no 2026 info on page
+  checked: '2026-12-11'
+- id: crank
+  city: Calgary
+  activity: Cycling
+  name: Calgary Crankmasters Cycling Club
+  kind: Club
+  tier: T3
+  cost: $60 early bird / $70 regular (2025), plus $100 refundable volunteer deposit
+  cost_band: $50-$200/yr
+  cost_num: 70
+  season: Summer
+  season_note: Rides May to September (2025 listing).
+  level: Adult road riders; level not stated.
+  schedule: Saturday morning and Monday evening rides; women-only 'Crankmissus' Sunday rides from late spring.
+  location: Calgary
+  rules: Figures from a third-party roundup dated March 2025; not confirmed on the club's own site.
+  act_by: Early-bird deadline was March 31 in 2025.
+  fit: Possible; verify first.
+  src: BikeRacing.ca, Cycling Clubs in Calgary (modified Mar 21, 2025)
+  url: "https://bikeracing.ca/cycling-clubs-in-calgary/"
+  flags: Community listing only; 2025 figures
+  risk: One third-party site, 2025 prices; club site not opened. Fees and schedule may have changed.
+  checked: '2026-12-11'
+- id: ctc
+  city: Calgary
+  activity: Tennis
+  name: Calgary Tennis Club
+  kind: Club
+  tier: T1
+  cost: Single adult $360 early bird (to Apr 16) / $399 regular, 2026, incl. GST
+  cost_band: Over $200/yr
+  cost_num: 399
+  season: Summer
+  season_note: Opens May 1; year-end party end of September.
+  level: Beginner to college level. Doubles round robins, singles ladder, interclub, adult clinics.
+  schedule: 6 hard and 3 clay courts, lit to 11pm. Round robin days and times not on the pages checked.
+  location: 1445 16 St SW, just west of downtown
+  rules: 2026 membership closed; waitlist by email to the club manager. Spots open only when members cancel. Waiver and membership conditions; activate by checking in at clubhouse. Guest day pass $20.
+  act_by: Get on the waitlist now; new-member registration opened Mar 1 in 2026.
+  fit: Strong social programme; hard to get into.
+  src: Calgary Tennis Club, Become a Member; About Us
+  url: "https://calgarytennisclub.wildapricot.org/become-a-member"
+  flags: Full for 2026; waitlist
+  checked: '2026-12-11'
+- id: citycourts
+  city: Calgary
+  activity: Tennis
+  name: City of Calgary public courts (tennis and pickleball)
+  kind: Public facility
+  tier: T1
+  cost: Free first-come play. Booking permit $8.40/court/hour + $5.75 per permit
+  cost_band: Free
+  cost_num: 0
+  season: Summer
+  season_note: Apr 15 to Oct 15, weather permitting.
+  level: Any.
+  schedule: Open play; 30-minute limit when others are waiting.
+  location: 160+ outdoor City courts across Calgary
+  rules: "Leave at least one court free. No dogs, alcohol, metal cleats. Page gives public booking day as Mar 4, 2026 in one place and Mar 3, 2027 8:30am in another."
+  act_by: Booking opens about early March (dates on page conflict).
+  fit: Free fallback for casual hits; no social structure.
+  src: City of Calgary, Book a tennis/pickleball court (updated Dec 10, 2026)
+  url: "https://www.calgary.ca/csps/recreation/rentals-and-bookings/book-tennis-courts.html"
+  flags: Booking-day dates conflict on page
+  checked: '2026-12-11'
+- id: whca
+  city: Calgary
+  activity: Tennis
+  name: West Hillhurst Community Association courts
+  kind: Community association
+  tier: T1
+  cost: $35/yr community family membership + $130 + GST unlimited court bookings (2026)
+  cost_band: $50-$200/yr
+  cost_num: 171.5
+  season: Summer
+  season_note: Court season May 1 to Nov 1, 2026.
+  level: Any; tennis and pickleball.
+  schedule: One court booking per day.
+  location: 1940 6 Ave NW (West Hillhurst)
+  rules: Everyone on a booking needs a current community membership. Adult-single membership price not listed.
+  act_by: Spring 2027 registration (2026 listing ran Apr 17).
+  fit: Good for NW inner-city residents.
+  src: West Hillhurst CA registration listing on Active.com
+  url: "https://www.active.com/calgary-alberta/racquet-sports/tennis-memberships/tennis-and-pickleball-outdoor-family-2026"
+  flags: Family price shown; single price not listed
+  checked: '2026-12-11'
+- id: cssc-tennis
+  city: Calgary
+  activity: Tennis
+  name: Calgary Sport & Social Club, tennis leagues
+  kind: Social league
+  tier: T1
+  cost: $300 per person (Learn to Tennis, 6 weeks, Winter 2027)
+  cost_band: Over $200/yr
+  cost_num: null
+  season: Year-round
+  season_note: Winter, spring (8 wk), summer (8 wk) and fall (5 wk) seasons.
+  level: Recreational doubles about NTRP 1.5-3.0; 'fun-first'.
+  schedule: "Evenings about 6:30-10pm; two 40-minute sets a night. Sign up as a pair or individual."
+  location: Citywide; beginner league at Mega Courts
+  rules: Self-officiated. Post-game socials at sponsor bars. Only the beginner price is listed; it is sold out for Winter 2027.
+  act_by: Seasonal registration; Winter 2027 deadline was Dec 9.
+  fit: Strong social fit; join as an individual.
+  src: Calgary Sport & Social Club, Tennis
+  url: "https://www.calgarysportsclub.com/leagues/tennis"
+  flags: Other league prices not listed
+  checked: '2026-12-11'
+- id: atc
+  city: Calgary
+  activity: Tennis
+  name: Osten & Victor Alberta Tennis Centre
+  kind: Indoor facility
+  tier: T2
+  cost: ""
+  cost_band: Not published
+  cost_num: null
+  season: Year-round
+  season_note: 8 indoor + 5 outdoor courts.
+  level: Entry-level, stroke and cardio clinics; leagues.
+  schedule: Non-members can drop in for a fee (amount not stated).
+  location: 295 90 Ave SE (Acadia)
+  rules: Not-for-profit. Prices not found; facility site not opened.
+  act_by: ""
+  fit: Winter tennis option.
+  src: Avenue Calgary (2017, updated Feb 2019)
+  url: "https://avenuecalgary.com/Things-to-Do/Fitness-and-Adventure/Osten-Victor-Alberta-Tennis-Centre-Ron-Ghitter-Calgary-Tennis-Centre"
+  flags: Old article; prices unknown
+  checked: '2026-12-11'
+- id: cpc
+  city: Calgary
+  activity: Pickleball
+  name: Calgary Pickleball Club
+  kind: Club
+  tier: T1
+  cost: $125 adult for 2026 ($100 club + $20 Pickleball Alberta + $5 Pickleball Canada) + processing fee
+  cost_band: $50-$200/yr
+  cost_num: 125
+  season: Summer
+  season_note: Outdoor play May to October.
+  level: New to seasoned. Open Play, Level Play, DUPR Play, mentored sessions.
+  schedule: Daily outdoor play at various courts, booked on Court Reserve.
+  location: Various Calgary outdoor courts
+  rules: Open to anyone. Non-refundable. Membership Jan 1 to Dec 31; joining on or after Sep 1 runs to end of next year. Discounted lessons, indoor play and ball-machine rental.
+  act_by: Join from Jan 1 for May start.
+  signup_date: '2027-01-01'
+  fit: "Strong: 1,000+ members, mentored sessions."
+  src: Pickleball Canada, Calgary Pickleball Club page
+  url: "https://secure.pickleballcanada.org/club/calgary-pickleball-club/1003/"
+  flags: ""
+  checked: '2026-12-11'
+- id: nlp
+  city: Calgary
+  activity: Pickleball
+  name: Northern Lights Pickleball Club
+  kind: Club
+  tier: T1
+  cost: $55/yr (2026) + Pickleball Alberta and Canada memberships + processing fee
+  cost_band: $50-$200/yr
+  cost_num: 55
+  season: Year-round
+  season_note: Indoor, winter and summer.
+  level: All ages and abilities; recreational, competitive and social. Beginner and intermediate coaching.
+  schedule: Winter sessions Mon-Thu evenings, booked on SignUpGenius.
+  location: Indoor courts in Calgary; venue shared with members
+  rules: 2026 registration closed (deadline May 24, 2026). Membership Jan 1 to Dec 31.
+  act_by: Watch for 2027 registration; closed by late May in 2026.
+  fit: Good winter option.
+  src: Pickleball Canada, Northern Lights Pickleball Club page
+  url: "https://secure.pickleballcanada.org/club/northern-lights-pickleball-club/32722/"
+  flags: Registration window closes in May
+  checked: '2026-12-11'
+- id: citydrop
+  city: Calgary
+  activity: Pickleball
+  name: City of Calgary drop-in pickleball
+  kind: Public facility
+  tier: T1
+  cost: "Facility admission: leisure centre adult $15.30 ($6.10 with Rec Pass); aquatic & fitness centre $9.20"
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: Indoor drop-in.
+  level: Any.
+  schedule: Per-facility drop-in schedules.
+  location: City of Calgary recreation centres
+  rules: Need a pass or paid admission. Page does not say which centres run pickleball, or the price's effective date.
+  act_by: ""
+  fit: No commitment; good for trying it.
+  src: City of Calgary, Recreation drop-in activities
+  url: "https://www.calgary.ca/dropin"
+  flags: Which centres not stated
+  checked: '2026-12-11'
+- id: fallcon
+  city: Calgary
+  activity: Board games
+  name: Calgary Board Gaming Events (FallCon Gaming Society)
+  kind: Meetup group
+  tier: T3
+  cost: No fee stated
+  cost_band: Free
+  cost_num: 0
+  season: Year-round
+  season_note: ""
+  level: Newcomers welcome.
+  schedule: Monthly Saturday noon board game day at Calgary Co-op Heritage (8818 Macleod Tr SE); weekly online nights (Wed 8pm, Fri 7pm).
+  location: 8818 Macleod Tr SE, plus online
+  rules: 4,468 members, 4.7 rating. Run by FallCon convention game hosts.
+  act_by: ""
+  fit: "Strong: free, regular, beginner friendly."
+  src: Meetup, Calgary Board Gaming Events
+  url: "https://www.meetup.com/fallcon365"
+  flags: ""
+  risk: Meetup listing; schedule changes often. Run by an established convention society, so likely stable.
+  checked: '2026-12-11'
+- id: hex
+  city: Calgary
+  activity: Board games
+  name: Hexagon Board Game Cafe
+  kind: Cafe
+  tier: T2
+  cost: $4.50 per person per hour
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Any.
+  schedule: Hours not stated.
+  location: 200, 1140 Kensington Rd NW (Kensington)
+  rules: Pay at end of session.
+  act_by: ""
+  fit: Venue, not a group.
+  src: Avenue Calgary, board game cafes (May 2025)
+  url: "https://avenuecalgary.com/things-to-do/calgary-board-game-cafes"
+  flags: 2025 prices
+  checked: '2026-12-11'
+- id: d6
+  city: Calgary
+  activity: Board games
+  name: D6 Tabletop Café
+  kind: Cafe
+  tier: T2
+  cost: $11 per person, all day
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Any.
+  schedule: Hours not stated. Hosts Meetup events.
+  location: 112, 2323 32 Ave NE
+  rules: ""
+  act_by: ""
+  fit: Venue with hosted events.
+  src: Avenue Calgary, board game cafes (May 2025)
+  url: "https://avenuecalgary.com/things-to-do/calgary-board-game-cafes"
+  flags: 2025 prices
+  checked: '2026-12-11'
+- id: metal
+  city: Calgary
+  activity: Board games
+  name: Metal Galaxy Social Games and Bistro
+  kind: Cafe
+  tier: T2
+  cost: $5 per person, all day
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Any.
+  schedule: Hours not stated.
+  location: 4660 Macleod Tr SW
+  rules: ""
+  act_by: ""
+  fit: Venue, not a group.
+  src: Avenue Calgary, board game cafes (May 2025)
+  url: "https://avenuecalgary.com/things-to-do/calgary-board-game-cafes"
+  flags: 2025 prices
+  checked: '2026-12-11'
+- id: bowness
+  city: Calgary
+  activity: Board games
+  name: Bowness Arts
+  kind: Cafe
+  tier: T2
+  cost: $3 per person to play; $8 for tournaments
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Any.
+  schedule: Hours not stated; runs tournaments.
+  location: 6326 Bowness Rd NW (Bowness)
+  rules: ""
+  act_by: ""
+  fit: Venue with tournaments.
+  src: Avenue Calgary, board game cafes (May 2025)
+  url: "https://avenuecalgary.com/things-to-do/calgary-board-game-cafes"
+  flags: 2025 prices
+  checked: '2026-12-11'
+- id: ynot
+  city: Calgary
+  activity: Board games
+  name: Y Not Today Board Game and Bingsu Cafe
+  kind: Cafe
+  tier: T2
+  cost: No cover; $6 minimum menu purchase
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Any.
+  schedule: Hours not stated.
+  location: 4339 Macleod Tr SW
+  rules: ""
+  act_by: ""
+  fit: Venue, not a group.
+  src: Avenue Calgary, board game cafes (May 2025)
+  url: "https://avenuecalgary.com/things-to-do/calgary-board-game-cafes"
+  flags: 2025 prices
+  checked: '2026-12-11'
+- id: sentry
+  city: Calgary
+  activity: D&D
+  name: "The Sentry Box: Wednesday Intro to D&D Night"
+  kind: Game store
+  tier: T1
+  cost: ""
+  cost_band: Not published
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Intro night, so beginner friendly by its name; details not on the page.
+  schedule: Wednesdays (time not stated). Store also runs Mon/Tue/Thu/Fri events and a games league.
+  location: 1835 10 Ave SW
+  rules: Gaming area must be booked to guarantee a seat. Details by email to the store's events address.
+  act_by: ""
+  fit: "Strong: in-person, intro level, central."
+  src: The Sentry Box, Events
+  url: "https://sentrybox.com/events/"
+  flags: Time and cost not on page
+  checked: '2026-12-11'
+- id: dndmeetup
+  city: Calgary
+  activity: D&D
+  name: The Calgary Dungeons & Dragons Meetup Group
+  kind: Meetup group
+  tier: T3
+  cost: CA$2 per event
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Newcomers welcome; 'New Sentries' chapter for new and lapsed players.
+  schedule: About monthly, Saturdays 11am (Dec 12, Jan 9, Feb 13, Mar 13 listed).
+  location: Online (Roll20, Foundry and similar)
+  rules: 1,620 members, 4.7 rating, 15+ years running.
+  act_by: Can start now, online.
+  fit: Good to start remotely now.
+  src: Meetup, Calgary D&D Meetup Group
+  url: "https://www.meetup.com/calgarydndmeetup"
+  flags: Online only
+  risk: Meetup listing; one source. Campaign vs one-shot format not stated.
+  checked: '2026-12-11'
+- id: coc
+  city: Calgary
+  activity: Hiking
+  name: Calgary Outdoor Club
+  kind: Club
+  tier: T1
+  cost: Free (voluntary donations); carpool share $0.16/km + gas
+  cost_band: Free
+  cost_num: 0
+  season: Year-round
+  season_note: Hiking, snowshoe, ski, paddling, social events.
+  level: Mainly beginner and intermediate; rated Easy, Easy-Moderate, Difficult, Advanced.
+  schedule: Volunteer-posted events, often short notice; first-come waitlists.
+  location: Carpool points per event
+  rules: Waiver for every event; many events 18+. Network access after 2+ events. No scrambling or climbing.
+  act_by: Sign up anytime.
+  fit: "Strong: free, social, moderate."
+  src: Calgary Outdoor Club, FAQs
+  url: "https://calgaryoutdoorclub.com/aboutus/faqs.asp"
+  flags: ""
+  checked: '2026-12-11'
+- id: ssh
+  city: Calgary
+  activity: Hiking
+  name: Slow and Steady Hikers
+  kind: Meetup group
+  tier: T3
+  cost: Free to join; gas share per trip (e.g. $15 Yamnuska)
+  cost_band: Free
+  cost_num: 0
+  season: Year-round
+  season_note: Hikes, snowshoe, ski, potlucks, games nights.
+  level: Slow to moderate pace; easy walks to scrambles.
+  schedule: "177 upcoming events; weekly Saturday 9:30am parkrun walk at Nose Hill."
+  location: Calgary parks and Rockies trailheads
+  rules: Signed club waiver with emergency contact. Trip-specific gear (e.g. microspikes).
+  act_by: Sign up anytime.
+  fit: "Strong: pace matches 'moderate'."
+  src: Meetup, Slow and Steady Hikers
+  url: "https://www.meetup.com/slow-and-steady-hikers"
+  flags: ""
+  risk: Meetup listing; 14,402 members and 4.9 rating suggest an active group, but it is one source.
+  checked: '2026-12-11'
+- id: core
+  city: Calgary
+  activity: Hiking
+  name: CORE (Calgary Outdoor Recreation Enthusiasts)
+  kind: Club
+  tier: T3
+  cost: $25 per year
+  cost_band: Under $50/yr
+  cost_num: 25
+  season: Year-round
+  season_note: ""
+  level: Not specified.
+  schedule: Not stated.
+  location: Calgary
+  rules: Small club. Club site not found.
+  act_by: ""
+  fit: Unverified.
+  src: 10Adventures, Calgary hiking clubs (Jul 27, 2026)
+  url: "https://www.10adventures.com/calgary-hiking-clubs/"
+  flags: Community listing only
+  risk: One guide site; club's own site not found, so fee and activity level are unconfirmed.
+  checked: '2026-12-11'
+- id: fastfriends
+  city: Calgary
+  activity: Social
+  name: Calgary Local and International Friends Social (Fast Friends)
+  kind: Meetup group
+  tier: T3
+  cost: $5 early bird / $10 regular / $15 at the door, per event
+  cost_band: Pay per visit
+  cost_num: null
+  season: Year-round
+  season_note: ""
+  level: Hosted mixers with timed conversation rounds.
+  schedule: A few events a month (Dec 12, Dec 18, Jan 9 listed).
+  location: Hudsons Canada's Pub, downtown
+  rules: Ages 21-45.
+  act_by: ""
+  fit: Check the group's age range.
+  src: Meetup, Calgary Local and International Friends Social
+  url: "https://www.meetup.com/calgary-local-international-friends-social/"
+  flags: Age limit 21-45
+  risk: Meetup listing; 2,160 members, 4.1 rating. Commercial host; format may change.
+  checked: '2026-12-11'
+- id: cnsa
+  city: Calgary
+  activity: Social
+  name: Calgary Nature and Social Adventures
+  kind: Meetup group
+  tier: T3
+  cost: $12 CAD per year after 30-day free trial
+  cost_band: Under $50/yr
+  cost_num: 12
+  season: Year-round
+  season_note: ""
+  level: Walks, potlucks, coffee meetups, talks; also hikes and paddling.
+  schedule: 24 upcoming events listed (Nov 2026).
+  location: Calgary and Rockies
+  rules: Private group; 'not a dating group'.
+  act_by: ""
+  fit: Small (45 members) but mixes outdoor and social.
+  src: Meetup, Calgary Nature and Social Adventures
+  url: "https://www.meetup.com/calgary-nature-and-social-adventures/"
+  flags: Small group
+  risk: Meetup listing; only 45 members, so events depend on a few organizers.
+  checked: '2026-12-11'
+- id: cssc
+  city: Calgary
+  activity: Social
+  name: Calgary Sport & Social Club (all leagues)
+  kind: Social league
+  tier: T1
+  cost: Per league; see tennis entry ($300 example)
+  cost_band: Over $200/yr
+  cost_num: null
+  season: Year-round
+  season_note: Four seasons a year.
+  level: Recreational, 'fun-first'.
+  schedule: Evening leagues; sign up solo or as a pair.
+  location: Citywide
+  rules: Post-game socials at sponsor bars.
+  act_by: Seasonal deadlines.
+  fit: Good way to meet people through sport.
+  src: Calgary Sport & Social Club, Tennis
+  url: "https://www.calgarysportsclub.com/leagues/tennis"
+  flags: Only tennis page checked
+  checked: '2026-12-11'
