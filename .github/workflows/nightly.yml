@@ -10,7 +10,7 @@ on:
       - "config/**"
       - "data/clubs.yml"
       - "data/curated-events.yml"
-      - "site/template.html"
+      - "site/**"
       - "build/**"
 
 permissions:

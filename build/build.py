@@ -261,6 +261,20 @@ for k, v in {"__CITY__": CITY.replace("&", "&amp;").replace("<", "&lt;"), "__DAT
     tpl = tpl.replace(k, v)
 open(os.path.join(OUT, "index.html"), "w").write(tpl)
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
+# app files (install to home screen): copy static files, filling in the city and a build stamp
+STATIC = os.path.join(ROOT, "site", "static")
+for dirpath, _, files in os.walk(STATIC):
+    for f in files:
+        src = os.path.join(dirpath, f)
+        dst = os.path.join(OUT, os.path.relpath(src, STATIC))
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        if f.endswith((".webmanifest", ".js")):
+            txt = open(src).read().replace("__CITY__", CITY).replace("__BUILD__", NOW.strftime("%Y%m%d%H%M"))
+            if f.endswith(".webmanifest"):
+                json.loads(txt)  # stop the build if the app file is broken
+            open(dst, "w").write(txt)
+        else:
+            open(dst, "wb").write(open(src, "rb").read())
 n_auto = sum(e["auto"] for e in EVENTS)
 print(f"Built {OUT}/index.html: {len(CLUBS)} clubs, {len(EVENTS)} events ({n_auto} from feeds, "
       f"{len(EVENTS) - n_auto} hand-picked), {sum(e['sug'] for e in EVENTS)} suggested.")

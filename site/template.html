@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clubs and events in __CITY__</title>
 <meta name="description" content="Social clubs and upcoming events in __CITY__, with costs, sign-up timing and locations. Events update every night from public calendars.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#174a70">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Clubs &amp; events">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -623,6 +631,7 @@ window.addEventListener('hashchange',route);route();
 wide.addEventListener('change',()=>{if(sheet.open)sheet.close();render();erender();if(wide.matches){paintDetail('c');paintDetail('e')}});
 let rzT=0;window.addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{document.querySelectorAll('.cut').forEach(b=>{if(!b.parentElement.classList.contains('open'))b.remove()});markClips($('grid'));markClips($('egrid'))},200)});
 }
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
