@@ -45,6 +45,36 @@ sources:
     terms: "Public events API linked from the site; robots.txt allows all. Checked 2026-12-12."
     enabled: true
 
+  - id: ucalgary
+    name: University of Calgary events
+    city: Calgary
+    type: ical
+    url: https://events.ucalgary.ca/?ical=1
+    home: https://events.ucalgary.ca/
+    tags: [Learning and talks]
+    terms: "Public calendar export linked from ucalgary.ca/events; robots.txt checked by the updater on every run. Checked 2026-12-12."
+    enabled: true
+
+  - id: calgary-communities
+    name: Federation of Calgary Communities
+    city: Calgary
+    type: ical
+    url: https://calgarycommunities.com/events/?ical=1
+    home: https://calgarycommunities.com/events/
+    tags: []
+    terms: "Public calendar export linked from the events page; robots.txt allows. Checked 2026-12-12."
+    enabled: true
+
+  - id: nature-calgary
+    name: Nature Calgary
+    city: Calgary
+    type: events-calendar
+    url: https://naturecalgary.com/wp-json/tribe/events/v1/events
+    home: https://naturecalgary.com/
+    tags: [Hiking and outdoors]
+    terms: "Public events API published by the site; robots.txt allows. Checked 2026-12-12."
+    enabled: true
+
   - id: sentry-box
     name: The Sentry Box (games store)
     city: Calgary

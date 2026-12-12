@@ -89,9 +89,9 @@ CATS = INT["categories"]
 check(isinstance(CATS, list) and CATS, "interests.yml: categories list is missing")
 for c in CATS:
     check(c.get("name") and isinstance(c.get("keywords"), list), f"interests.yml: category needs name and keywords: {c}")
-    c["_re"] = [(k, re.compile(r"(?<![\w])" + re.escape(str(k).lower()) + r"(?![\w])")) for k in c.get("keywords", [])]
+    c["_re"] = [(k, re.compile(r"(?<![\w-])" + re.escape(str(k).lower()) + r"(?![\w-])")) for k in c.get("keywords", [])]
 MINE = [c["name"] for c in CATS if c.get("mine")]
-NOT_SUG = [re.compile(r"(?<![\w])" + re.escape(str(k).lower()) + r"(?![\w])") for k in INT.get("not_suggested", [])]
+NOT_SUG = [re.compile(r"(?<![\w-])" + re.escape(str(k).lower()) + r"(?![\w-])") for k in INT.get("not_suggested", [])]
 LEGACY = {"Festival": "Festivals and one-of-a-kind", "Unique": "Festivals and one-of-a-kind", "Outdoors": "Hiking and outdoors",
           "Hiking & walking": "Hiking and outdoors", "Arts": "Arts and theatre", "Film": "Arts and theatre",
           "Comedy": "Arts and theatre", "Food & drink": "Food and drink", "Social": "Meet and greet", "Music": "Music",

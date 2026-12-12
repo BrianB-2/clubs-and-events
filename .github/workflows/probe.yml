@@ -6,4 +6,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/probe.py
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r build/requirements.txt
+      - run: |
+          for s in ucalgary calgary-communities nature-calgary; do python build/fetch.py $s; done
+          python - <<'PY'
+          import json
+          for s in ["ucalgary","calgary-communities","nature-calgary"]:
+              try:
+                  d=json.load(open(f"data/feeds/{s}.json"))
+                  print(s, len(d["events"]), [ (e["title"][:40], e["start"]) for e in d["events"][:6]])
+              except Exception as e: print(s, e)
+          PY

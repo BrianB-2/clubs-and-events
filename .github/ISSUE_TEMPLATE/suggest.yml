@@ -1,0 +1,31 @@
+name: Suggest a club, interest or event source
+description: Ask for a club, activity, interest category or public calendar to be added.
+labels: [suggestion]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like added?
+      options:
+        - A club or group
+        - An interest category (for example photography, choir)
+        - A calendar or website with events
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Name
+      placeholder: For example "Calgary Photography Club" or "photography"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Website or calendar link (if you know it)
+      placeholder: https://
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Please don't include personal contact details; this page is public.
