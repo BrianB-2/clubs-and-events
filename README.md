@@ -17,6 +17,7 @@ make the change, then select **Commit changes**. The page rebuilds within a few 
 | Add or correct a club | [`data/clubs.yml`](data/clubs.yml) |
 | Add a festival or one-off event by hand | [`data/curated-events.yml`](data/curated-events.yml) |
 | Change the city, or how far ahead events are shown | [`config/settings.yml`](config/settings.yml) |
+| Change the French text, or add another language | [`config/i18n/fr.yml`](config/i18n/fr.yml) (see the how-to, step 7) |
 
 Each file starts with short instructions. If an edit has a mistake, the update stops, the live page
 stays as it was, and the **Actions** tab shows a red mark with the reason ("BUILD STOPPED. Fix these…").

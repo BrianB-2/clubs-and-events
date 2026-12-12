@@ -61,14 +61,29 @@ button{cursor:pointer;font-weight:500;white-space:nowrap}
 .reset{align-self:end;justify-self:start;border-color:transparent;background:none;color:var(--brand);text-decoration:underline;text-underline-offset:3px;padding:0 4px}
 main{padding:20px 0 56px}
 .count{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:0 0 14px;font-size:15px;color:var(--mute)}
-.count label{display:flex;gap:8px;align-items:center}
+.count label{display:flex;gap:8px;align-items:center;white-space:nowrap}
+.count>.row{flex-wrap:wrap}
 .count select,.copy{min-height:40px;font-size:15px}
 .live{font-size:14px}
 .side{border:1px solid var(--line);border-radius:8px;margin:0 0 20px}
 .side>summary{cursor:pointer;padding:0 16px;min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:500;font-size:15px;list-style:none}
 .side>summary::-webkit-details-marker{display:none}
-.side>summary::after{content:"Show";font-weight:500;font-size:14px;color:var(--brand)}
-.side[open]>summary::after{content:"Hide"}
+.side>summary::after{content:var(--show,"Show");font-weight:500;font-size:14px;color:var(--brand)}
+.side[open]>summary::after{content:var(--hide,"Hide")}
+.hrow{display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
+.lang{display:inline-flex;flex:none;border:1px solid var(--ctl);border-radius:8px;padding:2px;gap:2px;margin-top:2px}
+.lang button{min-height:32px;min-width:40px;border:0;border-radius:6px;background:none;padding:0 8px;font-size:14px;font-weight:600;color:var(--mute)}
+.lang button[aria-pressed=true]{background:var(--brand);color:var(--brand-ink)}
+.lang button:not([aria-pressed=true]):hover{background:var(--alt);color:var(--ink)}
+@media(pointer:coarse){.lang button{min-height:44px;min-width:44px}}
+.lnote{font-size:14px;color:var(--mute);margin:-4px 0 14px}
+.lnote[hidden]{display:none}
+/* longer words in other languages: wider save column and date badge */
+html:not([lang=en]) .clubs{--cols:minmax(0,2fr) minmax(0,1.35fr) minmax(0,1fr) 8.2em}
+html:not([lang=en]) .events{--cols:60px minmax(0,2fr) minmax(0,1.3fr) minmax(0,.9fr) 8.2em}
+html:not([lang=en]) .cal{width:58px}
+html:not([lang=en]) .cal b{font-size:11px}
+@media(max-width:699px){html:not([lang=en]) .events .it{grid-template-columns:58px minmax(0,1fr) auto}}
 .side>div{padding:0 16px 12px}
 .dl{list-style:none;margin:0;padding:0}
 .dl li{display:grid;grid-template-columns:minmax(0,18em) minmax(0,1fr);gap:2px 24px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
@@ -244,32 +259,32 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </head>
 <body>
 <header><div class="wrap">
-<h1 id="h1">Clubs and events in __CITY__</h1>
-<p class="lede">Social, beginner-friendly clubs and upcoming city events, with costs, locations and sign-up timing from each organization's own information.</p>
+<div class="hrow"><h1 id="h1">Clubs and events in __CITY__</h1><div class="lang" id="lang" role="group" aria-label="Language / Langue"></div></div>
+<p class="lede" data-t>Social, beginner-friendly clubs and upcoming city events, with costs, locations and sign-up timing from each organization's own information.</p>
 <p class="upd" id="upd"></p>
-<nav class="tabs" aria-label="Sections"><a href="#clubs" id="t-clubs">Clubs</a><a href="#events" id="t-events">Events</a></nav>
+<nav class="tabs" aria-label="Sections"><a href="#clubs" id="t-clubs" data-t>Clubs</a><a href="#events" id="t-events" data-t>Events</a></nav>
 </div></header>
 
 <div class="view" id="v-clubs">
 <div class="bar" id="bar-c"><div class="wrap">
 <div class="row">
-<input id="q" type="search" placeholder="Search clubs" aria-label="Search clubs">
-<button class="tool" id="fbtn" aria-expanded="false" aria-controls="fpanel">Filters<span class="n" id="fn"></span></button>
-<button class="tool" id="onlyStar" aria-pressed="false">Saved<span class="n" id="sn"></span></button>
+<input id="q" type="search" placeholder="Search clubs" data-ph="Search clubs|short" aria-label="Search clubs">
+<button class="tool" id="fbtn" aria-expanded="false" aria-controls="fpanel"><span data-t>Filters</span><span class="n" id="fn"></span></button>
+<button class="tool" id="onlyStar" aria-pressed="false"><span data-t>Saved</span><span class="n" id="sn"></span></button>
 </div>
 <div class="panel" id="fpanel" hidden>
-<label>City<select id="city"></select></label>
-<label>Annual cost<select id="cost"><option value="">Any</option></select></label>
-<label>Season<select id="season"><option value="">Any</option><option>Year-round</option><option>Summer</option><option>Winter</option></select></label>
-<label>Information source<select id="tier"><option value="">Any</option><option value="T1">Official websites only</option><option value="T12">Official websites and publications</option></select></label>
-<button class="reset" id="clear">Reset filters</button>
+<label><span data-t>City</span><select id="city"></select></label>
+<label><span data-t>Annual cost</span><select id="cost"><option value="">Any</option></select></label>
+<label><span data-t>Season</span><select id="season"><option value="">Any</option><option>Year-round</option><option>Summer</option><option>Winter</option></select></label>
+<label><span data-t>Information source</span><select id="tier"><option value="">Any</option><option value="T1">Official websites only</option><option value="T12">Official websites and publications</option></select></label>
+<button class="reset" id="clear" data-t>Reset filters</button>
 </div>
 <div class="chips" id="chips" role="group" aria-label="Group"></div>
 </div></div>
 <main><div class="wrap">
 <div class="count"><span id="count" aria-live="polite"></span>
-<span class="row"><button class="copy" id="showHid" aria-pressed="false" hidden></button><button class="copy" id="copy" hidden>Copy saved list</button><button class="copy" id="csv">Download list</button><span class="live" id="copied" aria-live="polite"></span>
-<label>Sort by <select id="sort"><option value="act">Group</option><option value="cost">Lowest cost</option><option value="name">Name</option></select></label></span></div>
+<span class="row"><button class="copy" id="showHid" aria-pressed="false" hidden></button><button class="copy" id="copy" hidden data-t>Copy saved list</button><button class="copy" id="csv" data-t>Download list</button><span class="live" id="copied" aria-live="polite"></span>
+<label><span data-t>Sort by</span> <select id="sort"><option value="act">Group</option><option value="cost">Lowest cost</option><option value="name">Name</option></select></label></span></div>
 <details class="side" id="dates"><summary id="dsum">Sign-up timing</summary><div><ul class="dl" id="win"></ul></div></details>
 <div class="md">
 <div id="grid"></div>
@@ -278,14 +293,14 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </div></main>
 <footer><div class="wrap fcols">
 <section>
-<h2>How these clubs were chosen</h2>
-<p>A starter set of 26, not every club in the city. Picked for cycling, tennis, pickleball, board games, D&amp;D, hiking and social groups, at a social, moderate level, with a preference for clubs that publish their own fees and schedules.</p>
-<p>Clubs are researched by hand from each club's own website, because clubs rarely publish their fees and rules in a form that can be read automatically. Each entry shows the date it was checked.</p>
-<p>Interested in something else? <a id="sugClub" href="#">Suggest a club or activity</a> and it will be researched and added.</p>
+<h2 data-t>How these clubs were chosen</h2>
+<p data-th="clubs_chosen">A starter set of 26, not every club in the city. Picked for cycling, tennis, pickleball, board games, D&amp;D, hiking and social groups, at a social, moderate level, with a preference for clubs that publish their own fees and schedules.</p>
+<p data-th="clubs_researched">Clubs are researched by hand from each club's own website, because clubs rarely publish their fees and rules in a form that can be read automatically. Each entry shows the date it was checked.</p>
+<p data-th="clubs_suggest">Interested in something else? <a id="sugClub" href="#">Suggest a club or activity</a> and it will be researched and added.</p>
 </section>
 <section>
-<h2>About this information</h2>
-<ul>
+<h2 data-t>About this information</h2>
+<ul data-th="clubs_about">
 <li>Costs are shown as each organization publishes them, in Canadian dollars. "Not listed online" means the organization does not publish a price; contact them for details.</li>
 <li>Most entries come from the club's, venue's or city's own website. A few come from community listings such as Meetup; those carry a caution in their details.</li>
 <li>Most recent check: <span id="chk"></span>. Fees and dates change, so confirm with the organization before joining.</li>
@@ -299,26 +314,27 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <div class="stale" id="stale" hidden><div class="wrap" id="staleTxt"></div></div>
 <div class="bar" id="bar-e"><div class="wrap">
 <div class="row">
-<input id="eq" type="search" placeholder="Search events" aria-label="Search events">
-<button class="tool" id="efbtn" aria-expanded="false" aria-controls="efpanel">Filters<span class="n" id="efn"></span></button>
-<button class="tool" id="eStar" aria-pressed="false">Saved<span class="n" id="esn"></span></button>
+<input id="eq" type="search" placeholder="Search events" data-ph="Search events|short" aria-label="Search events">
+<button class="tool" id="efbtn" aria-expanded="false" aria-controls="efpanel"><span data-t>Filters</span><span class="n" id="efn"></span></button>
+<button class="tool" id="eStar" aria-pressed="false"><span data-t>Saved</span><span class="n" id="esn"></span></button>
 </div>
 <div class="panel" id="efpanel" hidden>
-<label>City<select id="ecity"></select></label>
-<label>When<select id="emonth"><option value="">Any time</option><option value="w7">Next 7 days</option><option value="w30">Next 30 days</option></select></label>
-<label>Type<select id="ekind"><option value="">Any</option><option value="One-time">One-time event</option><option value="Regular">Repeats (weekly, monthly)</option><option>Festival</option><option>Seasonal</option></select></label>
-<label>Ticket price<select id="ecost"><option value="">Any</option></select></label>
-<label>Source<select id="esrc"><option value="">Any</option></select></label>
-<label class="chk"><input type="checkbox" id="eNoAI"> Hide events found by AI</label>
-<label class="chk"><input type="checkbox" id="ePast"> Include past events</label>
-<button class="reset" id="eclear">Reset filters</button>
+<label><span data-t>City</span><select id="ecity"></select></label>
+<label><span data-t>When</span><select id="emonth"><option value="">Any time</option><option value="w7">Next 7 days</option><option value="w30">Next 30 days</option></select></label>
+<label><span data-t>Type</span><select id="ekind"><option value="">Any</option><option value="One-time">One-time event</option><option value="Regular">Repeats (weekly, monthly)</option><option>Festival</option><option>Seasonal</option></select></label>
+<label><span data-t>Ticket price</span><select id="ecost"><option value="">Any</option></select></label>
+<label><span data-t>Source</span><select id="esrc"><option value="">Any</option></select></label>
+<label class="chk"><input type="checkbox" id="eNoAI"> <span data-t>Hide events found by AI</span></label>
+<label class="chk"><input type="checkbox" id="ePast"> <span data-t>Include past events</span></label>
+<button class="reset" id="eclear" data-t>Reset filters</button>
 </div>
-<div class="seg" role="group" aria-label="Which events"><button class="sg" id="mSug" aria-pressed="true">Suggested for you<span class="n" id="nSug"></span></button><button class="sg" id="mAll" aria-pressed="false">Everything<span class="n" id="nAll"></span></button></div>
+<div class="seg" role="group" aria-label="Which events"><button class="sg" id="mSug" aria-pressed="true"><span data-t>Suggested for you</span><span class="n" id="nSug"></span></button><button class="sg" id="mAll" aria-pressed="false"><span data-t>Everything</span><span class="n" id="nAll"></span></button></div>
 <div class="chips" id="echips" role="group" aria-label="Category"></div>
 </div></div>
 <main><div class="wrap">
 <div class="count"><span id="ecount" aria-live="polite"></span>
-<span class="row"><button class="copy" id="eshowHid" aria-pressed="false" hidden></button><button class="copy" id="ecopy" hidden>Copy saved list</button><button class="copy" id="ecsv">Download list</button><span class="live" id="ecopied" aria-live="polite"></span></span></div>
+<span class="row"><button class="copy" id="eshowHid" aria-pressed="false" hidden></button><button class="copy" id="ecopy" hidden data-t>Copy saved list</button><button class="copy" id="ecsv" data-t>Download list</button><span class="live" id="ecopied" aria-live="polite"></span></span></div>
+<p class="lnote" id="lnote" hidden></p>
 <details class="side" id="tlbox"><summary id="tlsum">Festivals and seasons at a glance</summary><div><ul class="tl" id="tl"></ul><div class="ax"><span></span><div id="ax"></div></div></div></details>
 <div class="md">
 <div id="egrid"></div>
@@ -327,16 +343,16 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </div></main>
 <footer><div class="wrap fcols">
 <section>
-<h2>How events get here</h2>
-<p>Every night the page reads the public calendars listed below and adds anything new for the next <span id="edays"></span> days. Sources marked <b>Read by AI</b> have no calendar, so Google Gemini reads their events page instead; those events are labelled <b>Found by AI</b> and are less reliable. Past events drop off on their own. A short list of festivals and seasonal events is added by hand from each organizer's website.</p>
+<h2 data-t>How events get here</h2>
+<p data-th="events_how">Every night the page reads the public calendars listed below and adds anything new for the next <span id="edays"></span> days. Sources marked <b>Read by AI</b> have no calendar, so Google Gemini reads their events page instead; those events are labelled <b>Found by AI</b> and are less reliable. Past events drop off on their own. A short list of festivals and seasonal events is added by hand from each organizer's website.</p>
 <ul class="srcs" id="srcs"></ul>
 <p class="stnote" id="srcNote"></p>
 </section>
 <section>
-<h2>How events are sorted</h2>
-<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories. Your interest buttons (Social groups, Outdoor, and Sports and fitness, which holds tennis and pickleball) always show, even at 0; other buttons with fewer than 5 events fold into a broader one. Each event's details still show its exact categories.</p>
-<p>Looking for something else? Use <b>Everything</b>, a category button or the search box. To change the interests or add a calendar, <a id="editCfg" href="#">edit the settings</a> or <a id="sugEvt" href="#">suggest a source</a>.</p>
-<ul>
+<h2 data-t>How events are sorted</h2>
+<p data-th="events_sorted">Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories. Your interest buttons (Social groups, Outdoor, and Sports and fitness, which holds tennis and pickleball) always show, even at 0; other buttons with fewer than 5 events fold into a broader one. Each event's details still show its exact categories.</p>
+<p data-th="events_else">Looking for something else? Use <b>Everything</b>, a category button or the search box. To change the interests or add a calendar, <a id="editCfg" href="#">edit the settings</a> or <a id="sugEvt" href="#">suggest a source</a>.</p>
+<ul data-th="events_notes">
 <li>Saved and hidden items are stored in this browser only.</li>
 <li>Dates and prices come from each organizer. Confirm with them before you go.</li>
 </ul>
@@ -348,7 +364,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <div class="shtop"><button class="shx" id="sheetX" aria-label="Close details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
 <div id="sheetBody"></div>
 </dialog>
-<div class="toast" id="toast" role="status" hidden><span id="toastTxt"></span><button id="undo">Undo</button></div>
+<div class="toast" id="toast" role="status" hidden><span id="toastTxt"></span><button id="undo" data-t>Undo</button></div>
 <script>
 {
 const D=__DATA__;
@@ -361,9 +377,52 @@ const keep=(k,s)=>{try{localStorage.setItem(k,JSON.stringify([...s]))}catch(e){}
 const pressed=id=>$(id).getAttribute('aria-pressed')==='true';
 const toggle=b=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
 const badge=(id,n)=>{$(id).textContent=n?`(${n})`:''};
-const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const fmt=s=>{const [y,m,d]=s.split('-').map(Number);return `${MN[m-1]} ${d}, ${y}`};
-const SRC={T1:'Official website',T2:'Independent publication',T3:'Community listing, not independently confirmed'};
+/* ---------- language: English is built in; other languages come from config/i18n/<code>.yml ---------- */
+const I18N=META.i18n||{};
+const LANGS=[{code:'en',name:'English',locale:'en-CA'},...Object.entries(I18N).map(([c,v])=>({code:c,name:v.name||c,locale:v.locale||c}))];
+const LANG=(()=>{const ok=c=>LANGS.some(l=>l.code===c);const q=new URLSearchParams(location.search).get('lang');
+ if(q&&ok(q)){try{localStorage.setItem('lang',q)}catch(e){}return q}
+ let s=null;try{s=localStorage.getItem('lang')}catch(e){}if(s&&ok(s))return s;
+ for(const n of navigator.languages||[navigator.language||'en']){const c=String(n).toLowerCase().split('-')[0];if(ok(c))return c}return 'en'})();
+const LOC=(LANGS.find(l=>l.code===LANG)||LANGS[0]).locale;const EN=LANG==='en';const UI=(I18N[LANG]||{}).ui||{};
+/* t('English text {n}',{n:3}): the translation if there is one, else the English. Text after | only tells two keys apart. */
+const t=(s,v)=>{let r=UI[s]??String(s).split('|')[0];return v?r.replace(/\{(\w+)\}/g,(m,k)=>v[k]!==undefined?v[k]:m):r};
+const ONE=n=>LANG==='fr'?n<2:n===1;
+const pl=(n,one,many,v)=>t(ONE(n)?one:many,{n,...v});
+const tr=(d,f)=>(d&&d.tr&&d.tr[LANG]&&d.tr[LANG][f])||(d?d[f]:'');
+document.documentElement.lang=EN?'en':LOC;
+document.querySelectorAll('[data-th]').forEach(el=>{const h=UI['html.'+el.dataset.th];if(h)el.innerHTML=h});
+document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.textContent.trim())});
+document.querySelectorAll('[aria-label],[placeholder]').forEach(el=>{for(const a of ['aria-label','placeholder'])if(el.hasAttribute(a))el.setAttribute(a,t(el.getAttribute(a)))});
+document.querySelectorAll('[data-ph]').forEach(el=>el.setAttribute('placeholder',t(el.dataset.ph)));
+document.querySelectorAll('option').forEach(o=>{if(!o.hasAttribute('value'))o.value=o.text;o.text=t(o.text)});
+document.documentElement.style.setProperty('--show',JSON.stringify(t('Show')));document.documentElement.style.setProperty('--hide',JSON.stringify(t('Hide')));
+$('lang').innerHTML=LANGS.map(l=>`<button type="button" data-lang="${esc(l.code)}" lang="${esc(l.locale)}" aria-pressed="${l.code===LANG}" aria-label="${esc(l.name)} (${esc(l.code.toUpperCase())})">${esc(l.code.toUpperCase())}</button>`).join('');
+$('lang').hidden=LANGS.length<2;
+$('lang').addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(!b||b.dataset.lang===LANG)return;try{localStorage.setItem('lang',b.dataset.lang)}catch(x){}const u=new URL(location.href);u.searchParams.delete('lang');if(u.href===location.href)location.reload();else location.replace(u.href)});
+const DF=o=>new Intl.DateTimeFormat(LOC,{timeZone:'UTC',...o});
+const cap=x=>x.charAt(0).toLocaleUpperCase(LOC)+x.slice(1);
+const MN=EN?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']:Array.from({length:12},(_,i)=>DF({month:'short'}).format(Date.UTC(2026,i,15)));
+const MNL=EN?['January','February','March','April','May','June','July','August','September','October','November','December']:Array.from({length:12},(_,i)=>cap(DF({month:'long'}).format(Date.UTC(2026,i,15))));
+const utc=s=>{const [y,m,d]=s.slice(0,10).split('-').map(Number);return Date.UTC(y,m-1,d)};
+const fmt=s=>{const [y,m,d]=s.split('-').map(Number);return EN?`${MN[m-1]} ${d}, ${y}`:DF({day:'numeric',month:'short',year:'numeric'}).format(utc(s))};
+/* clock and day text for events read from calendars (English text comes ready-made from the nightly build) */
+const clockL=(h,m)=>EN?`${h%12||12}:${String(m).padStart(2,'0')} ${h<12?'a.m.':'p.m.'}`:LANG==='fr'?(m?`${h} h ${String(m).padStart(2,'0')}`:`${h} h`):DF({hour:'numeric',minute:'2-digit'}).format(Date.UTC(2026,0,1,h,m));
+const hasT=s=>!!s&&s.includes('T');
+const clk=s=>clockL(+s.slice(11,13),+s.slice(14,16));
+const dayL=(s,yr)=>DF({weekday:'short',day:'numeric',month:'short',...(yr?{year:'numeric'}:{})}).format(utc(s));
+const rangeL=(a,b)=>{const ta=clk(a),tb=hasT(b)&&b.slice(0,10)===a.slice(0,10)?clk(b):'';return ta&&tb?t('{a} to {b}|time',{a:ta,b:tb}):ta};
+const whenOf=d=>{if(EN||!d.auto||!d.t0)return tr(d,'when');
+ if(d.kind==='Regular'&&d.dates&&d.dates.length){const ds=d.dates;let w=t('Next: {day}',{day:dayL(ds[0])})+(hasT(ds[0])?', '+rangeL(ds[0],d.t1):'');
+  if(ds.length>1)w+=t('; then {days}',{days:ds.slice(1,4).map(x=>dayL(x)).join(', ')});if(d.nd>4)w+=t(' and {n} more dates to {day}',{n:d.nd-4,day:dayL(d.last)});return w}
+ if(d.end)return t('{a} to {b}|dates',{a:dayL(d.t0,1),b:dayL(d.t1||d.end,1)});
+ return dayL(d.t0,1)+(hasT(d.t0)?', '+rangeL(d.t0,d.t1):'')};
+const timeOf=d=>EN||!d.auto?d.time:(hasT(d.t0)?rangeL(d.t0,d.t1):'');
+const whyOf=d=>{if(EN)return d.why;const b={hand:t('hand-picked as a notable city event.'),cal:t("it is on {src}'s own calendar.",{src:d.src}),ai:t("Gemini found it on {src}'s page.",{src:d.src})}[d.wb]||'';const m=d.wm||[];
+ const g=m.length?t('Matches your interests: {list}.',{list:m.map(([c,k])=>k?t('{cat} ("{kw}")',{cat:t(c),kw:k}):t(c)).join(', ')})
+  :d.cats.length?t('Not one of your suggested interests. Listed under {cats}; {base}',{cats:d.cats.map(c=>t(c)).join(', '),base:b}):t("Doesn't match any interest category yet; {base}",{base:b});
+ const n=d.auto?'':((d.tr&&d.tr[LANG]&&d.tr[LANG].why)||d.note||'');return (n?n+' ':'')+g};
+const SRC={T1:t('Official website'),T2:t('Independent publication'),T3:t('Community listing, not independently confirmed')};
 const svg=(p,f)=>`<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`;
 const I={
  mark:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -376,54 +435,54 @@ const I={
  copy:svg('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>'),
  check:svg('<path d="m5 12.5 4.5 4.5L19 7"/>')};
 const chipRow=(all,sel,lab=x=>x)=>`<button class="chip" data-a="" aria-pressed="${sel.size==0}">All</button>`+all.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${sel.has(a)}">${esc(lab(a))}</button>`).join('');
-const copyTo=async(txt,out,n)=>{try{await navigator.clipboard.writeText(txt);$(out).textContent=`Copied ${n} item${n>1?'s':''}`}catch(e){$(out).textContent='Copying is blocked in this browser'}};
+const copyTo=async(txt,out,n)=>{try{await navigator.clipboard.writeText(txt);$(out).textContent=pl(n,'Copied {n} item','Copied {n} items')}catch(e){$(out).textContent=t('Copying is blocked in this browser')}};
 const toggleSet=(set,a)=>{if(!a)set.clear();else set.has(a)?set.delete(a):set.add(a)};
-const hidBtn=(id,n,on)=>{const b=$(id);b.hidden=!n;b.textContent=on?`Hide ${n} hidden`:`Show ${n} hidden`};
+const hidBtn=(id,n,on)=>{const b=$(id);b.hidden=!n;b.textContent=on?pl(n,'Hide {n} hidden','Hide {n} hidden|many'):pl(n,'Show {n} hidden','Show {n} hidden|many')};
 let undoFn=null,toastT=0;
 const toast=(msg,fn)=>{$('toastTxt').textContent=msg;undoFn=fn;$('toast').hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{$('toast').hidden=true;undoFn=null},7000)};
 $('undo').addEventListener('click',()=>{if(undoFn)undoFn();$('toast').hidden=true;undoFn=null});
 const cell=(label,val)=>`<div class="c" data-l="${label}"><span class="clip">${val}</span></div>`;
-const notListed='<span class="muted">Not listed online</span>';
-const rowSave=(id,name,on)=>`<button class="sv" data-s="${esc(id)}" aria-pressed="${on}" aria-label="${on?'Saved':'Save'}: ${esc(name)}">${I.mark}<span>${on?'Saved':'Save'}</span></button>`;
+const notListed=`<span class="muted">${esc(t('Not listed online'))}</span>`;
+const rowSave=(id,name,on)=>`<button class="sv" data-s="${esc(id)}" aria-pressed="${on}" aria-label="${esc(on?t('Saved'):t('Save'))}: ${esc(name)}">${I.mark}<span>${esc(on?t('Saved'):t('Save'))}</span></button>`;
 const pick=(k,id,name)=>`<h3><button class="pick" data-pick="${esc(id)}" aria-controls="${k==='c'?'det':'edet'}">${esc(name)}</button></h3>`;
 
 /* ---------- calendar and email ---------- */
 const enc=encodeURIComponent;
 const ymd=s=>s.replace(/-/g,'');
-const nextDay=s=>{const [y,m,d]=s.split('-').map(Number);const t=new Date(Date.UTC(y,m-1,d+1));return t.toISOString().slice(0,10)};
+const nextDay=s=>{const [y,m,d]=s.split('-').map(Number);const x=new Date(Date.UTC(y,m-1,d+1));return x.toISOString().slice(0,10)};
 const PLANS={};
 const planBox=(id,P,saved)=>{PLANS[id]=P;const g=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${enc(P.title)}${P.start?`&dates=${ymd(P.start)}/${ymd(nextDay(P.end||P.start))}`:''}&details=${enc(P.body)}&location=${enc(P.loc)}`;
 const o=`https://outlook.live.com/calendar/0/deeplink/compose?subject=${enc(P.title)}${P.start?`&startdt=${P.start}&enddt=${nextDay(P.end||P.start)}&allday=true`:''}&body=${enc(P.body)}&location=${enc(P.loc)}`;
-const su=`Interested? ${P.name}`,bd=`I found this and thought of you. Interested?\n\n${P.body}`;
-return `<section class="plan" aria-label="Add to calendar or send">
-${saved?`<div class="ok"><i>${I.check}</i><div><b>${esc(P.name)} is saved</b><span>Add it to your calendar or send it to someone?</span></div></div>`:''}
-<h3>Add to calendar</h3>
-<div class="ag"><a class="act" href="${esc(g)}" target="_blank" rel="noopener">${I.calp}Google Calendar</a><a class="act" href="${esc(o)}" target="_blank" rel="noopener">${I.calp}Outlook calendar</a><button class="act ics" data-ics="${esc(id)}">${I.dl}<span>Calendar file<em>For Apple and other apps</em></span></button></div>
-${P.start?'':'<p class="note">No fixed date yet, so you pick the day in your calendar.</p>'}
-<h3 style="margin-top:16px">Send to someone</h3>
-<div class="ag"><a class="act" href="${esc(`https://mail.google.com/mail/?view=cm&fs=1&su=${enc(su)}&body=${enc(bd)}`)}" target="_blank" rel="noopener">${I.mail}Email with Gmail</a><a class="act" href="${esc(`mailto:?subject=${enc(su)}&body=${enc(bd)}`)}">${I.send}<span>Email app<em>Your default mail app</em></span></a><button class="act" data-cp="${esc(id)}">${I.copy}<span>Copy details<em>Paste into a text or chat</em></span></button></div>
-<p class="note">Nothing is sent automatically. You choose who to email.</p>
+const su=t('Interested? {name}',{name:P.name}),bd=`${t('I found this and thought of you. Interested?')}\n\n${P.body}`;
+return `<section class="plan" aria-label="${esc(t('Add to calendar or send'))}">
+${saved?`<div class="ok"><i>${I.check}</i><div><b>${esc(t('{name} is saved',{name:P.name}))}</b><span>${esc(t('Add it to your calendar or send it to someone?'))}</span></div></div>`:''}
+<h3>${esc(t('Add to calendar'))}</h3>
+<div class="ag"><a class="act" href="${esc(g)}" target="_blank" rel="noopener">${I.calp}${esc(t('Google Calendar'))}</a><a class="act" href="${esc(o)}" target="_blank" rel="noopener">${I.calp}${esc(t('Outlook calendar'))}</a><button class="act ics" data-ics="${esc(id)}">${I.dl}<span>${esc(t('Calendar file'))}<em>${esc(t('For Apple and other apps'))}</em></span></button></div>
+${P.start?'':`<p class="note">${esc(t('No fixed date yet, so you pick the day in your calendar.'))}</p>`}
+<h3 style="margin-top:16px">${esc(t('Send to someone'))}</h3>
+<div class="ag"><a class="act" href="${esc(`https://mail.google.com/mail/?view=cm&fs=1&su=${enc(su)}&body=${enc(bd)}`)}" target="_blank" rel="noopener">${I.mail}${esc(t('Email with Gmail'))}</a><a class="act" href="${esc(`mailto:?subject=${enc(su)}&body=${enc(bd)}`)}">${I.send}<span>${esc(t('Email app'))}<em>${esc(t('Your default mail app'))}</em></span></a><button class="act" data-cp="${esc(id)}">${I.copy}<span>${esc(t('Copy details'))}<em>${esc(t('Paste into a text or chat'))}</em></span></button></div>
+<p class="note">${esc(t('Nothing is sent automatically. You choose who to email.'))}</p>
 <p class="note st2" aria-live="polite"></p></section>`};
-const clubPlan=d=>({name:d.name,title:d.signup_date?`Sign up: ${d.name}`:d.name,start:d.signup_date||'',end:'',loc:d.location,
- body:[`${d.name} (${d.activity})`,`Sign-up: ${d.act_by||'Any time'}`,`Cost: ${d.cost||'Not listed online'}`,`Where: ${d.location}`,`More: ${d.url}`].join('\n')});
-const evPlan=d=>({name:d.name,title:d.date_status==='Confirmed'?d.name:`${d.name} (dates to confirm)`,start:d.start,end:d.kind==='Regular'?'':d.end,loc:d.location,
- body:[d.name,`When: ${d.when}`,`Cost: ${d.cost||'Not listed online'}`,`Where: ${d.location}`,`More: ${d.url}`].join('\n')});
+const clubPlan=d=>{const nm=tr(d,'name');return {name:nm,title:d.signup_date?t('Sign up: {name}',{name:nm}):nm,start:d.signup_date||'',end:'',loc:tr(d,'location'),
+ body:[`${nm} (${t(d.activity)})`,t('Sign-up: {v}',{v:tr(d,'act_by')||t('Any time')}),t('Cost: {v}',{v:tr(d,'cost')||t('Not listed online')}),t('Where: {v}',{v:tr(d,'location')}),t('More: {v}',{v:d.url})].join('\n')}};
+const evPlan=d=>{const nm=tr(d,'name');return {name:nm,title:d.date_status==='Confirmed'?nm:t('{name} (dates to confirm)',{name:nm}),start:d.start,end:d.kind==='Regular'?'':d.end,loc:tr(d,'location'),
+ body:[nm,t('When: {v}',{v:whenOf(d)}),t('Cost: {v}',{v:tr(d,'cost')||t('Not listed online')}),t('Where: {v}',{v:tr(d,'location')}),t('More: {v}',{v:d.url})].join('\n')}};
 const icsText=P=>{const e=v=>String(v).replace(/\\/g,'\\\\').replace(/[,;]/g,m=>'\\'+m).replace(/\n/g,'\\n');
 return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Clubs and events//EN','BEGIN:VEVENT',`UID:${Date.now()}-${Math.random().toString(36).slice(2)}@clubs-events`,
 `DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z`,`DTSTART;VALUE=DATE:${ymd(P.start)}`,`DTEND;VALUE=DATE:${ymd(nextDay(P.end||P.start))}`,
 `SUMMARY:${e(P.title)}`,`LOCATION:${e(P.loc)}`,`DESCRIPTION:${e(P.body)}`,'END:VEVENT','END:VCALENDAR'].join('\r\n')};
 const saveFile=(name,text,type)=>{const u=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)};
-const planClick=e=>{const t=e.target;const out=()=>t.closest('.plan')?.querySelector('.st2')||{};
-const cp=t.closest('[data-cp]');if(cp){const P=PLANS[cp.dataset.cp],o=out();navigator.clipboard.writeText(P.body).then(()=>{o.textContent='Details copied. Paste them into a message.'},()=>{o.textContent='Copying is blocked in this browser.'});return true}
-const ic=t.closest('[data-ics]');if(ic){const P=PLANS[ic.dataset.ics],o=out();
-if(!P.start){o.textContent='No fixed date yet, so use Google Calendar or Outlook and pick a day.';return true}
-saveFile(`${P.name.replace(/[^\w ]+/g,'').trim().slice(0,60)||'event'}.ics`,icsText(P),'text/calendar');o.textContent='Calendar file downloaded. Open it to add the event.';return true}
+const planClick=e=>{const tg=e.target;const out=()=>tg.closest('.plan')?.querySelector('.st2')||{};
+const cp=tg.closest('[data-cp]');if(cp){const P=PLANS[cp.dataset.cp],o=out();navigator.clipboard.writeText(P.body).then(()=>{o.textContent=t('Details copied. Paste them into a message.')},()=>{o.textContent=t('Copying is blocked in this browser.')});return true}
+const ic=tg.closest('[data-ics]');if(ic){const P=PLANS[ic.dataset.ics],o=out();
+if(!P.start){o.textContent=t('No fixed date yet, so use Google Calendar or Outlook and pick a day.');return true}
+saveFile(`${P.name.replace(/[^\w ]+/g,'').trim().slice(0,60)||'event'}.ics`,icsText(P),'text/calendar');o.textContent=t('Calendar file downloaded. Open it to add the event.');return true}
 return false};
 
 /* ---------- two-line limit with "more" ---------- */
 const markClips=root=>{for(const c of root.querySelectorAll('.clip')){const host=c.parentElement;if(host.querySelector(':scope>.cut'))continue;
-if(c.scrollHeight>c.clientHeight+2){const b=document.createElement('button');b.className='cut';b.type='button';b.textContent='more';b.setAttribute('aria-expanded','false');
-b.addEventListener('click',ev=>{ev.stopPropagation();const o=host.classList.toggle('open');b.textContent=o?'less':'more';b.setAttribute('aria-expanded',o)});host.appendChild(b)}}};
+if(c.scrollHeight>c.clientHeight+2){const b=document.createElement('button');b.className='cut';b.type='button';b.textContent=t('more');b.setAttribute('aria-expanded','false');
+b.addEventListener('click',ev=>{ev.stopPropagation();const o=host.classList.toggle('open');b.textContent=o?t('less'):t('more');b.setAttribute('aria-expanded',o)});host.appendChild(b)}}};
 
 /* ---------- details panel / sheet ---------- */
 const wide=matchMedia('(min-width:1080px)');
@@ -433,21 +492,21 @@ const fact=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
 let starred,hidden,estar,ehidden;
 const detailHTML=(k,d)=>{const sv=k==='c'?starred.has(d.id):estar.has(d.id),gone=k==='c'?hidden.has(d.id):ehidden.has(d.id),just=ST[k].just===d.id&&sv;
 const T=wide.matches?'':' id="sheetTitle"';
-const top=k==='c'?`<p class="k">${esc(d.activity)}${d.kind&&d.kind!=='Club'?`, ${esc(d.kind.toLowerCase())}`:''}</p><h2${T}>${esc(d.name)}</h2>`
- :`<p class="k">${esc(KIND[d.kind]||d.kind)}${isPast(d)?', already happened':''}</p><h2${T}>${esc(d.name)}</h2><p class="st">${esc(d.when)}</p>`;
-const facts=k==='c'?fact('Cost',d.cost?esc(d.cost):notListed)+fact('Sign-up',esc(d.act_by||'Any time'))+fact('Where',esc(d.location))+fact('Season',esc([d.season,d.season_note].filter(Boolean).join('. ')))+fact('Level',esc(d.level))+fact('Schedule',esc(d.schedule))+fact('Requirements',esc(d.rules))+fact('Good to know',esc(d.flags))+fact('Why listed',esc(d.fit))
- :fact('Dates',DS[d.date_status]?esc(DS[d.date_status]):'')+fact('Time',esc(d.time))+fact('Cost',d.cost?esc(d.cost):notListed)+fact('Price note',esc(d.cost_note))+fact('Where',d.location?esc(d.location):notListed)+fact('About',d.desc?`<span class="desc">${esc(d.desc)}</span>`:'')+fact('Categories',d.cats.length?esc(d.cats.join(', ')):'<span class="muted">None yet</span>')+fact('Why it\'s here',esc(d.why));
-const web=k==='c'?(d.tier==='T1'?'Club website':'Listing page'):'Event page';
+const top=k==='c'?`<p class="k">${esc(t(d.activity))}${d.kind&&d.kind!=='Club'?`, ${esc(t(d.kind).toLocaleLowerCase(LOC))}`:''}</p><h2${T}>${esc(tr(d,'name'))}</h2>`
+ :`<p class="k">${esc(t(KIND[d.kind]||d.kind))}${isPast(d)?esc(t(', already happened')):''}</p><h2${T}>${esc(tr(d,'name'))}</h2><p class="st">${esc(whenOf(d))}</p>`;
+const facts=k==='c'?fact(t('Cost'),tr(d,'cost')?esc(tr(d,'cost')):notListed)+fact(t('Sign-up'),esc(tr(d,'act_by')||t('Any time')))+fact(t('Where'),esc(tr(d,'location')))+fact(t('Season'),esc([d.season&&t(d.season),tr(d,'season_note')].filter(Boolean).join('. ')))+fact(t('Level'),esc(tr(d,'level')))+fact(t('Schedule'),esc(tr(d,'schedule')))+fact(t('Requirements'),esc(tr(d,'rules')))+fact(t('Good to know'),esc(tr(d,'flags')))+fact(t('Why listed'),esc(tr(d,'fit')))
+ :fact(t('Dates'),DS[d.date_status]?esc(t(DS[d.date_status])):'')+fact(t('Time'),esc(timeOf(d)))+fact(t('Cost'),tr(d,'cost')?esc(tr(d,'cost')):notListed)+fact(t('Price note'),esc(tr(d,'cost_note')))+fact(t('Where'),d.location?esc(tr(d,'location')):notListed)+fact(t('About'),d.desc?`<span class="desc">${esc(d.desc)}</span>`:'')+fact(t('Categories'),d.cats.length?esc(d.cats.map(c=>t(c)).join(', ')):`<span class="muted">${esc(t('None yet'))}</span>`)+fact(t("Why it's here"),esc(whyOf(d)));
+const web=k==='c'?(d.tier==='T1'?t('Club website'):t('Listing page')):t('Event page');
 return `<div class="dt" data-k="${k}" data-id="${esc(d.id)}">${top}
-<div class="da"><button class="btn pri" data-dsave aria-pressed="${sv}">${I.mark}${sv?'Saved':'Save'}</button><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${I.out}${web}</a></div>
+<div class="da"><button class="btn pri" data-dsave aria-pressed="${sv}">${I.mark}${esc(sv?t('Saved'):t('Save'))}</button><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${I.out}${web}</a></div>
 <dl class="facts">${facts}</dl>
 ${planBox(d.id,k==='c'?clubPlan(d):evPlan(d),just)}
-<div class="src"><p>Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></p><p>${k==='e'&&d.ai?`Found by AI (Google Gemini) reading this page, ${esc(fmt(d.checked))}. Less reliable than an official calendar.`:k==='e'&&d.auto?`Read automatically from the organizer's public calendar, ${esc(fmt(d.checked))}.`:`${esc(SRC[d.tier]||'')}, checked ${esc(fmt(d.checked))}.`}</p>${d.risk?`<p class="caution">Caution: ${esc(d.risk)}</p>`:''}
-<button class="nb" data-dhide>${gone?'Show this again':'Not interested, hide it'}</button></div></div>`};
+<div class="src"><p>${esc(t('Source:'))} <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></p><p>${esc(k==='e'&&d.ai?t('Found by AI (Google Gemini) reading this page, {date}. Less reliable than an official calendar.',{date:fmt(d.checked)}):k==='e'&&d.auto?t("Read automatically from the organizer's public calendar, {date}.",{date:fmt(d.checked)}):t('{src}, checked {date}.',{src:SRC[d.tier]||'',date:fmt(d.checked)}))}</p>${d.risk?`<p class="caution">${esc(t('Caution: {v}',{v:t(tr(d,'risk'))}))}</p>`:''}
+<button class="nb" data-dhide>${esc(gone?t('Show this again'):t('Not interested, hide it'))}</button></div></div>`};
 const find=(k,id)=>(k==='c'?D:E).find(x=>x.id===id);
 const markSel=k=>{const g=$(k==='c'?'grid':'egrid');for(const li of g.querySelectorAll('.it')){const on=wide.matches&&li.dataset.id===ST[k].sel;li.classList.toggle('sel',on);const p=li.querySelector('.pick');on?p.setAttribute('aria-current','true'):p.removeAttribute('aria-current')}};
 const paintDetail=k=>{const box=$(k==='c'?'det':'edet');const d=ST[k].sel&&find(k,ST[k].sel);
-box.innerHTML=d?detailHTML(k,d):`<p class="dempty">Nothing to show. Change the search or filters to see ${k==='c'?'club':'event'} details here.</p>`;box.scrollTop=0;markSel(k)};
+box.innerHTML=d?detailHTML(k,d):`<p class="dempty">${esc(k==='c'?t('Nothing to show. Change the search or filters to see club details here.'):t('Nothing to show. Change the search or filters to see event details here.'))}</p>`;box.scrollTop=0;markSel(k)};
 const show=(k,id,{just=false,scroll=false}={})=>{ST[k].sel=id;ST[k].just=just?id:null;const d=find(k,id);if(!d)return;
 if(wide.matches){paintDetail(k);if(just){const pl=$(k==='c'?'det':'edet').querySelector('.plan');pl&&pl.scrollIntoView({block:'nearest'})}if(scroll){const li=$(k==='c'?'grid':'egrid').querySelector(`.it[data-id="${CSS.escape(id)}"]`);li&&li.scrollIntoView({block:'nearest'})}return}
 $('sheetBody').innerHTML=detailHTML(k,d);sheet.dataset.k=k;if(!sheet.open)sheet.showModal();sheet.scrollTop=0;
@@ -457,10 +516,10 @@ $('sheetX').addEventListener('click',()=>sheet.close());
 sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.close()});
 sheet.addEventListener('close',()=>{const k=sheet.dataset.k;const b=k&&$(k==='c'?'grid':'egrid').querySelector(`.pick[data-pick="${CSS.escape(ST[k].sel||'')}"]`);b&&b.focus({preventScroll:true})});
 const setSave=(k,id)=>{const set=k==='c'?starred:estar;const was=set.has(id);was?set.delete(id):set.add(id);keep(k==='c'?'clubStars':'eventStars',set);return !was};
-const doHide=(k,id)=>{const set=k==='c'?hidden:ehidden,key=k==='c'?'clubHidden':'eventHidden',rr=k==='c'?render:erender;const name=(find(k,id)||{}).name||'Item';
+const doHide=(k,id)=>{const set=k==='c'?hidden:ehidden,key=k==='c'?'clubHidden':'eventHidden',rr=k==='c'?render:erender;const name=tr(find(k,id),'name')||t('Item');
 if(sheet.open)sheet.close();
-if(set.has(id)){set.delete(id);keep(key,set);rr();refreshOpen(k);toast(`${name} is shown again.`,()=>{set.add(id);keep(key,set);rr();refreshOpen(k)});return}
-set.add(id);keep(key,set);rr();refreshOpen(k);toast(`Hidden: ${name}.`,()=>{set.delete(id);keep(key,set);rr();show(k,id)})};
+if(set.has(id)){set.delete(id);keep(key,set);rr();refreshOpen(k);toast(t('{name} is shown again.',{name}),()=>{set.add(id);keep(key,set);rr();refreshOpen(k)});return}
+set.add(id);keep(key,set);rr();refreshOpen(k);toast(t('Hidden: {name}.',{name}),()=>{set.delete(id);keep(key,set);rr();show(k,id)})};
 const detailClick=e=>{const dt=e.target.closest('.dt');if(!dt)return;const k=dt.dataset.k,id=dt.dataset.id;
 if(planClick(e))return;
 if(e.target.closest('[data-dsave]')){const now=setSave(k,id);(k==='c'?render:erender)();ST[k].just=now?id:null;refreshOpen(k);const b=(wide.matches?$(k==='c'?'det':'edet'):sheet).querySelector('[data-dsave]');b&&b.focus();if(now){const pl=(wide.matches?$(k==='c'?'det':'edet'):sheet).querySelector('.plan');pl&&pl.scrollIntoView({block:'nearest'})}return}
@@ -481,35 +540,36 @@ const bands=["Free","Under $50/yr","$50-$200/yr","Over $200/yr","Pay per visit",
 const bandLabel={"Under $50/yr":"Under $50 a year","$50-$200/yr":"$50 to $200 a year","Over $200/yr":"Over $200 a year","Not published":"Not listed online"};
 let actSel=new Set();
 $('city').innerHTML=[...new Set([META.city,...D.map(d=>d.city)])].map(c=>`<option>${esc(c)}</option>`).join('');
-$('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(bandLabel[b]||b)}</option>`).join('');
+$('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(t(bandLabel[b]||b))}</option>`).join('');
 $('chk').textContent=fmt(CHECKED);$('sugClub').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest a club: ')}`;
 const inCity=()=>D.filter(d=>d.city===$('city').value);
-const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
-const wins=()=>{const w=inCity().filter(d=>d.act_by);$('dsum').textContent=`Sign-up timing for ${w.length} clubs`;
-$('win').innerHTML=w.map(d=>`<li><button data-go="${esc(d.id)}">${esc(d.name)}</button><span>${esc(d.act_by)}</span></li>`).join('')};
-const HEAD='<div class="head" aria-hidden="true"><span>Club and sign-up</span><span>Where</span><span>Cost</span><span></span></div>';
+const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">${esc(t('All'))}</button>`+acts.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(t(a))}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
+const wins=()=>{const w=inCity().filter(d=>d.act_by);$('dsum').textContent=pl(w.length,'Sign-up timing for {n} club','Sign-up timing for {n} clubs');
+$('win').innerHTML=w.map(d=>`<li><button data-go="${esc(d.id)}">${esc(tr(d,'name'))}</button><span>${esc(tr(d,'act_by'))}</span></li>`).join('')};
+const HEAD=`<div class="head" aria-hidden="true"><span>${esc(t('Club and sign-up'))}</span><span>${esc(t('Where'))}</span><span>${esc(t('Cost'))}</span><span></span></div>`;
 const item=(d,g)=>`<li class="it${hidden.has(d.id)?' gone':''}" data-id="${esc(d.id)}">
-<div class="nm"><span class="kick">${esc(d.activity)}</span>${pick('c',d.id,d.name)}${hidden.has(d.id)?'<span class="tag">Hidden</span>':''}
-<div class="su"><span class="clip">Sign-up: ${d.act_by?esc(d.act_by):'Any time'}</span></div>
-<a class="web" href="${esc(d.url)}" target="_blank" rel="noopener">${d.tier==='T1'?'Club website':'Listing page'}${I.out}</a></div>
-${cell('Where',esc(d.location))}
-${cell('Cost',d.cost?esc(d.cost):notListed)}
-${rowSave(d.id,d.name,starred.has(d.id))}</li>`;
+<div class="nm"><span class="kick">${esc(t(d.activity))}</span>${pick('c',d.id,tr(d,'name'))}${hidden.has(d.id)?`<span class="tag">${esc(t('Hidden'))}</span>`:''}
+<div class="su"><span class="clip">${esc(t('Sign-up: {v}',{v:tr(d,'act_by')||t('Any time')}))}</span></div>
+<a class="web" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.tier==='T1'?t('Club website'):t('Listing page'))}${I.out}</a></div>
+${cell(esc(t('Where')),esc(tr(d,'location')))}
+${cell(esc(t('Cost')),tr(d,'cost')?esc(tr(d,'cost')):notListed)}
+${rowSave(d.id,tr(d,'name'),starred.has(d.id))}</li>`;
+const ctext=d=>[...Object.values(d).filter(v=>typeof v!=='object'),...Object.values((d.tr&&d.tr[LANG])||{}),t(d.activity),t(d.group),d.kind&&t(d.kind)].join(' ').toLocaleLowerCase(LOC);
 const costKey=d=>d.cost_band==='Free'?0:d.cost_num!=null?d.cost_num:d.cost_band==='Pay per visit'?1:1e6;
 const render=()=>{const q=$('q').value.trim().toLowerCase(),cost=$('cost').value,se=$('season').value,ti=$('tier').value,os=pressed('onlyStar'),so=$('sort').value,sh=pressed('showHid');
 badge('fn',[cost,se,ti].filter(Boolean).length);badge('sn',starred.size);
-let r=inCity().filter(d=>(!actSel.size||actSel.has(d.group))&&(!cost||d.cost_band===cost)&&(!se||d.season===se)&&(!ti||(ti==='T1'?d.tier==='T1':d.tier!=='T3'))&&(!os||starred.has(d.id))&&(os||sh||!hidden.has(d.id))&&(!q||Object.values(d).join(' ').toLowerCase().includes(q)));
+let r=inCity().filter(d=>(!actSel.size||actSel.has(d.group))&&(!cost||d.cost_band===cost)&&(!se||d.season===se)&&(!ti||(ti==='T1'?d.tier==='T1':d.tier!=='T3'))&&(!os||starred.has(d.id))&&(os||sh||!hidden.has(d.id))&&(!q||ctext(d).includes(q)));
 if(so==='cost')r=[...r].sort((a,b)=>costKey(a)-costKey(b));
-if(so==='name')r=[...r].sort((a,b)=>a.name.localeCompare(b.name));
+if(so==='name')r=[...r].sort((a,b)=>tr(a,'name').localeCompare(tr(b,'name'),LOC));
 const tot=inCity().length;
-$('count').textContent=os?`${r.length} saved club${r.length===1?'':'s'}`:r.length===tot?`${tot} clubs`:`Showing ${r.length} of ${tot} clubs`;
+$('count').textContent=os?pl(r.length,'{n} saved club','{n} saved clubs'):r.length===tot?pl(tot,'{n} club','{n} clubs'):t('Showing {n} of {tot} clubs',{n:r.length,tot});
 $('copy').hidden=!os||!starred.size;hidBtn('showHid',hidden.size,sh);
 let html='',order=[];
-if(!r.length)html=os&&!starred.size?'<p class="empty">No saved clubs yet. Select Save on any club to add it here.</p>':'<p class="empty">No clubs match. Try other words or reset the filters.</p>';
-else if(so==='act'){html='<div class="list clubs">'+HEAD;for(const a of acts){const g=r.filter(d=>d.group===a);if(g.length){order.push(...g.map(d=>d.id));html+=`<section class="grp"><h2>${esc(a)}<span>${g.length}</span></h2><ul class="list">${g.map(d=>item(d,1)).join('')}</ul></section>`}}html+='</div>'}
+if(!r.length)html=`<p class="empty">${esc(os&&!starred.size?t('No saved clubs yet. Select Save on any club to add it here.'):t('No clubs match. Try other words or reset the filters.'))}</p>`;
+else if(so==='act'){html='<div class="list clubs">'+HEAD;for(const a of acts){const g=r.filter(d=>d.group===a);if(g.length){order.push(...g.map(d=>d.id));html+=`<section class="grp"><h2>${esc(t(a))}<span>${g.length}</span></h2><ul class="list">${g.map(d=>item(d,1)).join('')}</ul></section>`}}html+='</div>'}
 else{order=r.map(d=>d.id);html=`<div class="list clubs">${HEAD}<ul class="list">${r.map(d=>item(d,0)).join('')}</ul></div>`}
 $('grid').innerHTML=html;markClips($('grid'));syncSel('c',order)};
-const all=()=>{$('h1').textContent=`Clubs and events in ${$('city').value}`;chips();wins();render()};
+const all=()=>{$('h1').textContent=t('Clubs and events in {city}',{city:$('city').value});document.title=$('h1').textContent;chips();wins();render()};
 $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;toggleSet(actSel,b.dataset.a);chips();render();$('chips').querySelector(`[data-a="${CSS.escape(b.dataset.a)}"]`)?.focus()});
 $('grid').addEventListener('click',listClick('c'));
 ['cost','season','tier','sort'].forEach(id=>$(id).addEventListener('change',render));
@@ -524,11 +584,11 @@ $('win').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!
 const id=b.dataset.go,li=$('grid').querySelector(`.it[data-id="${CSS.escape(id)}"]`);if(!li)return;
 li.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
 if(wide.matches)show('c',id);li.classList.add('hl');setTimeout(()=>li.classList.remove('hl'),2500);li.querySelector('.pick').focus({preventScroll:true})});
-$('copy').addEventListener('click',()=>{const s=D.filter(d=>starred.has(d.id));copyTo(s.map(d=>`${d.name} (${d.activity}): ${d.cost||'cost not listed online'}. ${d.url}`).join('\n'),'copied',s.length)});
+$('copy').addEventListener('click',()=>{const s=D.filter(d=>starred.has(d.id));copyTo(s.map(d=>`${tr(d,'name')} (${t(d.activity)}): ${tr(d,'cost')||t('cost not listed online')}. ${d.url}`).join('\n'),'copied',s.length)});
 
 /* ---------- events ---------- */
 const pad=n=>String(n).padStart(2,'0');
-const t=new Date();const today=`${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`;
+const t0=new Date();const today=`${t0.getFullYear()}-${pad(t0.getMonth()+1)}-${pad(t0.getDate())}`;
 const isPast=d=>{const e=d.end||d.start;return !!e&&e<today};
 const day=s=>{const [y,m,dd]=s.split('-').map(Number);return Date.UTC(y,m-1,dd)};
 const addDays=n=>new Date(day(today)+n*864e5).toISOString().slice(0,10);
@@ -541,57 +601,61 @@ const GORDER=META.groups.map(g=>g.name),GFOLD=Object.fromEntries(META.groups.map
 /* fold any button with fewer than 5 events in the current view into its fold_into button */
 const foldGroups=items=>{const sets=Object.fromEntries(GORDER.map(g=>[g,new Set()]));items.forEach((d,i)=>d.groups.forEach(g=>(sets[g]||(sets[g]=new Set())).add(i)));
 const map=Object.fromEntries(Object.keys(sets).map(g=>[g,g]));let moved=true;
-while(moved){moved=false;for(const g of GORDER){const t=GFOLD[g];if(t&&map[g]===g&&sets[g].size>0&&sets[g].size<5){sets[g].forEach(i=>sets[t].add(i));sets[g].clear();for(const k in map)if(map[k]===g)map[k]=t;moved=true}}}
+while(moved){moved=false;for(const g of GORDER){const into=GFOLD[g];if(into&&map[g]===g&&sets[g].size>0&&sets[g].size<5){sets[g].forEach(i=>sets[into].add(i));sets[g].clear();for(const k in map)if(map[k]===g)map[k]=into;moved=true}}}
 return {map,counts:Object.fromEntries(Object.entries(sets).map(([g,v])=>[g,v.size]))}};
 const inGroups=(d,sel)=>d.groups.some(g=>sel.has(GMAP[g]||g));
 let mode=localStorage.getItem('eventMode')||'sug';
 const ecostLabel={"$50 and up":"$50 or more","Not published":"Not listed online"};
 const cities=[...new Set([META.default_city,...E.map(d=>d.city)])].filter(Boolean);
 $('ecity').innerHTML=cities.map(c=>`<option>${esc(c)}</option>`).join('');
-$('ecost').innerHTML+=["Free","Under $50","$50 and up","Varies","Not published"].map(b=>`<option value="${esc(b)}">${esc(ecostLabel[b]||b)}</option>`).join('');
+$('ecost').innerHTML+=["Free","Under $50","$50 and up","Varies","Not published"].map(b=>`<option value="${esc(b)}">${esc(t(ecostLabel[b]||b))}</option>`).join('');
 $('esrc').innerHTML+=[...new Set(E.map(d=>d.src))].sort().map(x=>`<option>${esc(x)}</option>`).join('');
 const months=[...new Set(E.filter(d=>d.start&&!isPast(d)).map(d=>(d.start<today?today:nextOf(d)).slice(0,7)))].sort();
 $('emonth').innerHTML+=months.map(m=>`<option value="${m}">${MN[+m.slice(5)-1]} ${m.slice(0,4)}</option>`).join('');
 $('edays').textContent=META.days_ahead;
-$('mineList').textContent=META.mine.join(', ');
+$('mineList').textContent=META.mine.map(c=>t(c)).join(', ');
+if(!EN){$('lnote').hidden=false;$('lnote').textContent=t('Events read automatically from public calendars stay in their original language, usually English.')}
 $('editCfg').href=`${GH}/tree/main/config`;
 $('sugEvt').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest an event source: ')}`;
 /* update line and quiet status */
-const fmtStamp=s=>{const [d,tm]=s.split('T');const [h,m]=tm.slice(0,5).split(':').map(Number);return `${fmt(d)} at ${h%12||12}:${pad(m)} ${h<12?'a.m.':'p.m.'}`};
+const fmtStamp=s=>{const [d,tm]=s.split('T');const [h,m]=tm.slice(0,5).split(':').map(Number);return t('{date} at {time}',{date:fmt(d),time:clockL(h,m)})};
 const srcs=META.sources.filter(x=>x.enabled);
 const failed=srcs.filter(x=>x.state==='failed');
 const hours=(Date.now()-new Date(META.built).getTime())/36e5;
-$('upd').innerHTML=`Events update every night. Last update ${esc(fmtStamp(META.built))}, ${esc(META.city)} time.`+(failed.length?` <a href="#events" id="updSrc">${failed.length} of ${srcs.filter(x=>x.state!=='not-set-up'&&x.state!=='manual').length} calendars did not respond</a>; their last copy is shown.`:'');
+$('upd').innerHTML=esc(t('Events update every night. Last update {stamp}, {city} time.',{stamp:fmtStamp(META.built),city:META.city}))+(failed.length?` <a href="#events" id="updSrc">${esc(t('{n} of {m} calendars did not respond',{n:failed.length,m:srcs.filter(x=>x.state!=='not-set-up'&&x.state!=='manual').length}))}</a>${esc(t('; their last copy is shown.'))}`:'');
 $('updSrc')?.addEventListener('click',()=>setTimeout(()=>$('srcs').scrollIntoView({block:'center'}),50));
-if(hours>36){$('stale').hidden=false;$('staleTxt').textContent=`The nightly update last ran on ${fmtStamp(META.built)}. Events after that are not shown yet.`}
+if(hours>36){$('stale').hidden=false;$('staleTxt').textContent=t('The nightly update last ran on {stamp}. Events after that are not shown yet.',{stamp:fmtStamp(META.built)})}
 const STW={ok:'Updated',failed:'Did not respond last night; showing its last copy',['not-set-up']:'Not switched on yet',paused:'Paused',manual:'Checked by hand',new:'Waiting for first update'};
-$('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.ai?' <span class="tag ai">Read by AI</span>':''}<span>${x.shown} event${x.shown===1?'':'s'}</span><small>${x.state==='ok'&&x.last_success?`Updated ${esc(fmtStamp(x.last_success))}`:esc(STW[x.state]||x.state)}${x.state==='failed'&&x.last_success?`; last good copy ${esc(fmtStamp(x.last_success))}`:''}</small></li>`).join('');
+$('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.ai?` <span class="tag ai">${esc(t('Read by AI'))}</span>`:''}<span>${esc(pl(x.shown,'{n} event','{n} events'))}</span><small>${esc(x.state==='ok'&&x.last_success?t('Updated {stamp}',{stamp:fmtStamp(x.last_success)}):t(STW[x.state]||x.state))}${x.state==='failed'&&x.last_success?esc(t('; last good copy {stamp}',{stamp:fmtStamp(x.last_success)})):''}</small></li>`).join('');
 const ein=()=>E.filter(d=>d.city===$('ecity').value);
 const echips=()=>{const base=ein().filter(d=>!isPast(d)&&(mode==='all'||d.sug));const f=foldGroups(base);GMAP=f.map;
 for(const g of [...etagSel])if(!GPIN.has(g)&&!(f.counts[g]>=5))etagSel.delete(g);
 const show=GORDER.filter(g=>GPIN.has(g)||f.counts[g]>=5);
-$('echips').innerHTML=`<button class="chip" data-a="" aria-pressed="${etagSel.size==0}">All</button>`+show.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${etagSel.has(a)}">${esc(a)}<span class="n">${f.counts[a]}</span></button>`).join('')};
+$('echips').innerHTML=`<button class="chip" data-a="" aria-pressed="${etagSel.size==0}">${esc(t('All'))}</button>`+show.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${etagSel.has(a)}">${esc(t(a))}<span class="n">${f.counts[a]}</span></button>`).join('')};
 const setMode=m=>{mode=m;try{localStorage.setItem('eventMode',m)}catch(e){}$('mSug').setAttribute('aria-pressed',m==='sug');$('mAll').setAttribute('aria-pressed',m==='all');
 const up=ein().filter(d=>!isPast(d));$('nSug').textContent=up.filter(d=>d.sug).length;$('nAll').textContent=up.length};
 const tl=()=>{const a=day(today.slice(0,8)+'01');const end=new Date(a);end.setUTCMonth(end.getUTCMonth()+7);const b=end.getTime()-864e5,w=b-a;
 const r=ein().filter(d=>d.start&&!isPast(d)&&!d.auto&&d.kind!=='Regular'&&day(d.start)<=b).sort((x,y)=>x.start<y.start?-1:1);
 $('tl').innerHTML=r.map(d=>{const s=Math.max(day(d.start),a),e=Math.min(day(d.end||d.start)+864e5,b);
-return `<li><span>${esc(d.name.split(' (')[0])}</span><span class="b"><i class="${d.date_status==='Confirmed'?'':'tbc'}" style="left:${((s-a)/w*100).toFixed(2)}%;width:${Math.max((e-s)/w*100,1).toFixed(2)}%"></i></span></li>`}).join('')||'<li>No festivals or seasons ahead.</li>';
+return `<li><span>${esc(tr(d,'name').split(' (')[0])}</span><span class="b"><i class="${d.date_status==='Confirmed'?'':'tbc'}" style="left:${((s-a)/w*100).toFixed(2)}%;width:${Math.max((e-s)/w*100,1).toFixed(2)}%"></i></span></li>`}).join('')||`<li>${esc(t('No festivals or seasons ahead.'))}</li>`;
 const ms=[];for(let i=0;i<7;i++){const d=new Date(a);d.setUTCMonth(d.getUTCMonth()+i);ms.push(MN[d.getUTCMonth()])}
-$('ax').innerHTML=ms.map(m=>`<span>${m}</span>`).join('');$('tlsum').textContent=`Festivals and seasons, ${ms[0]} to ${ms[6]}`};
+$('ax').innerHTML=ms.map(m=>`<span>${m}</span>`).join('');$('tlsum').textContent=t('Festivals and seasons, {a} to {b}',{a:ms[0],b:ms[6]})};
 const DS={"Dates TBC":"Dates not yet confirmed","Year not stated":"Year not yet confirmed","Schedule not published":"Schedule on the organizer's calendar"};
 const KIND={Regular:'Repeats',Festival:'Festival',Seasonal:'Seasonal','One-time':'One-time event'};
-const EHEAD='<div class="head" aria-hidden="true"><span></span><span>Event and dates</span><span>Where</span><span>Cost</span><span></span></div>';
+const EHEAD=`<div class="head" aria-hidden="true"><span></span><span>${esc(t('Event and dates'))}</span><span>${esc(t('Where'))}</span><span>${esc(t('Cost'))}</span><span></span></div>`;
+/* drop a closing period, but keep it on a.m./p.m. and abbreviated months such as déc. */
+const trimDot=x=>MN.some(m=>m.endsWith('.')&&x.endsWith(m))?x:x.replace(/(?<![ap]\.m)\.+$/,'');
 const eitem=d=>{const p=isPast(d);const nd=nextOf(d);const [,m,dd]=nd?nd.split('-').map(Number):[];const rp=d.kind==='Regular';
 const on=onNow(d);const ue=on&&d.end?d.end.split('-').map(Number):null;
-const cal=on?`<div class="cal rep" aria-hidden="true"><b>Until</b><span class="nx">${ue?`${MN[ue[1]-1]} ${ue[2]}`:'Today'}</span></div>`:nd?`<div class="cal${rp?' rep':''}" aria-hidden="true"><b>${rp?'Next':MN[m-1]}</b><span${rp?' class="nx"':''}>${rp?`${MN[m-1]} ${dd}`:dd}</span></div>`:`<div class="cal on" aria-hidden="true"><b>Regular</b><span>Ongoing</span></div>`;
+const md=(mm,x)=>EN?`${MN[mm-1]} ${x}`:`${x} ${MN[mm-1]}`;
+const cal=on?`<div class="cal rep" aria-hidden="true"><b>${esc(t('Until'))}</b><span class="nx">${ue?md(ue[1],ue[2]):esc(t('Today'))}</span></div>`:nd?`<div class="cal${rp?' rep':''}" aria-hidden="true"><b>${rp?esc(t('Next')):MN[m-1]}</b><span${rp?' class="nx"':''}>${rp?md(m,dd):dd}</span></div>`:`<div class="cal on" aria-hidden="true"><b>${esc(t('Regular'))}</b><span>${esc(t('Ongoing'))}</span></div>`;
 return `<li class="it${p?' past':''}${ehidden.has(d.id)?' gone':''}" data-id="${esc(d.id)}">${cal}
-<div class="nm">${pick('e',d.id,d.name)}${rp?'<span class="tag">Repeats</span>':''}${d.ai?'<span class="tag ai">Found by AI</span>':''}${p?'<span class="tag">Past</span>':''}${ehidden.has(d.id)?'<span class="tag">Hidden</span>':''}
-<div class="su"><span class="clip">${esc(d.when.replace(/(?<![ap]\.m)\.+$/,''))}${DS[d.date_status]?`. ${esc(DS[d.date_status])}.`:''}</span></div>
+<div class="nm">${pick('e',d.id,tr(d,'name'))}${rp?`<span class="tag">${esc(t('Repeats'))}</span>`:''}${d.ai?`<span class="tag ai">${esc(t('Found by AI'))}</span>`:''}${p?`<span class="tag">${esc(t('Past'))}</span>`:''}${ehidden.has(d.id)?`<span class="tag">${esc(t('Hidden'))}</span>`:''}
+<div class="su"><span class="clip">${esc(trimDot(whenOf(d)))}${DS[d.date_status]?`. ${esc(t(DS[d.date_status]))}.`:''}</span></div>
 <span class="kick fr">${esc(d.src)}</span></div>
-${cell('Where',d.location?esc(d.location):notListed)}
-${cell('Cost',d.cost?esc(d.cost):notListed)}
-${rowSave(d.id,d.name,estar.has(d.id))}</li>`};
+${cell(esc(t('Where')),d.location?esc(tr(d,'location')):notListed)}
+${cell(esc(t('Cost')),tr(d,'cost')?esc(tr(d,'cost')):notListed)}
+${rowSave(d.id,tr(d,'name'),estar.has(d.id))}</li>`};
 const inMonth=(d,m)=>{if(!d.start)return d.kind==='Regular';
 if(m==='w7'||m==='w30'){const lim=addDays(m==='w7'?7:30);const s=d.kind==='Regular'?nextOf(d):d.start;return s<=lim&&(d.end||d.start)>=today}
 if(d.kind==='Regular'&&d.dates&&d.dates.length)return d.dates.some(x=>x.slice(0,7)===m);
@@ -600,18 +664,17 @@ let lastR=[];
 const erender=()=>{const q=$('eq').value.trim().toLowerCase(),k=$('ekind').value,m=$('emonth').value,c=$('ecost').value,so=$('esrc').value,os=pressed('eStar'),sp=$('ePast').checked,sh=pressed('eshowHid');
 badge('efn',[k,m,c,so].filter(Boolean).length+(sp?1:0)+($('eNoAI').checked?1:0));badge('esn',estar.size);setMode(mode);
 const nai=$('eNoAI').checked;
-const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.sug)&&(!etagSel.size||inGroups(d,etagSel))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why].join(' ').toLowerCase().includes(q)))
+const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.sug)&&(!etagSel.size||inGroups(d,etagSel))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why,...(EN?[]:[...Object.values((d.tr&&d.tr[LANG])||{}),whenOf(d),whyOf(d),d.cats.map(c=>t(c)).join(' ')])].join(' ').toLocaleLowerCase(LOC).includes(q)))
 .sort((x,y)=>{const a=sortKey(x),b=sortKey(y);return a<b?-1:a>b?1:(onNow(y)-onNow(x))||x.name.localeCompare(y.name)});
 lastR=r;
-const scope=os?'saved':mode==='sug'?'suggested':'';
-$('ecount').textContent=os?`${r.length} saved event${r.length===1?'':'s'}`:`${r.length} ${scope?scope+' ':''}event${r.length===1?'':'s'}${r.length?', soonest first':''}`;
+$('ecount').textContent=os?pl(r.length,'{n} saved event','{n} saved events'):(mode==='sug'?pl(r.length,'{n} suggested event','{n} suggested events'):pl(r.length,'{n} event','{n} events'))+(r.length?t(', soonest first'):'');
 $('ecopy').hidden=!os||!estar.size;hidBtn('eshowHid',ehidden.size,sh);
 let html='';
 if(r.length){html=`<div class="list events">${EHEAD}`;let cur='';let buf=[];
 const flush=()=>{if(buf.length){html+=`<h2 class="mh">${cur}<span>${buf.length}</span></h2><ul class="list">${buf.join('')}</ul>`;buf=[]}};
-for(const d of r){const nd=onNow(d)?'':nextOf(d);const lab=onNow(d)?'On now':nd?`${['January','February','March','April','May','June','July','August','September','October','November','December'][+nd.slice(5,7)-1]} ${nd.slice(0,4)}`:'No set date';
+for(const d of r){const nd=onNow(d)?'':nextOf(d);const lab=onNow(d)?esc(t('On now')):nd?`${MNL[+nd.slice(5,7)-1]} ${nd.slice(0,4)}`:esc(t('No set date'));
 if(lab!==cur){flush();cur=lab}buf.push(eitem(d))}flush();html+='</div>'}
-else html=etagSel.size&&!os?`<p class="empty">No ${mode==='sug'?'suggested ':''}events in ${esc([...etagSel].join(' or '))} right now. The list updates every night.</p>`:os&&!estar.size?'<p class="empty">No saved events yet. Select Save on any event to add it here.</p>':mode==='sug'?'<p class="empty">No suggested events match. Try <button class="reset" id="goAll">Everything</button>, other words or reset the filters.</p>':'<p class="empty">No events match. Try other words or reset the filters.</p>';
+else{const gl=[...etagSel].map(g=>t(g)).join(t(' or '));html=etagSel.size&&!os?`<p class="empty">${esc(mode==='sug'?t('No suggested events in {g} right now. The list updates every night.',{g:gl}):t('No events in {g} right now. The list updates every night.',{g:gl}))}</p>`:os&&!estar.size?`<p class="empty">${esc(t('No saved events yet. Select Save on any event to add it here.'))}</p>`:mode==='sug'?`<p class="empty">${esc(t('No suggested events match. Try {btn}, other words or reset the filters.')).replace('{btn}',`<button class="reset" id="goAll">${esc(t('Everything'))}</button>`)}</p>`:`<p class="empty">${esc(t('No events match. Try other words or reset the filters.'))}</p>`}
 $('egrid').innerHTML=html;$('goAll')?.addEventListener('click',()=>{setMode('all');echips();erender()});
 markClips($('egrid'));syncSel('e',r.map(d=>d.id))};
 const eall=()=>{setMode(mode);echips();tl();erender()};
@@ -625,12 +688,12 @@ $('efbtn').addEventListener('click',e=>{const b=e.currentTarget,o=b.getAttribute
 $('eclear').addEventListener('click',()=>{['ekind','emonth','ecost','esrc'].forEach(id=>$(id).value='');$('ePast').checked=false;$('eNoAI').checked=false;$('eq').value='';etagSel.clear();echips();erender()});
 $('eStar').addEventListener('click',e=>{toggle(e.currentTarget);erender()});
 $('eshowHid').addEventListener('click',e=>{toggle(e.currentTarget);erender()});
-$('ecopy').addEventListener('click',()=>{const s=E.filter(d=>estar.has(d.id));copyTo(s.map(d=>`${d.name}: ${d.when}. ${d.cost||'Cost not listed online'}. ${d.url}`).join('\n'),'ecopied',s.length)});
+$('ecopy').addEventListener('click',()=>{const s=E.filter(d=>estar.has(d.id));copyTo(s.map(d=>`${tr(d,'name')}: ${whenOf(d)}. ${tr(d,'cost')||t('Cost not listed online')}. ${d.url}`).join('\n'),'ecopied',s.length)});
 /* spreadsheet download of what is on screen */
 const csvCell=v=>`"${String(v??'').replace(/"/g,'""')}"`;
 const csv=(rows,cols)=>'﻿'+[cols.map(c=>csvCell(c[0])).join(','),...rows.map(r=>cols.map(c=>csvCell(c[1](r))).join(','))].join('\r\n');
-$('ecsv').addEventListener('click',()=>{saveFile(`events-${today}.csv`,csv(lastR,[['Name',d=>d.name],['Next date',d=>nextOf(d)],['End date',d=>d.kind==='Regular'?'':d.end],['When',d=>d.when],['Type',d=>KIND[d.kind]||d.kind],['Cost',d=>d.cost||'Not listed online'],['Where',d=>d.location],['Categories',d=>d.cats.join('; ')],['Suggested',d=>d.sug?'Yes':'No'],['Source',d=>d.src+(d.ai?' (found by AI)':'')],['Link',d=>d.url],['Checked',d=>d.checked]]),'text/csv');$('ecopied').textContent=`Downloaded ${lastR.length} events as a spreadsheet file.`});
-$('csv').addEventListener('click',()=>{const rows=D.filter(d=>d.city===$('city').value);saveFile(`clubs-${today}.csv`,csv(rows,[['Activity',d=>d.activity],['Name',d=>d.name],['Cost',d=>d.cost||'Not listed online'],['Sign-up',d=>d.act_by||'Any time'],['Where',d=>d.location],['Season',d=>d.season],['Level',d=>d.level],['Schedule',d=>d.schedule],['Requirements',d=>d.rules],['Website',d=>d.url],['Checked',d=>d.checked]]),'text/csv');$('copied').textContent=`Downloaded ${rows.length} clubs as a spreadsheet file.`});
+$('ecsv').addEventListener('click',()=>{saveFile(`events-${today}.csv`,csv(lastR,[[t('Name'),d=>tr(d,'name')],[t('Next date'),d=>nextOf(d)],[t('End date'),d=>d.kind==='Regular'?'':d.end],[t('When'),d=>whenOf(d)],[t('Type'),d=>t(KIND[d.kind]||d.kind)],[t('Cost'),d=>tr(d,'cost')||t('Not listed online')],[t('Where'),d=>tr(d,'location')],[t('Categories'),d=>d.cats.map(c=>t(c)).join('; ')],[t('Suggested'),d=>d.sug?t('Yes'):t('No')],[t('Source'),d=>d.src+(d.ai?t(' (found by AI)'):'')],[t('Link'),d=>d.url],[t('Checked'),d=>d.checked]]),'text/csv');$('ecopied').textContent=pl(lastR.length,'Downloaded {n} event as a spreadsheet file.','Downloaded {n} events as a spreadsheet file.')});
+$('csv').addEventListener('click',()=>{const rows=D.filter(d=>d.city===$('city').value);saveFile(`clubs-${today}.csv`,csv(rows,[[t('Activity'),d=>t(d.activity)],[t('Name'),d=>tr(d,'name')],[t('Cost'),d=>tr(d,'cost')||t('Not listed online')],[t('Sign-up'),d=>tr(d,'act_by')||t('Any time')],[t('Where'),d=>tr(d,'location')],[t('Season'),d=>d.season&&t(d.season)],[t('Level'),d=>tr(d,'level')],[t('Schedule'),d=>tr(d,'schedule')],[t('Requirements'),d=>tr(d,'rules')],[t('Website'),d=>d.url],[t('Checked'),d=>d.checked]]),'text/csv');$('copied').textContent=pl(rows.length,'Downloaded {n} club as a spreadsheet file.','Downloaded {n} clubs as a spreadsheet file.')});
 
 /* ---------- start ---------- */
 all();eall();

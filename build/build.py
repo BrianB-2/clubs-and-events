@@ -175,6 +175,36 @@ for c in CLUBS:
         c[k] = "" if c.get(k) is None else str(c[k])
 CHECKED = max(c["checked"] for c in CLUBS)
 
+# ------------------------------------------------------------------ languages (config/i18n/<code>.yml)
+# English is built into the page. Each extra file adds a language button: `ui` translates page text
+# (keyed by the English text), `clubs` and `events` translate hand-written data by id and field.
+# A missing translation falls back to English, so a half-done file never breaks the page.
+CLUB_FIELDS = {"name", "cost", "season_note", "level", "schedule", "location", "rules", "act_by", "fit", "flags", "risk"}
+EVENT_FIELDS = {"name", "when", "cost", "cost_note", "location", "why", "risk"}
+I18N, TR_CLUBS, TR_EVENTS, warnings = {}, {}, {}, []
+for path in sorted(glob.glob(os.path.join(ROOT, "config", "i18n", "*.yml"))):
+    code = os.path.splitext(os.path.basename(path))[0]
+    try:
+        L = yaml.safe_load(open(path)) or {}
+    except yaml.YAMLError as ex:
+        errors.append(f"i18n/{code}.yml is not valid YAML: {ex}")
+        continue
+    check(re.fullmatch(r"[a-z]{2,3}", code) and code != "en", f"i18n/{code}.yml: file name must be a 2 or 3 letter language code other than en")
+    ui = {str(k): str(v) for k, v in (L.get("ui") or {}).items() if v is not None}
+    I18N[code] = dict(name=str(L.get("name") or code), locale=str(L.get("locale") or code), ui=ui)
+    for kind, fields, store, known in (("clubs", CLUB_FIELDS, TR_CLUBS, {c["id"] for c in CLUBS}),
+                                       ("events", EVENT_FIELDS, TR_EVENTS, None)):
+        for item_id, tr in (L.get(kind) or {}).items():
+            if known is not None and item_id not in known:
+                warnings.append(f"i18n/{code}.yml: no club with id {item_id}")
+            bad = set(tr or {}) - fields
+            if bad:
+                warnings.append(f"i18n/{code}.yml: {item_id} has fields that are not translated: {', '.join(sorted(bad))}")
+            store.setdefault(item_id, {})[code] = {k: str(v).strip() for k, v in (tr or {}).items() if k in fields and v not in (None, "")}
+for c in CLUBS:
+    if c["id"] in TR_CLUBS:
+        c["tr"] = TR_CLUBS[c["id"]]
+
 # ------------------------------------------------------------------ events: hand-picked
 EVENTS = []
 for e in load("data/curated-events.yml"):
@@ -192,6 +222,7 @@ for e in load("data/curated-events.yml"):
         continue  # past
     text = " ".join([content_only(e["name"]), e.get("why", "")])
     cats, hits = classify(text, e.get("tags", []))
+    extra = {"tr": TR_EVENTS[e["id"]]} if e["id"] in TR_EVENTS else {}
     kind = {"Recurring": "Regular", "One-off": "One-time"}.get(e.get("kind"), e.get("kind", "One-time"))
     EVENTS.append(dict(
         id=e["id"], city=e["city"], name=e["name"], kind=kind, start=s, end=en, time="", when=e["when"],
@@ -199,7 +230,8 @@ for e in load("data/curated-events.yml"):
         cost_note=e.get("cost_note") or "", location=e.get("location") or "", url=e["url"], src=e.get("src", ""),
         source="hand-picked", auto=False, ai=False, checked=str(e["checked"]), risk=e.get("risk") or "", tier=e.get("tier", "T1"),
         cats=cats, why=(e.get("why") or "").strip() + " " + why_text(cats, hits, "hand-picked as a notable city event."),
-        desc="", dates=[]))
+        note=(e.get("why") or "").strip(), wb="hand", wm=[[c, hits.get(c, "")] for c in cats if c in MINE],
+        desc="", dates=[], **extra))
 
 # ------------------------------------------------------------------ events: nightly feeds
 SOURCES = {s["id"]: s for s in load("config/sources.yml").get("sources", [])}
@@ -250,7 +282,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
                 risk=("Found by AI (Google Gemini) reading the organizer's page. Dates, times or prices may be wrong; "
                       "check the event page before you go.") if src.get("type") == "gemini-page" else "",
                 tier="T3" if src.get("type") == "gemini-page" else "T1", cats=cats, why=why_text(cats, hits, f"it is on {src.get('name')}'s own calendar." if src.get("type") != "gemini-page" else f"Gemini found it on {src.get('name')}'s page."),
-                desc=o["desc"], dates=[x["start"] for x in g[:12]] if series else []))
+                desc=o["desc"], dates=[x["start"] for x in g[:12]] if series else [],
+                # raw times and matches, so the page can write dates and reasons in another language
+                t0=o["start"], t1=o["end"] or "", nd=len(g) if series else 0, last=g[-1]["start"] if series else "",
+                wb="ai" if src.get("type") == "gemini-page" else "cal", wm=[[c, hits.get(c, "")] for c in cats if c in MINE]))
 
 eids = [e["id"] for e in EVENTS]
 dupes = {x for x in eids if eids.count(x) > 1}
@@ -281,7 +316,9 @@ META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
             cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],
             not_suggested=[str(x) for x in INT.get("not_suggested", [])],
             groups=[dict(name=g["name"], fold="" if g.get("always_show") else (g.get("fold_into") or ""), pin=bool(g.get("always_show"))) for g in GROUPS], sources=src_rows,
-            days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=CITY, city=CITY)
+            days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=CITY, city=CITY, i18n=I18N)
+known_events = {e["id"] for e in EVENTS} | {e["id"] for e in load("data/curated-events.yml")}
+warnings += [f"i18n: no hand-picked event with id {x}" for x in TR_EVENTS if x not in known_events]
 
 os.makedirs(OUT, exist_ok=True)
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -310,3 +347,8 @@ print(f"Built {OUT}/index.html: {len(CLUBS)} clubs, {len(EVENTS)} events ({n_aut
       f"{len(EVENTS) - n_auto} hand-picked), {sum(e['sug'] for e in EVENTS)} suggested.")
 for r in src_rows:
     print(f"  {r['state']:<11} {r['shown']:>4} shown  {r['name']}  {r['note']}")
+for code, L in I18N.items():
+    print(f"  language {code} ({L['name']}): {len(L['ui'])} page texts, "
+          f"{sum(code in v for v in TR_CLUBS.values())} clubs, {sum(code in v for v in TR_EVENTS.values())} hand-picked events translated")
+for w in warnings:
+    print("  WARNING " + w)

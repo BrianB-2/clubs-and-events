@@ -34,6 +34,7 @@ Select **Commit changes**. The page rebuilds in a few minutes at
 | Hand-picked festivals | [`data/curated-events.yml`](data/curated-events.yml) | Delete the Calgary entries and add your city's big events. |
 | Event calendars | [`config/sources.yml`](config/sources.yml) | Set the Calgary sources to `enabled: false` (or delete them) and add your city's calendars (step 4). |
 | Interests | [`config/interests.yml`](config/interests.yml) | Set `mine: true` on what you want suggested, add keywords for new interests, and set which button (`group`) each sits under. A button with fewer than 5 events folds into a broader one automatically. |
+| French text | [`config/i18n/fr.yml`](config/i18n/fr.yml) | The `clubs:` and `events:` parts translate the Calgary entries by `id`. Delete them and add your own, or delete the whole file if you want English only (the EN/FR toggle then disappears). |
 
 If an edit has a mistake, the update stops, your live page stays as it was, and the **Actions** tab
 shows the reason in plain words.
@@ -106,3 +107,40 @@ If Gemini fails or the free limit is reached, the page keeps the last good copy.
   change the page, that runs on your Claude plan, not the original owner's.
 - GitHub pauses scheduled runs in public repositories after 60 days with no activity. If updates
   stop, open **Actions → Nightly update** and select **Enable workflow**.
+
+## 7. Languages (EN/FR toggle)
+
+The page has a small **EN | FR** toggle at the top. It starts in the language the visitor's phone or
+browser is set to, and remembers the choice in that browser. You can also share a link that opens in
+French by adding `?lang=fr` to the address.
+
+**What gets translated**
+
+| Part of the page | Translated? | Where the text lives |
+|---|---|---|
+| Buttons, filters, headings, details panel, calendar and email text, dates and times | Yes | `ui:` in [`config/i18n/fr.yml`](config/i18n/fr.yml) |
+| Event categories and buttons | Yes, if the name is listed under `ui:` | same file |
+| Clubs and hand-picked events | Yes, field by field, by `id` | `clubs:` and `events:` in the same file |
+| Events read every night from public calendars | **No.** They stay in the organizer's language, and the page says so in French mode. Translating them would need a paid or AI service every night. | n/a |
+| Calendar and organization names, the app name on the home screen | No | n/a |
+
+Anything without a translation simply shows in English, so a half-finished file never breaks the page.
+
+**Fix or improve the French:** open `config/i18n/fr.yml`, change the text on the right side, and commit.
+Keep anything in `{curly brackets}` and any `id="..."` exactly as it is. The current French was written
+by Claude (an AI) and has not been reviewed by a translator: have a French speaker check it.
+
+**When you add a club or hand-picked event,** it shows in English in French mode until you add its
+translation under `clubs:` or `events:` with the same `id`.
+
+**Add another language** (for example Spanish):
+
+1. Copy `config/i18n/fr.yml` to `config/i18n/es.yml` (the file name is the language code).
+2. Change `name:` to `Español` and `locale:` to `es-CA` (or `es-MX`, and so on). Dates and times are
+   then written the way that language writes them.
+3. Replace the French on the right side with Spanish. Leave the English on the left side unchanged.
+4. Commit. An **ES** button appears next to EN and FR on the next update.
+
+Interests still match on English words in event titles, because the calendars are in English. To
+match words in another language too, add them as extra `keywords` in `config/interests.yml`.
+
