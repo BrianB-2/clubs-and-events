@@ -334,7 +334,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </section>
 <section>
 <h2>How events are sorted</h2>
-<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories, and a button with fewer than 5 events folds into a broader one; each event's details still show its exact categories.</p>
+<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories. Your interest buttons (Social groups, Outdoor, Racket sports) always show, even at 0; other buttons with fewer than 5 events fold into a broader one. Each event's details still show its exact categories.</p>
 <p>Looking for something else? Use <b>Everything</b>, a category button or the search box. To change the interests or add a calendar, <a id="editCfg" href="#">edit the settings</a> or <a id="sugEvt" href="#">suggest a source</a>.</p>
 <ul>
 <li>Saved and hidden items are stored in this browser only.</li>
@@ -476,7 +476,7 @@ new ResizeObserver(setBarH).observe($('bar-c'));new ResizeObserver(setBarH).obse
 
 /* ---------- clubs ---------- */
 starred=load('clubStars');hidden=load('clubHidden');
-const acts=[...new Set([...META.groups.map(g=>g.name).filter(g=>D.some(d=>d.group===g)),...D.map(d=>d.group)])];
+const acts=[...new Set([...META.groups.map(g=>g.name).filter(g=>D.some(d=>d.group===g)||META.groups.some(x=>x.pin&&x.name===g)),...D.map(d=>d.group)])];
 const bands=["Free","Under $50/yr","$50-$200/yr","Over $200/yr","Pay per visit","Not published"];
 const bandLabel={"Under $50/yr":"Under $50 a year","$50-$200/yr":"$50 to $200 a year","Over $200/yr":"Over $200 a year","Not published":"Not listed online"};
 let actSel=new Set();
@@ -484,7 +484,7 @@ $('city').innerHTML=[...new Set([META.city,...D.map(d=>d.city)])].map(c=>`<optio
 $('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(bandLabel[b]||b)}</option>`).join('');
 $('chk').textContent=fmt(CHECKED);$('sugClub').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest a club: ')}`;
 const inCity=()=>D.filter(d=>d.city===$('city').value);
-const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.filter(a=>c.some(d=>d.group===a)).map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
+const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.filter(a=>c.some(d=>d.group===a)||META.groups.some(g=>g.pin&&g.name===a)).map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
 const wins=()=>{const w=inCity().filter(d=>d.act_by);$('dsum').textContent=`Sign-up timing for ${w.length} clubs`;
 $('win').innerHTML=w.map(d=>`<li><button data-go="${esc(d.id)}">${esc(d.name)}</button><span>${esc(d.act_by)}</span></li>`).join('')};
 const HEAD='<div class="head" aria-hidden="true"><span>Club and sign-up</span><span>Where</span><span>Cost</span><span></span></div>';
@@ -537,7 +537,7 @@ const onNow=d=>!!d.start&&d.kind!=='Regular'&&d.start<today&&!isPast(d);
 const sortKey=d=>onNow(d)?today:(nextOf(d)||'9');
 const nextOf=d=>{if(d.kind==='Regular'&&d.dates&&d.dates.length){const n=d.dates.find(x=>x.slice(0,10)>=today);return n?n.slice(0,10):d.start}return d.start};
 estar=load('eventStars');ehidden=load('eventHidden');
-const GORDER=META.groups.map(g=>g.name),GFOLD=Object.fromEntries(META.groups.map(g=>[g.name,g.fold]));let etagSel=new Set();let GMAP={};
+const GORDER=META.groups.map(g=>g.name),GFOLD=Object.fromEntries(META.groups.map(g=>[g.name,g.fold])),GPIN=new Set(META.groups.filter(g=>g.pin).map(g=>g.name));let etagSel=new Set();let GMAP={};
 /* fold any button with fewer than 5 events in the current view into its fold_into button */
 const foldGroups=items=>{const sets=Object.fromEntries(GORDER.map(g=>[g,new Set()]));items.forEach((d,i)=>d.groups.forEach(g=>(sets[g]||(sets[g]=new Set())).add(i)));
 const map=Object.fromEntries(Object.keys(sets).map(g=>[g,g]));let moved=true;
@@ -568,8 +568,8 @@ const STW={ok:'Updated',failed:'Did not respond last night; showing its last cop
 $('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.ai?' <span class="tag ai">Read by AI</span>':''}<span>${x.shown} event${x.shown===1?'':'s'}</span><small>${x.state==='ok'&&x.last_success?`Updated ${esc(fmtStamp(x.last_success))}`:esc(STW[x.state]||x.state)}${x.state==='failed'&&x.last_success?`; last good copy ${esc(fmtStamp(x.last_success))}`:''}</small></li>`).join('');
 const ein=()=>E.filter(d=>d.city===$('ecity').value);
 const echips=()=>{const base=ein().filter(d=>!isPast(d)&&(mode==='all'||d.sug));const f=foldGroups(base);GMAP=f.map;
-for(const g of [...etagSel])if(!(f.counts[g]>=5))etagSel.delete(g);
-const show=GORDER.filter(g=>f.counts[g]>=5);
+for(const g of [...etagSel])if(!GPIN.has(g)&&!(f.counts[g]>=5))etagSel.delete(g);
+const show=GORDER.filter(g=>GPIN.has(g)||f.counts[g]>=5);
 $('echips').innerHTML=`<button class="chip" data-a="" aria-pressed="${etagSel.size==0}">All</button>`+show.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${etagSel.has(a)}">${esc(a)}<span class="n">${f.counts[a]}</span></button>`).join('')};
 const setMode=m=>{mode=m;try{localStorage.setItem('eventMode',m)}catch(e){}$('mSug').setAttribute('aria-pressed',m==='sug');$('mAll').setAttribute('aria-pressed',m==='all');
 const up=ein().filter(d=>!isPast(d));$('nSug').textContent=up.filter(d=>d.sug).length;$('nAll').textContent=up.length};
@@ -604,14 +604,14 @@ const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.su
 .sort((x,y)=>{const a=sortKey(x),b=sortKey(y);return a<b?-1:a>b?1:(onNow(y)-onNow(x))||x.name.localeCompare(y.name)});
 lastR=r;
 const scope=os?'saved':mode==='sug'?'suggested':'';
-$('ecount').textContent=os?`${r.length} saved event${r.length===1?'':'s'}`:`${r.length} ${scope?scope+' ':''}event${r.length===1?'':'s'}, soonest first`;
+$('ecount').textContent=os?`${r.length} saved event${r.length===1?'':'s'}`:`${r.length} ${scope?scope+' ':''}event${r.length===1?'':'s'}${r.length?', soonest first':''}`;
 $('ecopy').hidden=!os||!estar.size;hidBtn('eshowHid',ehidden.size,sh);
 let html='';
 if(r.length){html=`<div class="list events">${EHEAD}`;let cur='';let buf=[];
 const flush=()=>{if(buf.length){html+=`<h2 class="mh">${cur}<span>${buf.length}</span></h2><ul class="list">${buf.join('')}</ul>`;buf=[]}};
 for(const d of r){const nd=onNow(d)?'':nextOf(d);const lab=onNow(d)?'On now':nd?`${['January','February','March','April','May','June','July','August','September','October','November','December'][+nd.slice(5,7)-1]} ${nd.slice(0,4)}`:'No set date';
 if(lab!==cur){flush();cur=lab}buf.push(eitem(d))}flush();html+='</div>'}
-else html=os&&!estar.size?'<p class="empty">No saved events yet. Select Save on any event to add it here.</p>':mode==='sug'?'<p class="empty">No suggested events match. Try <button class="reset" id="goAll">Everything</button>, other words or reset the filters.</p>':'<p class="empty">No events match. Try other words or reset the filters.</p>';
+else html=etagSel.size&&!os?`<p class="empty">No ${mode==='sug'?'suggested ':''}events in ${esc([...etagSel].join(' or '))} right now. The list updates every night.</p>`:os&&!estar.size?'<p class="empty">No saved events yet. Select Save on any event to add it here.</p>':mode==='sug'?'<p class="empty">No suggested events match. Try <button class="reset" id="goAll">Everything</button>, other words or reset the filters.</p>':'<p class="empty">No events match. Try other words or reset the filters.</p>';
 $('egrid').innerHTML=html;$('goAll')?.addEventListener('click',()=>{setMode('all');echips();erender()});
 markClips($('egrid'));syncSel('e',r.map(d=>d.id))};
 const eall=()=>{setMode(mode);echips();tl();erender()};

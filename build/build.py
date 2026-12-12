@@ -263,7 +263,7 @@ src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons",
 META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
             cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],
             not_suggested=[str(x) for x in INT.get("not_suggested", [])],
-            groups=[dict(name=g["name"], fold=g.get("fold_into") or "") for g in GROUPS], sources=src_rows,
+            groups=[dict(name=g["name"], fold="" if g.get("always_show") else (g.get("fold_into") or ""), pin=bool(g.get("always_show"))) for g in GROUPS], sources=src_rows,
             days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=CITY, city=CITY)
 
 os.makedirs(OUT, exist_ok=True)
