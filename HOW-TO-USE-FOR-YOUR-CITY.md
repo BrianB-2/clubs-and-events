@@ -77,6 +77,23 @@ publish no calendar, but it is less reliable than an official calendar:
 
 Start with official calendars. Add AI help only for important sites that have no calendar at all.
 
+### Optional: let Gemini read pages that have no calendar
+
+Sources with `type: gemini-page` in [`config/sources.yml`](config/sources.yml) ask Google Gemini to read
+one official events page (no Google Search) and list the dated events printed on it. They do nothing
+until you add a key:
+
+1. Go to [Google AI Studio](https://aistudio.google.com/), sign in, and select **Get API key → Create API key**.
+   Leave billing off so the key stays on the free tier. You must be 18 or older.
+2. In your repository: **Settings → Secrets and variables → Actions → New repository secret**.
+   Name: `GEMINI_API_KEY`. Paste the key. Never put the key in a file or a message.
+3. Open **Actions → Nightly update → Run workflow**, or wait for the night run.
+
+Change each `url:` to an events page in your city, and check its `robots.txt` first. Only the page
+address and the instructions are sent to Google. Events found this way show a **Found by AI** label,
+link back to the page Gemini read, and can be hidden with **Filters → Hide events found by AI**.
+If Gemini fails or the free limit is reached, the page keeps the last good copy.
+
 ## 6. Who pays for what
 
 - **The nightly update uses no Claude and no AI.** It is a short script that runs on GitHub's servers

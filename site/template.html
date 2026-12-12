@@ -98,6 +98,7 @@ main{padding:20px 0 56px}
 .it:hover .pick{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .kick{display:block;font-size:13px;color:var(--mute);margin-bottom:1px}
 .kick.fr{margin:3px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag.ai{border-style:dashed}
 .chip .n{color:var(--mute)}.chip[aria-pressed=true] .n{color:inherit}
 .su{font-size:14px;color:var(--mute);line-height:1.45;margin-top:3px}
 .web{display:inline-flex;align-items:center;gap:5px;margin-top:5px;font-size:14px;font-weight:500;text-decoration:none}
@@ -308,6 +309,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <label>Type<select id="ekind"><option value="">Any</option><option value="One-time">One-time event</option><option value="Regular">Repeats (weekly, monthly)</option><option>Festival</option><option>Seasonal</option></select></label>
 <label>Ticket price<select id="ecost"><option value="">Any</option></select></label>
 <label>Source<select id="esrc"><option value="">Any</option></select></label>
+<label class="chk"><input type="checkbox" id="eNoAI"> Hide events found by AI</label>
 <label class="chk"><input type="checkbox" id="ePast"> Include past events</label>
 <button class="reset" id="eclear">Reset filters</button>
 </div>
@@ -326,7 +328,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <footer><div class="wrap fcols">
 <section>
 <h2>How events get here</h2>
-<p>Every night the page reads the public calendars listed below and adds anything new for the next <span id="edays"></span> days. Past events drop off on their own. A short list of festivals and seasonal events is added by hand from each organizer's website.</p>
+<p>Every night the page reads the public calendars listed below and adds anything new for the next <span id="edays"></span> days. Sources marked <b>Read by AI</b> have no calendar, so Google Gemini reads their events page instead; those events are labelled <b>Found by AI</b> and are less reliable. Past events drop off on their own. A short list of festivals and seasonal events is added by hand from each organizer's website.</p>
 <ul class="srcs" id="srcs"></ul>
 <p class="stnote" id="srcNote"></p>
 </section>
@@ -440,7 +442,7 @@ return `<div class="dt" data-k="${k}" data-id="${esc(d.id)}">${top}
 <div class="da"><button class="btn pri" data-dsave aria-pressed="${sv}">${I.mark}${sv?'Saved':'Save'}</button><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${I.out}${web}</a></div>
 <dl class="facts">${facts}</dl>
 ${planBox(d.id,k==='c'?clubPlan(d):evPlan(d),just)}
-<div class="src"><p>Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></p><p>${k==='e'&&d.auto?`Read automatically from the organizer's public calendar, ${esc(fmt(d.checked))}.`:`${esc(SRC[d.tier]||'')}, checked ${esc(fmt(d.checked))}.`}</p>${d.risk?`<p class="caution">Caution: ${esc(d.risk)}</p>`:''}
+<div class="src"><p>Source: <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.src)}</a></p><p>${k==='e'&&d.ai?`Found by AI (Google Gemini) reading this page, ${esc(fmt(d.checked))}. Less reliable than an official calendar.`:k==='e'&&d.auto?`Read automatically from the organizer's public calendar, ${esc(fmt(d.checked))}.`:`${esc(SRC[d.tier]||'')}, checked ${esc(fmt(d.checked))}.`}</p>${d.risk?`<p class="caution">Caution: ${esc(d.risk)}</p>`:''}
 <button class="nb" data-dhide>${gone?'Show this again':'Not interested, hide it'}</button></div></div>`};
 const find=(k,id)=>(k==='c'?D:E).find(x=>x.id===id);
 const markSel=k=>{const g=$(k==='c'?'grid':'egrid');for(const li of g.querySelectorAll('.it')){const on=wide.matches&&li.dataset.id===ST[k].sel;li.classList.toggle('sel',on);const p=li.querySelector('.pick');on?p.setAttribute('aria-current','true'):p.removeAttribute('aria-current')}};
@@ -557,7 +559,7 @@ $('upd').innerHTML=`Events update every night. Last update ${esc(fmtStamp(META.b
 $('updSrc')?.addEventListener('click',()=>setTimeout(()=>$('srcs').scrollIntoView({block:'center'}),50));
 if(hours>36){$('stale').hidden=false;$('staleTxt').textContent=`The nightly update last ran on ${fmtStamp(META.built)}. Events after that are not shown yet.`}
 const STW={ok:'Updated',failed:'Did not respond last night; showing its last copy',['not-set-up']:'Not switched on yet',paused:'Paused',manual:'Checked by hand',new:'Waiting for first update'};
-$('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}<span>${x.shown} event${x.shown===1?'':'s'}</span><small>${x.state==='ok'&&x.last_success?`Updated ${esc(fmtStamp(x.last_success))}`:esc(STW[x.state]||x.state)}${x.state==='failed'&&x.last_success?`; last good copy ${esc(fmtStamp(x.last_success))}`:''}</small></li>`).join('');
+$('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.ai?' <span class="tag ai">Read by AI</span>':''}<span>${x.shown} event${x.shown===1?'':'s'}</span><small>${x.state==='ok'&&x.last_success?`Updated ${esc(fmtStamp(x.last_success))}`:esc(STW[x.state]||x.state)}${x.state==='failed'&&x.last_success?`; last good copy ${esc(fmtStamp(x.last_success))}`:''}</small></li>`).join('');
 const ein=()=>E.filter(d=>d.city===$('ecity').value);
 const echips=()=>{const base=ein().filter(d=>!isPast(d)&&(mode==='all'||d.sug));const n=c=>base.filter(d=>d.cats.includes(c)).length;
 const show=ecats.filter(c=>n(c)||etagSel.has(c));
@@ -577,7 +579,7 @@ const eitem=d=>{const p=isPast(d);const nd=nextOf(d);const [,m,dd]=nd?nd.split('
 const on=onNow(d);const ue=on&&d.end?d.end.split('-').map(Number):null;
 const cal=on?`<div class="cal rep" aria-hidden="true"><b>Until</b><span class="nx">${ue?`${MN[ue[1]-1]} ${ue[2]}`:'Today'}</span></div>`:nd?`<div class="cal${rp?' rep':''}" aria-hidden="true"><b>${rp?'Next':MN[m-1]}</b><span${rp?' class="nx"':''}>${rp?`${MN[m-1]} ${dd}`:dd}</span></div>`:`<div class="cal on" aria-hidden="true"><b>Regular</b><span>Ongoing</span></div>`;
 return `<li class="it${p?' past':''}${ehidden.has(d.id)?' gone':''}" data-id="${esc(d.id)}">${cal}
-<div class="nm">${pick('e',d.id,d.name)}${rp?'<span class="tag">Repeats</span>':''}${p?'<span class="tag">Past</span>':''}${ehidden.has(d.id)?'<span class="tag">Hidden</span>':''}
+<div class="nm">${pick('e',d.id,d.name)}${rp?'<span class="tag">Repeats</span>':''}${d.ai?'<span class="tag ai">Found by AI</span>':''}${p?'<span class="tag">Past</span>':''}${ehidden.has(d.id)?'<span class="tag">Hidden</span>':''}
 <div class="su"><span class="clip">${esc(d.when.replace(/(?<![ap]\.m)\.+$/,''))}${DS[d.date_status]?`. ${esc(DS[d.date_status])}.`:''}</span></div>
 <span class="kick fr">${esc(d.src)}</span></div>
 ${cell('Where',d.location?esc(d.location):notListed)}
@@ -589,8 +591,9 @@ if(d.kind==='Regular'&&d.dates&&d.dates.length)return d.dates.some(x=>x.slice(0,
 const s=d.start.slice(0,7),e=(d.end||d.start).slice(0,7);return s<=m&&m<=e};
 let lastR=[];
 const erender=()=>{const q=$('eq').value.trim().toLowerCase(),k=$('ekind').value,m=$('emonth').value,c=$('ecost').value,so=$('esrc').value,os=pressed('eStar'),sp=$('ePast').checked,sh=pressed('eshowHid');
-badge('efn',[k,m,c,so].filter(Boolean).length+(sp?1:0));badge('esn',estar.size);setMode(mode);
-const r=ein().filter(d=>(sp||!isPast(d))&&(os||mode==='all'||d.sug)&&(!etagSel.size||d.cats.some(x=>etagSel.has(x)))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why].join(' ').toLowerCase().includes(q)))
+badge('efn',[k,m,c,so].filter(Boolean).length+(sp?1:0)+($('eNoAI').checked?1:0));badge('esn',estar.size);setMode(mode);
+const nai=$('eNoAI').checked;
+const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.sug)&&(!etagSel.size||d.cats.some(x=>etagSel.has(x)))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why].join(' ').toLowerCase().includes(q)))
 .sort((x,y)=>{const a=sortKey(x),b=sortKey(y);return a<b?-1:a>b?1:(onNow(y)-onNow(x))||x.name.localeCompare(y.name)});
 lastR=r;
 const scope=os?'saved':mode==='sug'?'suggested':'';
@@ -609,17 +612,17 @@ $('mSug').addEventListener('click',()=>{setMode('sug');etagSel.clear();echips();
 $('mAll').addEventListener('click',()=>{setMode('all');echips();erender()});
 $('echips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;toggleSet(etagSel,b.dataset.a);echips();erender();$('echips').querySelector(`[data-a="${CSS.escape(b.dataset.a)}"]`)?.focus()});
 $('egrid').addEventListener('click',listClick('e'));
-['ekind','emonth','ecost','esrc','ePast'].forEach(id=>$(id).addEventListener('change',erender));
+['ekind','emonth','ecost','esrc','ePast','eNoAI'].forEach(id=>$(id).addEventListener('change',erender));
 $('ecity').addEventListener('change',eall);$('eq').addEventListener('input',erender);
 $('efbtn').addEventListener('click',e=>{const b=e.currentTarget,o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);$('efpanel').hidden=!o});
-$('eclear').addEventListener('click',()=>{['ekind','emonth','ecost','esrc'].forEach(id=>$(id).value='');$('ePast').checked=false;$('eq').value='';etagSel.clear();echips();erender()});
+$('eclear').addEventListener('click',()=>{['ekind','emonth','ecost','esrc'].forEach(id=>$(id).value='');$('ePast').checked=false;$('eNoAI').checked=false;$('eq').value='';etagSel.clear();echips();erender()});
 $('eStar').addEventListener('click',e=>{toggle(e.currentTarget);erender()});
 $('eshowHid').addEventListener('click',e=>{toggle(e.currentTarget);erender()});
 $('ecopy').addEventListener('click',()=>{const s=E.filter(d=>estar.has(d.id));copyTo(s.map(d=>`${d.name}: ${d.when}. ${d.cost||'Cost not listed online'}. ${d.url}`).join('\n'),'ecopied',s.length)});
 /* spreadsheet download of what is on screen */
 const csvCell=v=>`"${String(v??'').replace(/"/g,'""')}"`;
 const csv=(rows,cols)=>'﻿'+[cols.map(c=>csvCell(c[0])).join(','),...rows.map(r=>cols.map(c=>csvCell(c[1](r))).join(','))].join('\r\n');
-$('ecsv').addEventListener('click',()=>{saveFile(`events-${today}.csv`,csv(lastR,[['Name',d=>d.name],['Next date',d=>nextOf(d)],['End date',d=>d.kind==='Regular'?'':d.end],['When',d=>d.when],['Type',d=>KIND[d.kind]||d.kind],['Cost',d=>d.cost||'Not listed online'],['Where',d=>d.location],['Categories',d=>d.cats.join('; ')],['Suggested',d=>d.sug?'Yes':'No'],['Source',d=>d.src],['Link',d=>d.url],['Checked',d=>d.checked]]),'text/csv');$('ecopied').textContent=`Downloaded ${lastR.length} events as a spreadsheet file.`});
+$('ecsv').addEventListener('click',()=>{saveFile(`events-${today}.csv`,csv(lastR,[['Name',d=>d.name],['Next date',d=>nextOf(d)],['End date',d=>d.kind==='Regular'?'':d.end],['When',d=>d.when],['Type',d=>KIND[d.kind]||d.kind],['Cost',d=>d.cost||'Not listed online'],['Where',d=>d.location],['Categories',d=>d.cats.join('; ')],['Suggested',d=>d.sug?'Yes':'No'],['Source',d=>d.src+(d.ai?' (found by AI)':'')],['Link',d=>d.url],['Checked',d=>d.checked]]),'text/csv');$('ecopied').textContent=`Downloaded ${lastR.length} events as a spreadsheet file.`});
 $('csv').addEventListener('click',()=>{const rows=D.filter(d=>d.city===$('city').value);saveFile(`clubs-${today}.csv`,csv(rows,[['Activity',d=>d.activity],['Name',d=>d.name],['Cost',d=>d.cost||'Not listed online'],['Sign-up',d=>d.act_by||'Any time'],['Where',d=>d.location],['Season',d=>d.season],['Level',d=>d.level],['Schedule',d=>d.schedule],['Requirements',d=>d.rules],['Website',d=>d.url],['Checked',d=>d.checked]]),'text/csv');$('copied').textContent=`Downloaded ${rows.length} clubs as a spreadsheet file.`});
 
 /* ---------- start ---------- */

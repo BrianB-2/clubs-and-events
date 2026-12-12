@@ -8,6 +8,11 @@
 #   events-calendar    WordPress sites using "The Events Calendar" (address ends /wp-json/tribe/events/v1/events)
 #   ical               Any public calendar file (.ics), including public Google Calendars
 #   web-page           A page whose HTML includes schema.org Event markup
+#   gemini-page        Google Gemini reads one official events page that has no calendar feed and lists
+#                      the events printed on it. Needs a free key stored as the repository secret
+#                      GEMINI_API_KEY. Less reliable than a calendar: events are labelled "Found by AI".
+#                      Gemini's free tier lets Google use what is sent (only the page address and the
+#                      instructions) to improve its products. No Google Search is used.
 #   ticketmaster       Ticketmaster Discovery API. Needs a free key stored as the repository secret
 #                      TICKETMASTER_KEY (Settings > Secrets and variables > Actions). Never paste the key here.
 #
@@ -89,4 +94,55 @@ sources:
     params: {city: "{city}", countryCode: CA}   # {city} = the city in settings.yml
     tags: []
     terms: "Needs a free Ticketmaster developer key (developer.ticketmaster.com). Skipped until the key is added as a repository secret."
+    enabled: true
+
+  # ---- Pages read by Gemini (skipped until a GEMINI_API_KEY secret exists) ----
+  - id: ai-visit-calgary
+    name: Visit Calgary events
+    city: Calgary
+    type: gemini-page
+    url: https://www.visitcalgary.com/events
+    home: https://www.visitcalgary.com/events
+    tags: [Festivals and one-of-a-kind]
+    terms: "No calendar feed. robots.txt allows /events. Checked 2026-12-12."
+    enabled: true
+
+  - id: ai-city-calgary
+    name: City of Calgary events calendar
+    city: Calgary
+    type: gemini-page
+    url: https://www.calgary.ca/events.html
+    home: https://www.calgary.ca/events.html
+    tags: []
+    terms: "No calendar feed. robots.txt allows /events.html. Checked 2026-12-12."
+    enabled: true
+
+  - id: ai-calgary-library
+    name: Calgary Public Library events
+    city: Calgary
+    type: gemini-page
+    url: https://calgarylibrary.ca/events-and-programs/
+    home: https://calgarylibrary.ca/events-and-programs/
+    tags: [Learning and talks]
+    terms: "No calendar feed. No robots.txt (all allowed). Checked 2026-12-12."
+    enabled: true
+
+  - id: ai-arts-commons
+    name: Arts Commons (Werklund Centre) shows
+    city: Calgary
+    type: gemini-page
+    url: https://www.artscommons.ca/whats-on
+    home: https://www.artscommons.ca/whats-on
+    tags: [Arts and theatre]
+    terms: "No working feed. robots.txt allows. Checked 2026-12-12."
+    enabled: true
+
+  - id: ai-studio-bell
+    name: Studio Bell (National Music Centre)
+    city: Calgary
+    type: gemini-page
+    url: https://www.studiobell.ca/whats-on
+    home: https://www.studiobell.ca/whats-on
+    tags: [Music]
+    terms: "No calendar feed. robots.txt allows. Checked 2026-12-12."
     enabled: true

@@ -290,8 +290,94 @@ def fetch_ticketmaster(src):
     return out
 
 
+# ---------------------------------------------------------------- Gemini reads an official page (optional key)
+def _texts(node):
+    """Collect every 'text' string in a Gemini response, whatever the response layout."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k == "text" and isinstance(v, str):
+                yield v
+            else:
+                yield from _texts(v)
+    elif isinstance(node, list):
+        for x in node:
+            yield from _texts(x)
+
+
+def _post_json(url, body, key):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": key, "User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+
+def fetch_gemini_page(src):
+    """Ask Gemini (URL context tool, no Google Search) to list the events printed on an official page.
+    Only the page address and these instructions are sent. Output is checked and labelled as AI-read."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        raise Skip("No Gemini key added yet")
+    page = src["url"]
+    if not allowed(page):
+        raise RuntimeError("robots.txt does not allow this address")
+    model = src.get("model") or "gemini-2.5-flash-lite"
+    city = src.get("city") or CITY
+    prompt = (
+        f"Read only this web page: {page}\n"
+        f"List the public events in {city} that the page itself shows, happening between {TODAY.isoformat()} and {HORIZON.isoformat()}.\n"
+        "Rules: use only what is written on that page; do not search or guess; skip any event whose date is not printed; "
+        "skip cancelled events. Answer with a JSON array only, no other text. Each item: "
+        '{"title": str, "start": "YYYY-MM-DD" or "YYYY-MM-DDTHH:MM", "end": same format or "", '
+        '"location": str or "", "url": the event\'s own link as printed on the page, or "", "cost": str or "", '
+        '"description": one sentence or ""}'
+    )
+    try:
+        resp = _post_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                          {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"url_context": {}}],
+                           "generationConfig": {"temperature": 0}}, key)
+    except urllib.error.HTTPError as e:
+        if e.code not in (400, 404):
+            raise RuntimeError(f"Gemini answered HTTP {e.code}")
+        # newer Interactions API format
+        resp = _post_json("https://generativelanguage.googleapis.com/v1beta/interactions",
+                          {"model": model, "input": prompt, "tools": [{"type": "url_context"}]}, key)
+    text = "\n".join(_texts(resp))
+    if '"unsafe"' in json.dumps(resp).lower() or "URL_RETRIEVAL_STATUS_ERROR" in json.dumps(resp):
+        raise RuntimeError("Gemini could not read the page")
+    m = re.search(r"\[.*\]", text, re.S)
+    if not m:
+        raise RuntimeError("Gemini returned no event list")
+    items = json.loads(m.group(0))
+    host = urllib.parse.urlparse(page).netloc.lower().removeprefix("www.")
+    out = []
+    for it in items if isinstance(items, list) else []:
+        if not isinstance(it, dict) or not it.get("title"):
+            continue
+        start, end = str(it.get("start") or "")[:16], str(it.get("end") or "")[:16]
+        try:
+            dt.date.fromisoformat(start[:10])
+            if end:
+                dt.date.fromisoformat(end[:10])
+        except ValueError:
+            continue  # no printed date: leave it out
+        if end and end[:10] < start[:10]:
+            end = ""
+        if not in_window(start, end):
+            continue
+        link = str(it.get("url") or "")
+        lh = urllib.parse.urlparse(link).netloc.lower().removeprefix("www.")
+        if not (link.startswith("https://") or link.startswith("http://")) or not lh.endswith(host):
+            link = page  # only keep links on the same site; otherwise point to the page that was read
+        out.append(occ(uid=f"{it['title']}|{start}", title=it["title"], start=start, end=end if end != start else "",
+                       location=it.get("location") or "", url=link, desc=it.get("description") or "",
+                       cost=str(it.get("cost") or "")[:80], cats=[]))
+    time.sleep(5)  # stay well inside the free tier's per-minute limit
+    return out
+
+
 FETCHERS = {"calgary-open-data": fetch_calgary_open_data, "events-calendar": fetch_events_calendar,
-            "ical": fetch_ical, "web-page": fetch_web_page, "ticketmaster": fetch_ticketmaster}
+            "ical": fetch_ical, "web-page": fetch_web_page, "ticketmaster": fetch_ticketmaster,
+            "gemini-page": fetch_gemini_page}
 
 
 def main(only=None):

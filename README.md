@@ -46,6 +46,13 @@ developer.ticketmaster.com, copy the Consumer Key, then in this repository go to
 **Settings → Secrets and variables → Actions → New repository secret**, name it `TICKETMASTER_KEY`
 and paste the key. Never put the key in a file.
 
+## Optional: events from pages with no calendar (Gemini)
+
+Five official pages with no calendar feed (Visit Calgary, the City calendar, the library, Arts Commons,
+Studio Bell) can be read by Google Gemini each night. This stays off until you add a free key as the
+repository secret `GEMINI_API_KEY`; steps are in [HOW-TO-USE-FOR-YOUR-CITY.md](HOW-TO-USE-FOR-YOUR-CITY.md#optional-let-gemini-read-pages-that-have-no-calendar).
+Events found this way are labelled **Found by AI** and are less reliable than calendar events.
+
 ## Sources and their terms
 
 See the `terms:` line of each source in [`config/sources.yml`](config/sources.yml).

@@ -172,7 +172,7 @@ for e in load("data/curated-events.yml"):
         id=e["id"], city=e["city"], name=e["name"], kind=kind, start=s, end=en, time="", when=e["when"],
         date_status=e.get("date_status", "Confirmed"), cost=e.get("cost") or "", cost_band=cost_band(e.get("cost")) if e.get("cost") else (e.get("cost_band") or "Not published"),
         cost_note=e.get("cost_note") or "", location=e.get("location") or "", url=e["url"], src=e.get("src", ""),
-        source="hand-picked", auto=False, checked=str(e["checked"]), risk=e.get("risk") or "", tier=e.get("tier", "T1"),
+        source="hand-picked", auto=False, ai=False, checked=str(e["checked"]), risk=e.get("risk") or "", tier=e.get("tier", "T1"),
         cats=cats, why=(e.get("why") or "").strip() + " " + why_text(cats, hits, "hand-picked as a notable city event."),
         desc="", dates=[]))
 
@@ -221,7 +221,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
                 time=time_range(o["start"], o["end"]), when=when, date_status="Confirmed", cost=cost, cost_band=cost_band(cost),
                 cost_note="", location=o["location"] or src.get("location", ""), url=o["url"] or src.get("home", ""),
                 src=src.get("name", feed["source"]), source=feed["source"], auto=True, checked=feed["fetched"][:10],
-                risk="", tier="T1", cats=cats, why=why_text(cats, hits, f"it is on {src.get('name')}'s own calendar."),
+                ai=src.get("type") == "gemini-page",
+                risk=("Found by AI (Google Gemini) reading the organizer's page. Dates, times or prices may be wrong; "
+                      "check the event page before you go.") if src.get("type") == "gemini-page" else "",
+                tier="T3" if src.get("type") == "gemini-page" else "T1", cats=cats, why=why_text(cats, hits, f"it is on {src.get('name')}'s own calendar." if src.get("type") != "gemini-page" else f"Gemini found it on {src.get('name')}'s page."),
                 desc=o["desc"], dates=[x["start"] for x in g[:12]] if series else []))
 
 eids = [e["id"] for e in EVENTS]
@@ -243,10 +246,10 @@ src_rows = []
 for sid, s in SOURCES.items():
     st = STATUS.get(sid, {})
     live = sum(1 for e in EVENTS if e["source"] == sid)
-    src_rows.append(dict(id=sid, name=s.get("name", sid), city=s.get("city") or CITY, home=s.get("home", ""),
+    src_rows.append(dict(id=sid, name=s.get("name", sid), city=s.get("city") or CITY, home=s.get("home", ""), ai=s.get("type") == "gemini-page",
                          enabled=bool(s.get("enabled")), state=st.get("state", "new"), last_success=st.get("last_success", ""),
                          note=st.get("note", ""), shown=live))
-src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons", city="", home="", enabled=True, state="manual",
+src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons", city="", home="", ai=False, enabled=True, state="manual",
                      last_success="", note="", shown=sum(1 for e in EVENTS if e["source"] == "hand-picked")))
 META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
             cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],

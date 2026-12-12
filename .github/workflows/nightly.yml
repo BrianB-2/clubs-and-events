@@ -38,6 +38,7 @@ jobs:
       - name: Fetch events from every source (a failing source keeps its last good copy)
         env:
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python build/fetch.py
 
       - name: Save fetched events to the repository
