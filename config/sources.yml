@@ -49,20 +49,10 @@ sources:
     name: University of Calgary events
     city: Calgary
     type: ical
-    url: https://events.ucalgary.ca/?ical=1
+    url: https://events.ucalgary.ca/live/ical/events
     home: https://events.ucalgary.ca/
     tags: [Learning and talks]
-    terms: "Public calendar export linked from ucalgary.ca/events; robots.txt checked by the updater on every run. Checked 2026-12-12."
-    enabled: true
-
-  - id: calgary-communities
-    name: Federation of Calgary Communities
-    city: Calgary
-    type: ical
-    url: https://calgarycommunities.com/events/?ical=1
-    home: https://calgarycommunities.com/events/
-    tags: []
-    terms: "Public calendar export linked from the events page; robots.txt allows. Checked 2026-12-12."
+    terms: "LiveWhale public calendar feed for events.ucalgary.ca; robots.txt allows. Checked 2026-12-12."
     enabled: true
 
   - id: nature-calgary

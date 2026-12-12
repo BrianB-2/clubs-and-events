@@ -6,4 +6,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/probe.py
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r build/requirements.txt
+      - run: |
+          python build/fetch.py ucalgary
+          python -c "import json;d=json.load(open('data/feeds/ucalgary.json'));print('UC',len(d['events']),[(e['title'][:40],e['start'],e['location'][:30]) for e in d['events'][:8]])"
