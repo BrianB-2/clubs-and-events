@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clubs and events in Calgary</title>
-<meta name="description" content="Social clubs and upcoming events in Calgary, with costs, sign-up timing and locations. Events update every night from public calendars.">
+<title>Clubs and events in __CITY__</title>
+<meta name="description" content="Social clubs and upcoming events in __CITY__, with costs, sign-up timing and locations. Events update every night from public calendars.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -235,7 +235,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </head>
 <body>
 <header><div class="wrap">
-<h1 id="h1">Clubs and events in Calgary</h1>
+<h1 id="h1">Clubs and events in __CITY__</h1>
 <p class="lede">Social, beginner-friendly clubs and upcoming city events, with costs, locations and sign-up timing from each organization's own information.</p>
 <p class="upd" id="upd"></p>
 <nav class="tabs" aria-label="Sections"><a href="#clubs" id="t-clubs">Clubs</a><a href="#events" id="t-events">Events</a></nav>
@@ -278,7 +278,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <h2>About this information</h2>
 <ul>
 <li>Costs are shown as each organization publishes them, in Canadian dollars. "Not listed online" means the organization does not publish a price; contact them for details.</li>
-<li>Most entries come from the club's, venue's or City of Calgary's own website. A few come from community listings such as Meetup; those carry a caution in their details.</li>
+<li>Most entries come from the club's, venue's or city's own website. A few come from community listings such as Meetup; those carry a caution in their details.</li>
 <li>Most recent check: <span id="chk"></span>. Fees and dates change, so confirm with the organization before joining.</li>
 <li>Saved and hidden items are stored in this browser only.</li>
 </ul>
@@ -470,7 +470,7 @@ const acts=[...new Set(D.map(d=>d.activity))];
 const bands=["Free","Under $50/yr","$50-$200/yr","Over $200/yr","Pay per visit","Not published"];
 const bandLabel={"Under $50/yr":"Under $50 a year","$50-$200/yr":"$50 to $200 a year","Over $200/yr":"Over $200 a year","Not published":"Not listed online"};
 let actSel=new Set();
-$('city').innerHTML=[...new Set(D.map(d=>d.city))].map(c=>`<option>${esc(c)}</option>`).join('');
+$('city').innerHTML=[...new Set([META.city,...D.map(d=>d.city)])].map(c=>`<option>${esc(c)}</option>`).join('');
 $('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(bandLabel[b]||b)}</option>`).join('');
 $('chk').textContent=fmt(CHECKED);$('sugClub').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest a club: ')}`;
 const inCity=()=>D.filter(d=>d.city===$('city').value);
@@ -545,7 +545,7 @@ const fmtStamp=s=>{const [d,tm]=s.split('T');const [h,m]=tm.slice(0,5).split(':'
 const srcs=META.sources.filter(x=>x.enabled);
 const failed=srcs.filter(x=>x.state==='failed');
 const hours=(Date.now()-new Date(META.built).getTime())/36e5;
-$('upd').innerHTML=`Events update every night. Last update ${esc(fmtStamp(META.built))}, Calgary time.`+(failed.length?` <a href="#events" id="updSrc">${failed.length} of ${srcs.filter(x=>x.state!=='not-set-up'&&x.state!=='manual').length} calendars did not respond</a>; their last copy is shown.`:'');
+$('upd').innerHTML=`Events update every night. Last update ${esc(fmtStamp(META.built))}, ${esc(META.city)} time.`+(failed.length?` <a href="#events" id="updSrc">${failed.length} of ${srcs.filter(x=>x.state!=='not-set-up'&&x.state!=='manual').length} calendars did not respond</a>; their last copy is shown.`:'');
 $('updSrc')?.addEventListener('click',()=>setTimeout(()=>$('srcs').scrollIntoView({block:'center'}),50));
 if(hours>36){$('stale').hidden=false;$('staleTxt').textContent=`The nightly update last ran on ${fmtStamp(META.built)}. Events after that are not shown yet.`}
 const STW={ok:'Updated',failed:'Did not respond last night; showing its last copy',['not-set-up']:'Not switched on yet',paused:'Paused',manual:'Checked by hand',new:'Waiting for first update'};

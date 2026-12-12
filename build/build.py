@@ -21,6 +21,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "BrianB-2/clubs-and-events")
 
 load = lambda p: yaml.safe_load(open(os.path.join(ROOT, p)))
 SETTINGS = load("config/settings.yml")
+CITY = str(SETTINGS.get("city") or SETTINGS.get("default_city") or "").strip()
 TZ = ZoneInfo(SETTINGS.get("timezone", "America/Edmonton"))
 NOW = dt.datetime.now(TZ)
 TODAY = NOW.date()
@@ -33,6 +34,9 @@ errors = []
 def check(cond, msg):
     if not cond:
         errors.append(msg)
+
+
+check(CITY, "settings.yml: city is missing")
 
 
 def iso(s):
@@ -213,7 +217,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
                 eid = f"{feed['source']}-{short_hash(o['uid'], o['start'])}"
             cost = o.get("cost") or ""
             EVENTS.append(dict(
-                id=eid, city=src.get("city", ""), name=o["title"], kind=kind, start=start, end=end if kind == "One-time" else end,
+                id=eid, city=src.get("city") or CITY, name=o["title"], kind=kind, start=start, end=end if kind == "One-time" else end,
                 time=time_range(o["start"], o["end"]), when=when, date_status="Confirmed", cost=cost, cost_band=cost_band(cost),
                 cost_note="", location=o["location"] or src.get("location", ""), url=o["url"] or src.get("home", ""),
                 src=src.get("name", feed["source"]), source=feed["source"], auto=True, checked=feed["fetched"][:10],
@@ -239,7 +243,7 @@ src_rows = []
 for sid, s in SOURCES.items():
     st = STATUS.get(sid, {})
     live = sum(1 for e in EVENTS if e["source"] == sid)
-    src_rows.append(dict(id=sid, name=s.get("name", sid), city=s.get("city", ""), home=s.get("home", ""),
+    src_rows.append(dict(id=sid, name=s.get("name", sid), city=s.get("city") or CITY, home=s.get("home", ""),
                          enabled=bool(s.get("enabled")), state=st.get("state", "new"), last_success=st.get("last_success", ""),
                          note=st.get("note", ""), shown=live))
 src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons", city="", home="", enabled=True, state="manual",
@@ -247,12 +251,12 @@ src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons",
 META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
             cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],
             not_suggested=[str(x) for x in INT.get("not_suggested", [])], sources=src_rows,
-            days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=SETTINGS.get("default_city", "Calgary"))
+            days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=CITY, city=CITY)
 
 os.makedirs(OUT, exist_ok=True)
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 tpl = open(os.path.join(ROOT, "site", "template.html")).read()
-for k, v in {"__DATA__": js(CLUBS), "__EVENTS__": js(EVENTS), "__META__": js(META), "__CHECKED__": CHECKED}.items():
+for k, v in {"__CITY__": CITY.replace("&", "&amp;").replace("<", "&lt;"), "__DATA__": js(CLUBS), "__EVENTS__": js(EVENTS), "__META__": js(META), "__CHECKED__": CHECKED}.items():
     check(k in tpl, f"template.html is missing {k}")
     tpl = tpl.replace(k, v)
 open(os.path.join(OUT, "index.html"), "w").write(tpl)

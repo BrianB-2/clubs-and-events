@@ -16,12 +16,14 @@ make the change, then select **Commit changes**. The page rebuilds within a few 
 | Add, pause or remove an event calendar | [`config/sources.yml`](config/sources.yml) |
 | Add or correct a club | [`data/clubs.yml`](data/clubs.yml) |
 | Add a festival or one-off event by hand | [`data/curated-events.yml`](data/curated-events.yml) |
-| Change how far ahead events are shown | [`config/settings.yml`](config/settings.yml) |
+| Change the city, or how far ahead events are shown | [`config/settings.yml`](config/settings.yml) |
 
 Each file starts with short instructions. If an edit has a mistake, the update stops, the live page
 stays as it was, and the **Actions** tab shows a red mark with the reason ("BUILD STOPPED. Fix these…").
 
 You can also [open a suggestion](../../issues/new?template=suggest.yml) instead of editing.
+
+**Want this for another city?** See [HOW-TO-USE-FOR-YOUR-CITY.md](HOW-TO-USE-FOR-YOUR-CITY.md).
 
 ## How the nightly update works
 

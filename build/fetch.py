@@ -25,10 +25,11 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS = os.path.join(ROOT, "data", "feeds")
 STATUS = os.path.join(ROOT, "data", "status.json")
-UA = "clubs-and-events-bot/1.0 (+https://github.com/BrianB-2/clubs-and-events; nightly, one request per page)"
+UA = f"clubs-and-events-bot/1.0 (+https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'BrianB-2/clubs-and-events')}; nightly, one request per page)"
 
 SETTINGS = yaml.safe_load(open(os.path.join(ROOT, "config", "settings.yml")))
 TZ = ZoneInfo(SETTINGS.get("timezone", "America/Edmonton"))
+CITY = str(SETTINGS.get("city") or SETTINGS.get("default_city") or "")
 NOW = dt.datetime.now(TZ)
 TODAY = NOW.date()
 HORIZON = TODAY + dt.timedelta(days=int(SETTINGS.get("days_ahead", 180)))
@@ -264,7 +265,7 @@ def fetch_ticketmaster(src):
         raise Skip("No key added yet")
     out, page = [], 0
     while page < 5:
-        q = dict(src.get("params") or {})
+        q = {k: str(v).replace("{city}", CITY) for k, v in (src.get("params") or {}).items()}
         q.update(apikey=key, size=200, page=page, sort="date,asc",
                  startDateTime=f"{TODAY.isoformat()}T00:00:00Z", endDateTime=f"{HORIZON.isoformat()}T23:59:59Z")
         j = json.loads(get(f"{src['url']}?{urllib.parse.urlencode(q)}", "application/json"))

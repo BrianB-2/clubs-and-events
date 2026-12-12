@@ -1,7 +1,8 @@
 # Page settings.
-title: Clubs and events
-default_city: Calgary
-days_ahead: 180          # how far ahead the nightly update looks for events
-timezone: America/Edmonton
+# city: the one setting to change for another city. It sets the page title, the starting city,
+# and the city for any source in sources.yml that has no city of its own.
+city: Calgary
+timezone: America/Edmonton   # your city's time zone name (list: en.wikipedia.org/wiki/List_of_tz_database_time_zones)
+days_ahead: 180              # how far ahead the nightly update looks for events
 # A repeating event (same name, same source) with this many dates or more becomes one "Regular" entry.
 repeat_threshold: 3

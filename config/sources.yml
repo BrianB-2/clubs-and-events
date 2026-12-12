@@ -11,6 +11,7 @@
 #   ticketmaster       Ticketmaster Discovery API. Needs a free key stored as the repository secret
 #                      TICKETMASTER_KEY (Settings > Secrets and variables > Actions). Never paste the key here.
 #
+# city: optional; leave it out to use the city in settings.yml.
 # tags: categories every event from this source gets, on top of the keyword matches in interests.yml.
 # skip_words: events whose title contains any of these words are left out (for example staff-only meetings).
 # terms: where the source's terms of use or robots rules were checked, and when.
@@ -85,7 +86,7 @@ sources:
     type: ticketmaster
     url: https://app.ticketmaster.com/discovery/v2/events.json
     home: https://www.ticketmaster.ca/
-    params: {city: Calgary, countryCode: CA}
+    params: {city: "{city}", countryCode: CA}   # {city} = the city in settings.yml
     tags: []
     terms: "Needs a free Ticketmaster developer key (developer.ticketmaster.com). Skipped until the key is added as a repository secret."
     enabled: true
