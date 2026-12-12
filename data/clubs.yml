@@ -1,13 +1,14 @@
 # Clubs and groups. Edit on github.com (pencil icon), then Commit. The page rebuilds within minutes.
 # Each club needs: id (unique, no spaces), city, activity, group, name, url (club's own page), checked (date you checked it).
-# group is the button it sits under on the page (Outdoor, Racket sports, Social groups, or a new one with 5 or more clubs).
+# group is the button it sits under on the Clubs tab: Games, Social, Cycling, Hiking or Racket sports (or a new one).
+# Club buttons are set here and are separate from the event categories in config/interests.yml.
 # activity stays visible on each club, so a cyclist can still search for cycling.
 # Leave cost as "" when the club does not publish a price; the page shows "Not listed online".
 # tier: T1 = club/venue/City own site, T2 = independent publication, T3 = community listing (needs a risk note).
 - id: evcc
   city: Calgary
   activity: Cycling
-  group: Outdoor
+  group: Cycling
   name: Elbow Valley Cycle Club
   kind: Club
   tier: T1
@@ -30,7 +31,7 @@
 - id: bcc
   city: Calgary
   activity: Cycling
-  group: Outdoor
+  group: Cycling
   name: Bow Cyclist Club
   kind: Club (bike shop)
   tier: T1
@@ -53,7 +54,7 @@
 - id: tcr
   city: Calgary
   activity: Cycling
-  group: Outdoor
+  group: Cycling
   name: TCR Sport Lab Social Club
   kind: Club (shop)
   tier: T1
@@ -75,7 +76,7 @@
 - id: crank
   city: Calgary
   activity: Cycling
-  group: Outdoor
+  group: Cycling
   name: Calgary Crankmasters Cycling Club
   kind: Club
   tier: T3
@@ -275,7 +276,7 @@
 - id: fallcon
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: Calgary Board Gaming Events (FallCon Gaming Society)
   kind: Meetup group
   tier: T3
@@ -298,7 +299,7 @@
 - id: hex
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: Hexagon Board Game Cafe
   kind: Cafe
   tier: T2
@@ -320,7 +321,7 @@
 - id: d6
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: D6 Tabletop Café
   kind: Cafe
   tier: T2
@@ -342,7 +343,7 @@
 - id: metal
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: Metal Galaxy Social Games and Bistro
   kind: Cafe
   tier: T2
@@ -364,7 +365,7 @@
 - id: bowness
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: Bowness Arts
   kind: Cafe
   tier: T2
@@ -386,7 +387,7 @@
 - id: ynot
   city: Calgary
   activity: Board games
-  group: Social groups
+  group: Games
   name: Y Not Today Board Game and Bingsu Cafe
   kind: Cafe
   tier: T2
@@ -408,7 +409,7 @@
 - id: sentry
   city: Calgary
   activity: D&D
-  group: Social groups
+  group: Games
   name: "The Sentry Box: Wednesday Intro to D&D Night"
   kind: Game store
   tier: T1
@@ -430,7 +431,7 @@
 - id: dndmeetup
   city: Calgary
   activity: D&D
-  group: Social groups
+  group: Games
   name: The Calgary Dungeons & Dragons Meetup Group
   kind: Meetup group
   tier: T3
@@ -453,7 +454,7 @@
 - id: coc
   city: Calgary
   activity: Hiking
-  group: Outdoor
+  group: Hiking
   name: Calgary Outdoor Club
   kind: Club
   tier: T1
@@ -475,7 +476,7 @@
 - id: ssh
   city: Calgary
   activity: Hiking
-  group: Outdoor
+  group: Hiking
   name: Slow and Steady Hikers
   kind: Meetup group
   tier: T3
@@ -498,7 +499,7 @@
 - id: core
   city: Calgary
   activity: Hiking
-  group: Outdoor
+  group: Hiking
   name: CORE (Calgary Outdoor Recreation Enthusiasts)
   kind: Club
   tier: T3
@@ -521,7 +522,7 @@
 - id: fastfriends
   city: Calgary
   activity: Social
-  group: Social groups
+  group: Social
   name: Calgary Local and International Friends Social (Fast Friends)
   kind: Meetup group
   tier: T3
@@ -544,7 +545,7 @@
 - id: cnsa
   city: Calgary
   activity: Social
-  group: Social groups
+  group: Social
   name: Calgary Nature and Social Adventures
   kind: Meetup group
   tier: T3
@@ -567,7 +568,7 @@
 - id: cssc
   city: Calgary
   activity: Social
-  group: Social groups
+  group: Social
   name: Calgary Sport & Social Club (all leagues)
   kind: Social league
   tier: T1

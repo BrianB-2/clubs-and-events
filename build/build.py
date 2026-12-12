@@ -112,6 +112,23 @@ LEGACY = {"Festival": "Festivals and one-of-a-kind", "Unique": "Festivals and on
 CAT_NAMES = {c["name"] for c in CATS}
 
 
+VENUE = re.compile(
+    r"(?:\b(?:[A-Z][\w'&.]*|of|the|and|&)(?:\s+|$)){1,6}?"
+    r"(?:Aquatic|Fitness|Leisure|Recreation|Rec|Sport|Sports|Community|Wellness|Athletic)?\s*"
+    r"(?:Centre|Center|Complex|Arena|Library|Hall|Park|Pavilion|Stadium|Rink|Field|Fieldhouse)\b")
+TAIL = re.compile(r"\s+[-\u2013\u2014|@]\s+[^-\u2013\u2014|@]*$")
+
+
+def content_only(title):
+    """Drop venue names so an event is sorted by what it is, not where it is held.
+    'Coffee, conversations & community - Acadia Aquatic & Fitness Centre' -> 'Coffee, conversations & community'."""
+    t = title
+    m = TAIL.search(t)
+    if m and re.search(r"\b(?:Centre|Center|Complex|Arena|Library|Hall|Park|Pavilion|Stadium|Rink|Field|Campus|Room|Building)\b", m.group(0)):
+        t = t[: m.start()]
+    return VENUE.sub(" ", t)
+
+
 def classify(text, extra=(), desc=""):
     """Return (categories, first matching keyword per category).
     Single words match the title and the source's own categories; phrases (two or more words)
@@ -173,7 +190,7 @@ for e in load("data/curated-events.yml"):
             continue
     if (en or s) and iso(en or s) < TODAY:
         continue  # past
-    text = " ".join([e["name"], e.get("why", ""), e.get("when", ""), e.get("cost_note", "")])
+    text = " ".join([content_only(e["name"]), e.get("why", "")])
     cats, hits = classify(text, e.get("tags", []))
     kind = {"Recurring": "Regular", "One-off": "One-time"}.get(e.get("kind"), e.get("kind", "One-time"))
     EVENTS.append(dict(
@@ -208,7 +225,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "feeds", "*.json"))):
             if k in seen:
                 continue
             seen.add(k)
-            text = " ".join([o["title"], " ".join(o.get("cats", []))])
+            text = " ".join([content_only(o["title"]), " ".join(o.get("cats", []))])
             cats, hits = classify(text, src.get("tags") or [], o["desc"])
             if series:
                 days = [x["start"] for x in g]

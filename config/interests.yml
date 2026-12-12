@@ -11,16 +11,16 @@
 # To add an interest: copy a block, change name and keywords, Commit. The page updates within minutes.
 
 # Buttons (groups), in page order.
+# These buttons are for the Events tab only (club buttons are set per club in data/clubs.yml).
 # always_show: true = your own interest buttons; always shown with their count, even 0, never folded.
 # Other buttons with fewer than 5 events in the current view fold into their "fold_into" button
 # (or are hidden if they have none). Events that match nothing go to Other.
 groups:
   - {name: Social groups, always_show: true}
   - {name: Outdoor, always_show: true}
-  - {name: Racket sports, always_show: true}
   - {name: Festivals and food, fold_into: Other}
   - {name: Music and arts, fold_into: Other}
-  - {name: Sports and fitness, fold_into: Other}
+  - {name: Sports and fitness, always_show: true}   # holds tennis and pickleball
   - {name: Learning and talks, fold_into: Other}
   - {name: Family and kids, fold_into: Other}
   - {name: Other}
@@ -31,11 +31,11 @@ categories:
     mine: true
     keywords: [cycling, bike, bicycle, cyclist, gravel ride, fat bike, bike swap]
   - name: Tennis
-    group: Racket sports
+    group: Sports and fitness
     mine: true
     keywords: [tennis]
   - name: Pickleball
-    group: Racket sports
+    group: Sports and fitness
     mine: true
     keywords: [pickleball]
   - name: Board games

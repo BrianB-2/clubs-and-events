@@ -334,7 +334,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </section>
 <section>
 <h2>How events are sorted</h2>
-<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories. Your interest buttons (Social groups, Outdoor, Racket sports) always show, even at 0; other buttons with fewer than 5 events fold into a broader one. Each event's details still show its exact categories.</p>
+<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories. Your interest buttons (Social groups, Outdoor, and Sports and fitness, which holds tennis and pickleball) always show, even at 0; other buttons with fewer than 5 events fold into a broader one. Each event's details still show its exact categories.</p>
 <p>Looking for something else? Use <b>Everything</b>, a category button or the search box. To change the interests or add a calendar, <a id="editCfg" href="#">edit the settings</a> or <a id="sugEvt" href="#">suggest a source</a>.</p>
 <ul>
 <li>Saved and hidden items are stored in this browser only.</li>
@@ -476,7 +476,7 @@ new ResizeObserver(setBarH).observe($('bar-c'));new ResizeObserver(setBarH).obse
 
 /* ---------- clubs ---------- */
 starred=load('clubStars');hidden=load('clubHidden');
-const acts=[...new Set([...META.groups.map(g=>g.name).filter(g=>D.some(d=>d.group===g)||META.groups.some(x=>x.pin&&x.name===g)),...D.map(d=>d.group)])];
+const acts=[...new Set(D.map(d=>d.group))];
 const bands=["Free","Under $50/yr","$50-$200/yr","Over $200/yr","Pay per visit","Not published"];
 const bandLabel={"Under $50/yr":"Under $50 a year","$50-$200/yr":"$50 to $200 a year","Over $200/yr":"Over $200 a year","Not published":"Not listed online"};
 let actSel=new Set();
@@ -484,7 +484,7 @@ $('city').innerHTML=[...new Set([META.city,...D.map(d=>d.city)])].map(c=>`<optio
 $('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(bandLabel[b]||b)}</option>`).join('');
 $('chk').textContent=fmt(CHECKED);$('sugClub').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest a club: ')}`;
 const inCity=()=>D.filter(d=>d.city===$('city').value);
-const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.filter(a=>c.some(d=>d.group===a)||META.groups.some(g=>g.pin&&g.name===a)).map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
+const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
 const wins=()=>{const w=inCity().filter(d=>d.act_by);$('dsum').textContent=`Sign-up timing for ${w.length} clubs`;
 $('win').innerHTML=w.map(d=>`<li><button data-go="${esc(d.id)}">${esc(d.name)}</button><span>${esc(d.act_by)}</span></li>`).join('')};
 const HEAD='<div class="head" aria-hidden="true"><span>Club and sign-up</span><span>Where</span><span>Cost</span><span></span></div>';
