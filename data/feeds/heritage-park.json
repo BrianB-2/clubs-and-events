@@ -1,0 +1,643 @@
+{
+"source": "heritage-park",
+"fetched": "2026-12-12T08:06-06:00",
+"events": [
+{
+"uid": "10004316",
+"title": "Once Upon A Christmas Breakfast Buffet",
+"start": "2026-12-12T09:00",
+"end": "2026-12-12T14:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-12/",
+"desc": "",
+"cost": "",
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
+},
+{
+"uid": "10004275",
+"title": "Once Upon A Christmas",
+"start": "2026-12-12T10:00",
+"end": "2026-12-12T16:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-2/2026-12-12/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10990",
+"title": "Coca Cola Holiday Caravan",
+"start": "2026-12-12T14:30",
+"end": "2026-12-12T16:30",
+"location": "",
+"url": "https://heritagepark.ca/events/coca-cola-holiday-caravan/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004317",
+"title": "Once Upon A Christmas Breakfast Buffet",
+"start": "2026-12-13T09:00",
+"end": "2026-12-13T14:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-13/",
+"desc": "",
+"cost": "",
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
+},
+{
+"uid": "10004276",
+"title": "Once Upon A Christmas",
+"start": "2026-12-13T10:00",
+"end": "2026-12-13T16:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-2/2026-12-13/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004320",
+"title": "Story Time",
+"start": "2026-12-16T10:30",
+"end": "2026-12-16T11:30",
+"location": "",
+"url": "https://heritagepark.ca/events/story-time-4/2026-12-16/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004318",
+"title": "Once Upon A Christmas Breakfast Buffet",
+"start": "2026-12-19T09:00",
+"end": "2026-12-19T14:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-19/",
+"desc": "",
+"cost": "",
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
+},
+{
+"uid": "10004277",
+"title": "Once Upon A Christmas",
+"start": "2026-12-19T10:00",
+"end": "2026-12-19T16:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-2/2026-12-19/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "26902",
+"title": "The History Keepers Tour",
+"start": "2026-12-19T14:00",
+"end": "2026-12-19T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/the-history-keepers-tour-3-2/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004319",
+"title": "Once Upon A Christmas Breakfast Buffet",
+"start": "2026-12-20T09:00",
+"end": "2026-12-20T14:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-20/",
+"desc": "",
+"cost": "",
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
+},
+{
+"uid": "10004278",
+"title": "Once Upon A Christmas",
+"start": "2026-12-20T10:00",
+"end": "2026-12-20T16:00",
+"location": "",
+"url": "https://heritagepark.ca/events/once-upon-a-christmas-2/2026-12-20/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "27216",
+"title": "Chanukah stories and songs",
+"start": "2026-12-20T11:00",
+"end": "2026-12-20T13:00",
+"location": "Montefiore Institute, 1900 Heritage Drive SW, Calgary, AB, Calgary",
+"url": "https://heritagepark.ca/events/chanukah-stories-and-songs/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004285",
+"title": "Holiday Tea",
+"start": "2026-12-27T11:00",
+"end": "2026-12-27T13:00",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-27/1/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004286",
+"title": "Holiday Tea",
+"start": "2026-12-27T11:30",
+"end": "2026-12-27T13:30",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-27/2/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004287",
+"title": "Holiday Tea",
+"start": "2026-12-27T13:00",
+"end": "2026-12-27T15:00",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-27/3/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004288",
+"title": "Holiday Tea",
+"start": "2026-12-27T13:30",
+"end": "2026-12-27T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-27/4/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004289",
+"title": "Holiday Tea",
+"start": "2026-12-28T11:00",
+"end": "2026-12-28T13:00",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-28/1/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004290",
+"title": "Holiday Tea",
+"start": "2026-12-28T11:30",
+"end": "2026-12-28T13:30",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-28/2/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004291",
+"title": "Holiday Tea",
+"start": "2026-12-28T13:00",
+"end": "2026-12-28T15:00",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-28/3/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "10004292",
+"title": "Holiday Tea",
+"start": "2026-12-28T13:30",
+"end": "2026-12-28T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/holiday-tea-3/2026-12-28/4/",
+"desc": "",
+"cost": "",
+"cats": [
+"Christmas"
+]
+},
+{
+"uid": "27344",
+"title": "Culturally Speaking: Recovering Prairie Textiles",
+"start": "2027-01-13T08:00",
+"end": "2027-01-13T17:00",
+"location": "",
+"url": "https://heritagepark.ca/events/culturally-speaking-recovering-prairie-textiles/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004327",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-01-22T18:00",
+"end": "2027-01-22T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-01-22/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004328",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-01-23T18:00",
+"end": "2027-01-23T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-01-23/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004329",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-01-29T18:00",
+"end": "2027-01-29T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-01-29/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004330",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-01-30T18:00",
+"end": "2027-01-30T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-01-30/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004365",
+"title": "Love, Sex & History Tour",
+"start": "2027-02-06T12:00",
+"end": "2027-02-06T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/love-sex-history-tour-2/2027-02-06/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004366",
+"title": "Love, Sex & History Tour",
+"start": "2027-02-13T12:00",
+"end": "2027-02-13T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/love-sex-history-tour-2/2027-02-13/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004331",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-02-13T18:00",
+"end": "2027-02-13T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-02-13/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004332",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-02-19T18:00",
+"end": "2027-02-19T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-02-19/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004367",
+"title": "Love, Sex & History Tour",
+"start": "2027-02-20T12:00",
+"end": "2027-02-20T15:30",
+"location": "",
+"url": "https://heritagepark.ca/events/love-sex-history-tour-2/2027-02-20/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004333",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-02-20T18:00",
+"end": "2027-02-20T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-02-20/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004334",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-03-05T18:00",
+"end": "2027-03-05T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-03-05/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004335",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-03-06T18:00",
+"end": "2027-03-06T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-03-06/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "27349",
+"title": "Culturally Speaking: McKnight – Dunkirk and Battle of Britain Top Gun",
+"start": "2027-03-10T19:00",
+"end": "2027-03-10T20:30",
+"location": "",
+"url": "https://heritagepark.ca/events/culturally-speaking-mcknight-dunkirk-and-battle-of-britain-top-gun/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004336",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-03-19T18:00",
+"end": "2027-03-19T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-03-19/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004337",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-03-20T18:00",
+"end": "2027-03-20T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-03-20/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004338",
+"title": "Murder at the Park: A Deadly Séance",
+"start": "2027-03-26T18:00",
+"end": "2027-03-26T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/murder-at-the-park-a-deadly-seance/2027-03-26/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004352",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-02T18:00",
+"end": "2027-04-02T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-02/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004353",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-03T18:00",
+"end": "2027-04-03T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-03/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004354",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-09T18:00",
+"end": "2027-04-09T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-09/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004355",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-10T18:00",
+"end": "2027-04-10T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-10/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004240",
+"title": "Homeschooler Days",
+"start": "2027-04-16T09:30",
+"end": "2027-04-16T14:00",
+"location": "",
+"url": "https://heritagepark.ca/events/homeschooler-days/2027-04-16/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004356",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-16T18:00",
+"end": "2027-04-16T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-16/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004357",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-17T18:00",
+"end": "2027-04-17T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-17/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004358",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-21T18:00",
+"end": "2027-04-21T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-21/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004359",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-23T18:00",
+"end": "2027-04-23T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-23/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004360",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-04-24T18:00",
+"end": "2027-04-24T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-04-24/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004323",
+"title": "Day Out With Thomas",
+"start": "2027-05-01T09:00",
+"end": "2027-05-01T17:00",
+"location": "",
+"url": "https://heritagepark.ca/events/day-out-with-thomas/2027-05-01/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004324",
+"title": "Day Out With Thomas",
+"start": "2027-05-02T09:00",
+"end": "2027-05-02T17:00",
+"location": "",
+"url": "https://heritagepark.ca/events/day-out-with-thomas/2027-05-02/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004361",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-05-07T18:00",
+"end": "2027-05-07T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-05-07/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004325",
+"title": "Day Out With Thomas",
+"start": "2027-05-08T09:00",
+"end": "2027-05-08T17:00",
+"location": "",
+"url": "https://heritagepark.ca/events/day-out-with-thomas/2027-05-08/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004326",
+"title": "Day Out With Thomas",
+"start": "2027-05-09T09:00",
+"end": "2027-05-09T17:00",
+"location": "",
+"url": "https://heritagepark.ca/events/day-out-with-thomas/2027-05-09/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004362",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-05-14T18:00",
+"end": "2027-05-14T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-05-14/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004363",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-05-22T18:00",
+"end": "2027-05-22T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-05-22/",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "10004364",
+"title": "A Murder in Cold Milk: Death at the Dairy Barn",
+"start": "2027-05-28T18:00",
+"end": "2027-05-28T22:00",
+"location": "",
+"url": "https://heritagepark.ca/events/a-murder-in-cold-milk-death-at-the-dairy-barn/2027-05-28/",
+"desc": "",
+"cost": "",
+"cats": []
+}
+]
+}

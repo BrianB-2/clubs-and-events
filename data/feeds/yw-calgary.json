@@ -1,0 +1,617 @@
+{
+"source": "yw-calgary",
+"fetched": "2026-12-12T08:06-06:00",
+"events": [
+{
+"uid": "33090",
+"title": "Story Telling Time: Meet our Puppet Friends",
+"start": "2026-12-15T10:00",
+"end": "2026-12-15T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/story-telling-time-meet-our-puppet-friends-4/",
+"desc": "The Family Champions Puppet Theatre will be set up for dramatic storybook readings as well as free-play with our puppets.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33092",
+"title": "Grown-up Games (see details)",
+"start": "2026-12-15T13:00",
+"end": "2026-12-15T14:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/grown-up-games-see-details-3/",
+"desc": "Being a parent is a full-time job, but that doesn’t mean you don’t get to have any fun! Grown-up Games is a chance for parents and older children to break loose and have some fun playing Minute To Win-it style games.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33094",
+"title": "Yoga for You (Little Ones Welcome)",
+"start": "2026-12-16T13:00",
+"end": "2026-12-16T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-6/",
+"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "31675",
+"title": "Vision to Venture",
+"start": "2026-12-16T14:00",
+"end": "2026-12-16T15:30",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/vision-to-venture-8/",
+"desc": "Learn the Business Model Canvas, map your idea in real time, and network with entrepreneurs in this fast-paced 1.5-hour workshop. Turn your ideas into a clear, workable business model in this 1.5-hour interactive workshop designed for entrepreneurs, innovators, and anyone looking to sharpen their business thinking. Whether you’re exploring a new idea, validating an existing one, or simply refreshing your knowledge of the Business Model Canvas (BMC), this session will give you practical tools you can use right away. What to Expect Introduction to the Business Model Canvas We’ll start with a…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33096",
+"title": "Show and Tell (see details)",
+"start": "2026-12-17T14:00",
+"end": "2026-12-17T15:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/show-and-tell-see-details/",
+"desc": "We know your children are growing and learning new skills every day! Our Show and Tell day provides the opportunity to put those skills on display, share stories from the past month, or show videos or pictures for those kids that get struck with some performance anxiety when the spotlight is on them.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33233",
+"title": "Foundations for Starting a Childcare Program: Daycares and Dayhomes – AB",
+"start": "2026-12-17T14:00",
+"end": "2026-12-17T15:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/foundations-for-starting-a-childcare-program-daycares-and-dayhomes-ab/",
+"desc": "Learn the basics of starting a daycare or dayhome in Alberta, from planning to getting your program off the ground. Starting a childcare program takes more than a passion for working with children. It means making decisions about business structure, funding, risk, and leadership in a sector shaped by government policy. Join Krystal Churcher, Founder and Principal Consultant of The Churcher Group, for a free, one-hour introduction to starting, operating, and leading a daycare or dayhome in Alberta. Drawing on the Childcare Operators Academy, this session introduces four foundations that help…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33098",
+"title": "Youth Drop-In: Cooking Class (ages 9-17)",
+"start": "2026-12-18T14:00",
+"end": "2026-12-18T16:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/youth-drop-in-cooking-class-ages-9-17-6/",
+"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33355",
+"title": "Worth the Risk? Parent Games",
+"start": "2027-01-05T10:00",
+"end": "2027-01-05T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/worth-the-risk-parent-games/",
+"desc": "Ready to take a chance? Through fun board games and playful challenges, caregivers will explore risk-taking, impulse control, and those “should I or shouldn’t I?” moments. It’s time to explore choices, reactions, and the excitement (and nerves!) that can come with taking a risk.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33357",
+"title": "Sensory Play: Bubbles Time",
+"start": "2027-01-05T13:00",
+"end": "2027-01-05T14:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/sensory-play-bubbles-time/",
+"desc": "Get ready for some bubbly fun! Children will enjoy chasing, catching, and popping bubbles while developing their hand-eye coordination, motor skills, and sensory awareness.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33359",
+"title": "Yoga for You (Little Ones Welcome)",
+"start": "2027-01-06T13:00",
+"end": "2027-01-06T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-7/",
+"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33242",
+"title": "Ready to Export? Explore the Trade Accelerator Program (TAP)",
+"start": "2027-01-07T14:00",
+"end": "2027-01-07T15:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/ready-to-export-explore-the-trade-accelerator-program-tap/",
+"desc": "Thinking about exporting? Join us online to explore TAP and get practical support for taking your business global. Looking to expand your business beyond Canada? Join us for an introduction to the Trade Accelerator Program (TAP) , an award-winning program designed to help businesses develop a clear, actionable export strategy. During this session, you’ll learn: What it takes to enter new international markets Common challenges and opportunities for exporters How TAP helps businesses build a customized export plan The mentorship, expert guidance, and resources available through the program…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33361",
+"title": "Music & Movement",
+"start": "2027-01-07T14:00",
+"end": "2027-01-07T15:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/music-movement-9/",
+"desc": "A joyful music and movement experience with live guitar. Our guest, Ramblin’ Jim, plays hits guaranteed to get children and adults of all ages movin’ and groovin’!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33363",
+"title": "Youth Drop-In: Games & Play (ages 9-17)",
+"start": "2027-01-08T14:00",
+"end": "2027-01-08T16:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/youth-drop-in-games-play-ages-9-17-7/",
+"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33236",
+"title": "PowerUP Ready: First Day",
+"start": "2027-01-12T10:00",
+"end": "2027-01-12T12:30",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/powerup-ready-first-day/",
+"desc": "A free 10-week business training program for self-identifying women entrepreneurs in Canada who are ready to start or grow their small business. Participants receive expert coaching, interactive workshops, and one-on-one support to build a solid business plan and strategies for success. *This program is open to non-binary or gender diverse people. We warmly welcome members of the BIPOC, 2SLGBTQIA+ communities, and people with disabilities. If you have accessibility needs, please contact us to discuss accommodation. Next Cohort: January 12, 2027 – Applications are open!",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33365",
+"title": "Little Movers: Explore & Play",
+"start": "2027-01-12T10:00",
+"end": "2027-01-12T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/little-movers-explore-play-3/",
+"desc": "Join us for an hour of body movement and exploration. Your child will be given an opportunity to explore how they can move their body in new and have fun!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33370",
+"title": "Grown-up Games",
+"start": "2027-01-12T13:00",
+"end": "2027-01-12T14:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/grown-up-games-2/",
+"desc": "Being a parent is a full-time job, but that doesn’t mean you don’t get to have any fun! Grown-up Games is a chance for parents and older children to break loose and have some fun playing Minute To Win-it style games.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33372",
+"title": "Music & Movement",
+"start": "2027-01-13T10:00",
+"end": "2027-01-13T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/music-movement-10/",
+"desc": "A joyful music and movement experience with live guitar. Our guest, Ramblin’ Jim, plays hits guaranteed to get children and adults of all ages movin’ and groovin’!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33374",
+"title": "Coffee & Playtime",
+"start": "2027-01-13T13:00",
+"end": "2027-01-13T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/coffee-playtime-2/",
+"desc": "This session is all about building community. Come hang out in our space, enjoy a cup of coffee or tea. Connect with other caregivers and talk about the journey of raising children in today’s world.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33376",
+"title": "Adult Counselling with Kindred & Childminding",
+"start": "2027-01-14T09:30",
+"end": "2027-01-14T15:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/adult-counselling-with-kindred-childminding/",
+"desc": "We collaborate with a Kindred counselor to offer individual sessions for caregivers. There are only 3 spots available during this time period, so registration is required. While adults meet with the counselor, children are cared for separately in the playroom. Once you register, our Family Resource Network intake worker will contact you for follow-up.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33234",
+"title": "You Belong Here: Quieting the Doubt and Owning Your Strength",
+"start": "2027-01-14T14:00",
+"end": "2027-01-14T15:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/you-belong-here-quieting-the-doubt-and-owning-your-strength/",
+"desc": "Adopt a kitty today! You won’t regret having a new Kick self-doubt to the curb and step into your power with this chill online hangout. Ever walked into a room and wondered when everyone would figure out you don’t belong there? You’re not alone. Imposter syndrome shows up most often in capable, high-achieving women, and it’s usually fuelled by ANTs: Automatic Negative Thoughts that run in the background and quietly shape the choices we make. In this practical, interactive session, leadership coach Susan Elford will help you catch your ANTs in action. You’ll learn how to tell which ones are…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33378",
+"title": "Story Telling Time: Meet our Puppet Friends",
+"start": "2027-01-14T14:00",
+"end": "2027-01-14T15:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/story-telling-time-meet-our-puppet-friends-5/",
+"desc": "The Family Champions Puppet Theatre will be set up for dramatic storybook readings as well as free-play with our puppets.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33380",
+"title": "Youth Drop-In: Games & Play (ages 9-17)",
+"start": "2027-01-15T14:00",
+"end": "2027-01-15T16:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/youth-drop-in-games-play-ages-9-17-8/",
+"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33331",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-01-16T10:00",
+"end": "2027-01-16T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33382",
+"title": "Ages and Stages Questionnaires",
+"start": "2027-01-19T10:00",
+"end": "2027-01-19T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/ages-and-stages-questionnaires/",
+"desc": "A monthly opportunity to check-up on developmental progress. Voluntary Ages and Stages Questionnaires (ASQs) will be conducted and our facilitators will be on hand with some educational information and developmental activities to engage with.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33384",
+"title": "Ages and Stages Questionnaires",
+"start": "2027-01-19T13:00",
+"end": "2027-01-19T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/ages-and-stages-questionnaires-2/",
+"desc": "A monthly opportunity to check-up on developmental progress. Voluntary Ages and Stages Questionnaires (ASQs) will be conducted and our facilitators will be on hand with some educational information and developmental activities to engage with.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33386",
+"title": "Sensory Play: Making Your Own Sensory Bags",
+"start": "2027-01-20T10:00",
+"end": "2027-01-20T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/sensory-play-making-your-own-sensory-bags/",
+"desc": "Families will create their own squishy bags to explore different textures, stimulate their senses, and spark curiosity .",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33195",
+"title": "First Day: Financial Futures",
+"start": "2027-01-20T12:00",
+"end": "2027-01-20T13:00",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/first-day-financial-futures-3/",
+"desc": "Discover Your Money Mindset and Shape Your Financial Future! Join our engaging 6-week program to connect with a supportive community of like-minded individuals to: Explore your financial story and values Establish a personalized budget Set and action a financial goal Build a stronger financial future About the program: Hour-long workshops over lunch tailored to increase knowledge and confidence in personal finances Online format- Join from anywhere! Optional customized coaching sessions to get you to your goal!",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33388",
+"title": "Yoga for You (Little Ones Welcome)",
+"start": "2027-01-20T13:00",
+"end": "2027-01-20T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-8/",
+"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33202",
+"title": "Brand Builder: Design, Refine, and Activate Your Personal Brand",
+"start": "2027-01-21T12:00",
+"end": "2027-01-21T13:00",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/brand-builder-design-refine-and-activate-your-personal-brand-4/",
+"desc": "Get ready to craft a personal brand that truly stands out and gets you noticed everywhere you go. Your personal brand already exists. The question is whether you’re the one shaping it. Brand Builder: Design, Refine, and Activate Your Personal Brand is a virtual workshop for career seekers, entrepreneurs, professionals, and anyone who is ready to take ownership of how they show up — online, in the room, and everywhere in between. Whether you’re navigating a career transition, growing your business, or simply trying to stand out in a crowded space, this workshop gives you the tools, clarity,…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33390",
+"title": "Developmental Building Blocks",
+"start": "2027-01-21T14:00",
+"end": "2027-01-21T15:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/developmental-building-blocks-2/",
+"desc": "The path of childhood development is rarely linear, but it does scaffold. Family Champions brings you the opportunity to not only engage with scaffolded developmental activities, but to come up with creative next steps that are right for you and your child.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33392",
+"title": "Youth Drop-In: Cooking Class (ages 9-17)",
+"start": "2027-01-22T14:00",
+"end": "2027-01-22T16:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/youth-drop-in-cooking-class-ages-9-17-7/",
+"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33197",
+"title": "Financially Fierce",
+"start": "2027-01-23T10:00",
+"end": "2027-01-23T13:00",
+"location": "YWCA HUB, 1715 17 Avenue SE, Calgary (Inglewood / Burnsland / Chinatown / East Victoria Park / Saddledome)",
+"url": "https://www.ywcalgary.ca/event/financially-fierce/",
+"desc": "Financially Fierce is a financial leadership experience for women in their 20s and early 30s who want to build confidence in how they think about, understand, and make decisions about money and set a strong trajectory in this defining decade. Through practical tools and reflection, participants explore their money mindset, build a strong financial foundation, and develop a values-driven approach to financial decisions they can adapt as their lives change.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33204",
+"title": "First Day: PowerUP Ready",
+"start": "2027-01-23T10:00",
+"end": "2027-01-23T12:30",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/first-day-powerup-ready-3/",
+"desc": "YW Calgary offers support to women entrepreneurs, whether new or already established, by providing tailored coaching, business plan training, and mentoring. The program is completely free and will help you develop the necessary skills to successfully launch, manage, and expand your business idea. Are you looking for a business coach to get you to that next step on your business journey? The PowerUP Ready program offers a flexible 10-week business training for women entrepreneurs ready to start or grow their businesses. Accepted small businesses will attend a free, intensive ten-week program…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33394",
+"title": "Trading Places: Experience Childhood Development",
+"start": "2027-01-26T10:00",
+"end": "2027-01-26T11:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/trading-places-experience-childhood-development-8/",
+"desc": "Childhood is a time full of learning and new experiences… time to give your kids a break! Join us as we trade places with the young ones in our lives and participate in tasks and challenges that will give you a bit of insight into how your child experiences the world.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33200",
+"title": "First Day: Career Compass",
+"start": "2027-01-26T12:00",
+"end": "2027-01-26T13:30",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/first-day-career-compass-2/",
+"desc": "Steer your career with strength and clarity Career Compass is a 6-week development experience designed for early-career women ready to take charge of their professional journey. Through a personalized and holistic approach, the program provides practical tools, mentorship, and a supportive community to help participants lead their own growth with intention. With a focus on career competencies and intentional development, Career Compass empowers women to build clarity, confidence, and credibility—while aligning their journey with their values, strengths, and goals. It’s a space to explore,…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33396",
+"title": "Trading Places: Experience Childhood Development",
+"start": "2027-01-26T13:00",
+"end": "2027-01-26T14:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/trading-places-experience-childhood-development-9/",
+"desc": "Childhood is a time full of learning and new experiences… time to give your kids a break! Join us as we trade places with the young ones in our lives and participate in tasks and challenges that will give you a bit of insight into how your child experiences the world.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "32991",
+"title": "Present with Presence: Speak clearly, in the room and on screen",
+"start": "2027-01-27T12:00",
+"end": "2027-01-27T13:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/present-with-presence-speak-clearly-in-the-room-and-on-screen/",
+"desc": "Get ready to own your space and nail your message whether you’re in front of a crowd or on camera. Whether you’re presenting to a room, leading a video call, or sharing an idea with your team, how you deliver your message shapes how people see you. You’ll learn how to structure a clear message, manage nerves, and use your voice, body language and camera presence to connect with any audience. No experience needed. You’ll leave with simple tools you can use in your very next presentation, in person or online.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33398",
+"title": "Birthday Celebration",
+"start": "2027-01-27T13:00",
+"end": "2027-01-27T14:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/birthday-celebration-2/",
+"desc": "Celebrate children and parents with January birthdays – everyone is welcome to join!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33400",
+"title": "Show & Tell",
+"start": "2027-01-28T14:00",
+"end": "2027-01-28T15:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/show-tell-2/",
+"desc": "We know your children are growing and learning new skills every day! Our Show and Tell day provides the opportunity to put those skills on display, share stories from the past month, or show videos or pictures for those kids that get struck with some performance anxiety when the spotlight is on them.",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33402",
+"title": "Youth Drop-In: Games & Play (ages 9-17)",
+"start": "2027-01-29T14:00",
+"end": "2027-01-29T16:00",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/youth-drop-in-games-play-ages-9-17-9/",
+"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33333",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-01-30T10:00",
+"end": "2027-01-30T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling-2/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33335",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-02-13T10:00",
+"end": "2027-02-13T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling-3/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33181",
+"title": "Women Connect #BuildingCommunityTogether",
+"start": "2027-02-24T17:00",
+"end": "2027-02-24T19:00",
+"location": "YWCA HUB, 1715 17 Avenue SE, Calgary (Inglewood / Burnsland / Chinatown / East Victoria Park / Saddledome)",
+"url": "https://www.ywcalgary.ca/event/women-connect-buildingcommunitytogether-4/",
+"desc": "Women Connect is a networking event designed to help women in business and entrepreneurship build confidence and make meaningful connections Women Connect #BuildingConfidenceTogether! Date: February 24th , 5:00 PM – 7:00 PM Location: YW Calgary Hub, 1715 17 Ave SE Women Connect is a networking event designed to help women in business and entrepreneurship build confidence and make meaningful connections. Hosted by YWCA Calgary this event offers a structured speed networking format to allow participants to connect with others in a comfortable and welcoming environment. Whether you’re looking…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33337",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-02-27T10:00",
+"end": "2027-02-27T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling-4/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "32501",
+"title": "Save the date: YWHISPER 2027",
+"start": "2027-03-04T17:00",
+"end": "2027-03-04T22:00",
+"location": "",
+"url": "https://www.ywcalgary.ca/event/save-the-date-ywhisper-2027/",
+"desc": "Our feature fundraising event of the year is coming back! Don’t miss our launch this October.",
+"cost": "",
+"cats": [
+"Fundraising Events"
+]
+},
+{
+"uid": "33339",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-03-13T10:00",
+"end": "2027-03-13T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling-5/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+},
+{
+"uid": "33341",
+"title": "Our Little Worlds—Drama Education X Family Storytelling",
+"start": "2027-03-27T10:00",
+"end": "2027-03-27T11:30",
+"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
+"url": "https://www.ywcalgary.ca/event/our-little-worlds-drama-education-x-family-storytelling-6/",
+"desc": "Have you ever thought about turning your family memories into a picture book? In our new 6-session drama program, children and caregivers will explore family memories and spark their imagination through fun drama activities. You’ll create your very own family picture book to capture your special moments and stories! January 16 & 30; February 13 & 27; March 13 & 27 Every other Saturday, 10:00-11:30 AM Free Program for Ages 7-12 Children + Caregivers",
+"cost": "",
+"cats": [
+"Family Resource Network"
+]
+}
+]
+}
