@@ -3,55 +3,85 @@
 # Single words are checked in the title and the source's own categories; phrases of two or more words
 # are also checked in the description. An event can match several categories.
 #
+# group: the button the category sits under on the page. Keep every button at 5 or more events by
+#        grouping small categories together; the exact category still shows in each event's details.
 # mine: true   = shown under "Suggested for you" (the starting view)
 # mine: false  = still a category button anyone can pick, just not suggested by default
 #
 # To add an interest: copy a block, change name and keywords, Commit. The page updates within minutes.
 
+# Buttons (groups), in page order. A button with fewer than 5 events in the current view folds into
+# its "fold_into" button, so no button ever shows fewer than 5. Events that match nothing go to Other.
+groups:
+  - {name: Social groups, fold_into: Other}
+  - {name: Outdoor, fold_into: Sports and fitness}
+  - {name: Racket sports, fold_into: Sports and fitness}
+  - {name: Festivals and food, fold_into: Other}
+  - {name: Music and arts, fold_into: Other}
+  - {name: Sports and fitness, fold_into: Other}
+  - {name: Learning and talks, fold_into: Other}
+  - {name: Family and kids, fold_into: Other}
+  - {name: Other}
+
 categories:
   - name: Cycling
+    group: Outdoor
     mine: true
     keywords: [cycling, bike, bicycle, cyclist, gravel ride, fat bike, bike swap]
   - name: Tennis
+    group: Racket sports
     mine: true
     keywords: [tennis]
   - name: Pickleball
+    group: Racket sports
     mine: true
     keywords: [pickleball]
   - name: Board games
+    group: Social groups
     mine: true
     keywords: [board game, boardgame, game night, games night, tabletop, catan, warhammer, magic the gathering, magic commander, pokemon tcg, lorcana, card game, x-wing, games & play, grown-up games, cribbage, chess]
   - name: D&D and role-playing
+    group: Social groups
     mine: true
     keywords: ["d&d", "dungeons & dragons", "dungeons and dragons", role-playing, roleplaying, rpg, pathfinder, adventurers league]
   - name: Hiking and outdoors
+    group: Outdoor
     mine: true
     keywords: [hike, hiking, walk, snowshoe, trail, nature, outdoor, outdoors, skating, skate, cross-country ski]
   - name: Meet and greet
+    group: Social groups
     mine: true
     keywords: [social night, social hour, social event, socials, singles, mingle, meet and greet, meet-and-greet, mixer, newcomer, newcomers, coffee, conversation, community, networking, meetup]
   - name: Festivals and one-of-a-kind
+    group: Festivals and food
     mine: true
     keywords: [festival, fest, lights, light display, parade, fireworks, new year, carnival, rodeo, stampede, chinook blast, market, christmas]
   - name: Music
+    group: Music and arts
     mine: false
     keywords: [concert, music, symphony, orchestra, jazz, folk, band, choir, live music, dj]
   - name: Arts and theatre
+    group: Music and arts
     mine: false
     keywords: [theatre, theater, play, comedy, improv, dance, ballet, opera, art, gallery, exhibition, film, cinema]
   - name: Food and drink
+    group: Festivals and food
     mine: false
     keywords: [food, drink, beer, wine, brunch, breakfast, dinner, tasting, chocolate, cooking, dining]
   - name: Sports to watch
+    group: Sports and fitness
     mine: false
     keywords: [flames, wranglers, roughnecks, stampeders, cavalry, hitmen, surge, game vs, hockey, football, soccer, basketball, lacrosse]
   - name: Fitness and recreation
+    group: Sports and fitness
     mine: false
     keywords: [fitness, yoga, swim, swimming, running, fun run, race, marathon, skating lesson]
   - name: Learning and talks
+    group: Learning and talks
     mine: false
     keywords: [workshop, class, lecture, talk, course, seminar, library, lesson]
   - name: Family and kids
+    group: Family and kids
     mine: false
     keywords: [kids, children, child, family, youth, toddler, preschool, story time, storytelling, puppet, little ones, baby, teen]
 

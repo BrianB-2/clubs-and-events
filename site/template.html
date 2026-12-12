@@ -264,12 +264,12 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 <label>Information source<select id="tier"><option value="">Any</option><option value="T1">Official websites only</option><option value="T12">Official websites and publications</option></select></label>
 <button class="reset" id="clear">Reset filters</button>
 </div>
-<div class="chips" id="chips" role="group" aria-label="Activity"></div>
+<div class="chips" id="chips" role="group" aria-label="Group"></div>
 </div></div>
 <main><div class="wrap">
 <div class="count"><span id="count" aria-live="polite"></span>
 <span class="row"><button class="copy" id="showHid" aria-pressed="false" hidden></button><button class="copy" id="copy" hidden>Copy saved list</button><button class="copy" id="csv">Download list</button><span class="live" id="copied" aria-live="polite"></span>
-<label>Sort by <select id="sort"><option value="act">Activity</option><option value="cost">Lowest cost</option><option value="name">Name</option></select></label></span></div>
+<label>Sort by <select id="sort"><option value="act">Group</option><option value="cost">Lowest cost</option><option value="name">Name</option></select></label></span></div>
 <details class="side" id="dates"><summary id="dsum">Sign-up timing</summary><div><ul class="dl" id="win"></ul></div></details>
 <div class="md">
 <div id="grid"></div>
@@ -334,7 +334,7 @@ footer ul{padding-left:18px;margin:0;max-width:70ch;display:grid;gap:6px}
 </section>
 <section>
 <h2>How events are sorted</h2>
-<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>.</p>
+<p>Each event is placed in categories by the words in its title and description. <b>Suggested for you</b> shows the categories set as interests: <span id="mineList"></span>. Events aimed at children are left out of suggestions but stay under <b>Everything</b>. The buttons group related categories, and a button with fewer than 5 events folds into a broader one; each event's details still show its exact categories.</p>
 <p>Looking for something else? Use <b>Everything</b>, a category button or the search box. To change the interests or add a calendar, <a id="editCfg" href="#">edit the settings</a> or <a id="sugEvt" href="#">suggest a source</a>.</p>
 <ul>
 <li>Saved and hidden items are stored in this browser only.</li>
@@ -476,7 +476,7 @@ new ResizeObserver(setBarH).observe($('bar-c'));new ResizeObserver(setBarH).obse
 
 /* ---------- clubs ---------- */
 starred=load('clubStars');hidden=load('clubHidden');
-const acts=[...new Set(D.map(d=>d.activity))];
+const acts=[...new Set([...META.groups.map(g=>g.name).filter(g=>D.some(d=>d.group===g)),...D.map(d=>d.group)])];
 const bands=["Free","Under $50/yr","$50-$200/yr","Over $200/yr","Pay per visit","Not published"];
 const bandLabel={"Under $50/yr":"Under $50 a year","$50-$200/yr":"$50 to $200 a year","Over $200/yr":"Over $200 a year","Not published":"Not listed online"};
 let actSel=new Set();
@@ -484,12 +484,12 @@ $('city').innerHTML=[...new Set([META.city,...D.map(d=>d.city)])].map(c=>`<optio
 $('cost').innerHTML+=bands.map(b=>`<option value="${esc(b)}">${esc(bandLabel[b]||b)}</option>`).join('');
 $('chk').textContent=fmt(CHECKED);$('sugClub').href=`${GH}/issues/new?template=suggest.yml&title=${enc('Suggest a club: ')}`;
 const inCity=()=>D.filter(d=>d.city===$('city').value);
-const chips=()=>{$('chips').innerHTML=chipRow(acts,actSel)};
+const chips=()=>{const c=inCity();$('chips').innerHTML=`<button class="chip" data-a="" aria-pressed="${actSel.size==0}">All</button>`+acts.filter(a=>c.some(d=>d.group===a)).map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${actSel.has(a)}">${esc(a)}<span class="n">${c.filter(d=>d.group===a).length}</span></button>`).join('')};
 const wins=()=>{const w=inCity().filter(d=>d.act_by);$('dsum').textContent=`Sign-up timing for ${w.length} clubs`;
 $('win').innerHTML=w.map(d=>`<li><button data-go="${esc(d.id)}">${esc(d.name)}</button><span>${esc(d.act_by)}</span></li>`).join('')};
 const HEAD='<div class="head" aria-hidden="true"><span>Club and sign-up</span><span>Where</span><span>Cost</span><span></span></div>';
 const item=(d,g)=>`<li class="it${hidden.has(d.id)?' gone':''}" data-id="${esc(d.id)}">
-<div class="nm">${g?'':`<span class="kick">${esc(d.activity)}</span>`}${pick('c',d.id,d.name)}${hidden.has(d.id)?'<span class="tag">Hidden</span>':''}
+<div class="nm"><span class="kick">${esc(d.activity)}</span>${pick('c',d.id,d.name)}${hidden.has(d.id)?'<span class="tag">Hidden</span>':''}
 <div class="su"><span class="clip">Sign-up: ${d.act_by?esc(d.act_by):'Any time'}</span></div>
 <a class="web" href="${esc(d.url)}" target="_blank" rel="noopener">${d.tier==='T1'?'Club website':'Listing page'}${I.out}</a></div>
 ${cell('Where',esc(d.location))}
@@ -498,7 +498,7 @@ ${rowSave(d.id,d.name,starred.has(d.id))}</li>`;
 const costKey=d=>d.cost_band==='Free'?0:d.cost_num!=null?d.cost_num:d.cost_band==='Pay per visit'?1:1e6;
 const render=()=>{const q=$('q').value.trim().toLowerCase(),cost=$('cost').value,se=$('season').value,ti=$('tier').value,os=pressed('onlyStar'),so=$('sort').value,sh=pressed('showHid');
 badge('fn',[cost,se,ti].filter(Boolean).length);badge('sn',starred.size);
-let r=inCity().filter(d=>(!actSel.size||actSel.has(d.activity))&&(!cost||d.cost_band===cost)&&(!se||d.season===se)&&(!ti||(ti==='T1'?d.tier==='T1':d.tier!=='T3'))&&(!os||starred.has(d.id))&&(os||sh||!hidden.has(d.id))&&(!q||Object.values(d).join(' ').toLowerCase().includes(q)));
+let r=inCity().filter(d=>(!actSel.size||actSel.has(d.group))&&(!cost||d.cost_band===cost)&&(!se||d.season===se)&&(!ti||(ti==='T1'?d.tier==='T1':d.tier!=='T3'))&&(!os||starred.has(d.id))&&(os||sh||!hidden.has(d.id))&&(!q||Object.values(d).join(' ').toLowerCase().includes(q)));
 if(so==='cost')r=[...r].sort((a,b)=>costKey(a)-costKey(b));
 if(so==='name')r=[...r].sort((a,b)=>a.name.localeCompare(b.name));
 const tot=inCity().length;
@@ -506,7 +506,7 @@ $('count').textContent=os?`${r.length} saved club${r.length===1?'':'s'}`:r.lengt
 $('copy').hidden=!os||!starred.size;hidBtn('showHid',hidden.size,sh);
 let html='',order=[];
 if(!r.length)html=os&&!starred.size?'<p class="empty">No saved clubs yet. Select Save on any club to add it here.</p>':'<p class="empty">No clubs match. Try other words or reset the filters.</p>';
-else if(so==='act'){html='<div class="list clubs">'+HEAD;for(const a of acts){const g=r.filter(d=>d.activity===a);if(g.length){order.push(...g.map(d=>d.id));html+=`<section class="grp"><h2>${esc(a)}<span>${g.length}</span></h2><ul class="list">${g.map(d=>item(d,1)).join('')}</ul></section>`}}html+='</div>'}
+else if(so==='act'){html='<div class="list clubs">'+HEAD;for(const a of acts){const g=r.filter(d=>d.group===a);if(g.length){order.push(...g.map(d=>d.id));html+=`<section class="grp"><h2>${esc(a)}<span>${g.length}</span></h2><ul class="list">${g.map(d=>item(d,1)).join('')}</ul></section>`}}html+='</div>'}
 else{order=r.map(d=>d.id);html=`<div class="list clubs">${HEAD}<ul class="list">${r.map(d=>item(d,0)).join('')}</ul></div>`}
 $('grid').innerHTML=html;markClips($('grid'));syncSel('c',order)};
 const all=()=>{$('h1').textContent=`Clubs and events in ${$('city').value}`;chips();wins();render()};
@@ -537,7 +537,13 @@ const onNow=d=>!!d.start&&d.kind!=='Regular'&&d.start<today&&!isPast(d);
 const sortKey=d=>onNow(d)?today:(nextOf(d)||'9');
 const nextOf=d=>{if(d.kind==='Regular'&&d.dates&&d.dates.length){const n=d.dates.find(x=>x.slice(0,10)>=today);return n?n.slice(0,10):d.start}return d.start};
 estar=load('eventStars');ehidden=load('eventHidden');
-const ecats=META.cats.map(c=>c.name);let etagSel=new Set();
+const GORDER=META.groups.map(g=>g.name),GFOLD=Object.fromEntries(META.groups.map(g=>[g.name,g.fold]));let etagSel=new Set();let GMAP={};
+/* fold any button with fewer than 5 events in the current view into its fold_into button */
+const foldGroups=items=>{const sets=Object.fromEntries(GORDER.map(g=>[g,new Set()]));items.forEach((d,i)=>d.groups.forEach(g=>(sets[g]||(sets[g]=new Set())).add(i)));
+const map=Object.fromEntries(Object.keys(sets).map(g=>[g,g]));let moved=true;
+while(moved){moved=false;for(const g of GORDER){const t=GFOLD[g];if(t&&map[g]===g&&sets[g].size>0&&sets[g].size<5){sets[g].forEach(i=>sets[t].add(i));sets[g].clear();for(const k in map)if(map[k]===g)map[k]=t;moved=true}}}
+return {map,counts:Object.fromEntries(Object.entries(sets).map(([g,v])=>[g,v.size]))}};
+const inGroups=(d,sel)=>d.groups.some(g=>sel.has(GMAP[g]||g));
 let mode=localStorage.getItem('eventMode')||'sug';
 const ecostLabel={"$50 and up":"$50 or more","Not published":"Not listed online"};
 const cities=[...new Set([META.default_city,...E.map(d=>d.city)])].filter(Boolean);
@@ -561,9 +567,10 @@ if(hours>36){$('stale').hidden=false;$('staleTxt').textContent=`The nightly upda
 const STW={ok:'Updated',failed:'Did not respond last night; showing its last copy',['not-set-up']:'Not switched on yet',paused:'Paused',manual:'Checked by hand',new:'Waiting for first update'};
 $('srcs').innerHTML=META.sources.filter(x=>x.enabled||x.state==='paused').map(x=>`<li>${x.home?`<a href="${esc(x.home)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.ai?' <span class="tag ai">Read by AI</span>':''}<span>${x.shown} event${x.shown===1?'':'s'}</span><small>${x.state==='ok'&&x.last_success?`Updated ${esc(fmtStamp(x.last_success))}`:esc(STW[x.state]||x.state)}${x.state==='failed'&&x.last_success?`; last good copy ${esc(fmtStamp(x.last_success))}`:''}</small></li>`).join('');
 const ein=()=>E.filter(d=>d.city===$('ecity').value);
-const echips=()=>{const base=ein().filter(d=>!isPast(d)&&(mode==='all'||d.sug));const n=c=>base.filter(d=>d.cats.includes(c)).length;
-const show=ecats.filter(c=>n(c)||etagSel.has(c));
-$('echips').innerHTML=`<button class="chip" data-a="" aria-pressed="${etagSel.size==0}">All</button>`+show.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${etagSel.has(a)}">${esc(a)}<span class="n">${n(a)}</span></button>`).join('')};
+const echips=()=>{const base=ein().filter(d=>!isPast(d)&&(mode==='all'||d.sug));const f=foldGroups(base);GMAP=f.map;
+for(const g of [...etagSel])if(!(f.counts[g]>=5))etagSel.delete(g);
+const show=GORDER.filter(g=>f.counts[g]>=5);
+$('echips').innerHTML=`<button class="chip" data-a="" aria-pressed="${etagSel.size==0}">All</button>`+show.map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${etagSel.has(a)}">${esc(a)}<span class="n">${f.counts[a]}</span></button>`).join('')};
 const setMode=m=>{mode=m;try{localStorage.setItem('eventMode',m)}catch(e){}$('mSug').setAttribute('aria-pressed',m==='sug');$('mAll').setAttribute('aria-pressed',m==='all');
 const up=ein().filter(d=>!isPast(d));$('nSug').textContent=up.filter(d=>d.sug).length;$('nAll').textContent=up.length};
 const tl=()=>{const a=day(today.slice(0,8)+'01');const end=new Date(a);end.setUTCMonth(end.getUTCMonth()+7);const b=end.getTime()-864e5,w=b-a;
@@ -593,7 +600,7 @@ let lastR=[];
 const erender=()=>{const q=$('eq').value.trim().toLowerCase(),k=$('ekind').value,m=$('emonth').value,c=$('ecost').value,so=$('esrc').value,os=pressed('eStar'),sp=$('ePast').checked,sh=pressed('eshowHid');
 badge('efn',[k,m,c,so].filter(Boolean).length+(sp?1:0)+($('eNoAI').checked?1:0));badge('esn',estar.size);setMode(mode);
 const nai=$('eNoAI').checked;
-const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.sug)&&(!etagSel.size||d.cats.some(x=>etagSel.has(x)))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why].join(' ').toLowerCase().includes(q)))
+const r=ein().filter(d=>(sp||!isPast(d))&&(!nai||!d.ai)&&(os||mode==='all'||d.sug)&&(!etagSel.size||inGroups(d,etagSel))&&(!k||d.kind===k)&&(!m||inMonth(d,m))&&(!c||d.cost_band===c)&&(!so||d.src===so)&&(!os||estar.has(d.id))&&(os||sh||!ehidden.has(d.id))&&(!q||[d.name,d.when,d.location,d.src,d.desc,d.cats.join(' '),d.why].join(' ').toLowerCase().includes(q)))
 .sort((x,y)=>{const a=sortKey(x),b=sortKey(y);return a<b?-1:a>b?1:(onNow(y)-onNow(x))||x.name.localeCompare(y.name)});
 lastR=r;
 const scope=os?'saved':mode==='sug'?'suggested':'';

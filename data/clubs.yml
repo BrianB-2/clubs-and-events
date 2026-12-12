@@ -1,10 +1,13 @@
 # Clubs and groups. Edit on github.com (pencil icon), then Commit. The page rebuilds within minutes.
-# Each club needs: id (unique, no spaces), city, activity, name, url (club's own page), checked (date you checked it).
+# Each club needs: id (unique, no spaces), city, activity, group, name, url (club's own page), checked (date you checked it).
+# group is the button it sits under on the page (Outdoor, Racket sports, Social groups, or a new one with 5 or more clubs).
+# activity stays visible on each club, so a cyclist can still search for cycling.
 # Leave cost as "" when the club does not publish a price; the page shows "Not listed online".
 # tier: T1 = club/venue/City own site, T2 = independent publication, T3 = community listing (needs a risk note).
 - id: evcc
   city: Calgary
   activity: Cycling
+  group: Outdoor
   name: Elbow Valley Cycle Club
   kind: Club
   tier: T1
@@ -27,6 +30,7 @@
 - id: bcc
   city: Calgary
   activity: Cycling
+  group: Outdoor
   name: Bow Cyclist Club
   kind: Club (bike shop)
   tier: T1
@@ -49,6 +53,7 @@
 - id: tcr
   city: Calgary
   activity: Cycling
+  group: Outdoor
   name: TCR Sport Lab Social Club
   kind: Club (shop)
   tier: T1
@@ -70,6 +75,7 @@
 - id: crank
   city: Calgary
   activity: Cycling
+  group: Outdoor
   name: Calgary Crankmasters Cycling Club
   kind: Club
   tier: T3
@@ -92,6 +98,7 @@
 - id: ctc
   city: Calgary
   activity: Tennis
+  group: Racket sports
   name: Calgary Tennis Club
   kind: Club
   tier: T1
@@ -113,6 +120,7 @@
 - id: citycourts
   city: Calgary
   activity: Tennis
+  group: Racket sports
   name: City of Calgary public courts (tennis and pickleball)
   kind: Public facility
   tier: T1
@@ -134,6 +142,7 @@
 - id: whca
   city: Calgary
   activity: Tennis
+  group: Racket sports
   name: West Hillhurst Community Association courts
   kind: Community association
   tier: T1
@@ -155,6 +164,7 @@
 - id: cssc-tennis
   city: Calgary
   activity: Tennis
+  group: Racket sports
   name: Calgary Sport & Social Club, tennis leagues
   kind: Social league
   tier: T1
@@ -176,6 +186,7 @@
 - id: atc
   city: Calgary
   activity: Tennis
+  group: Racket sports
   name: Osten & Victor Alberta Tennis Centre
   kind: Indoor facility
   tier: T2
@@ -197,6 +208,7 @@
 - id: cpc
   city: Calgary
   activity: Pickleball
+  group: Racket sports
   name: Calgary Pickleball Club
   kind: Club
   tier: T1
@@ -219,6 +231,7 @@
 - id: nlp
   city: Calgary
   activity: Pickleball
+  group: Racket sports
   name: Northern Lights Pickleball Club
   kind: Club
   tier: T1
@@ -240,6 +253,7 @@
 - id: citydrop
   city: Calgary
   activity: Pickleball
+  group: Racket sports
   name: City of Calgary drop-in pickleball
   kind: Public facility
   tier: T1
@@ -261,6 +275,7 @@
 - id: fallcon
   city: Calgary
   activity: Board games
+  group: Social groups
   name: Calgary Board Gaming Events (FallCon Gaming Society)
   kind: Meetup group
   tier: T3
@@ -283,6 +298,7 @@
 - id: hex
   city: Calgary
   activity: Board games
+  group: Social groups
   name: Hexagon Board Game Cafe
   kind: Cafe
   tier: T2
@@ -304,6 +320,7 @@
 - id: d6
   city: Calgary
   activity: Board games
+  group: Social groups
   name: D6 Tabletop Café
   kind: Cafe
   tier: T2
@@ -325,6 +342,7 @@
 - id: metal
   city: Calgary
   activity: Board games
+  group: Social groups
   name: Metal Galaxy Social Games and Bistro
   kind: Cafe
   tier: T2
@@ -346,6 +364,7 @@
 - id: bowness
   city: Calgary
   activity: Board games
+  group: Social groups
   name: Bowness Arts
   kind: Cafe
   tier: T2
@@ -367,6 +386,7 @@
 - id: ynot
   city: Calgary
   activity: Board games
+  group: Social groups
   name: Y Not Today Board Game and Bingsu Cafe
   kind: Cafe
   tier: T2
@@ -388,6 +408,7 @@
 - id: sentry
   city: Calgary
   activity: D&D
+  group: Social groups
   name: "The Sentry Box: Wednesday Intro to D&D Night"
   kind: Game store
   tier: T1
@@ -409,6 +430,7 @@
 - id: dndmeetup
   city: Calgary
   activity: D&D
+  group: Social groups
   name: The Calgary Dungeons & Dragons Meetup Group
   kind: Meetup group
   tier: T3
@@ -431,6 +453,7 @@
 - id: coc
   city: Calgary
   activity: Hiking
+  group: Outdoor
   name: Calgary Outdoor Club
   kind: Club
   tier: T1
@@ -452,6 +475,7 @@
 - id: ssh
   city: Calgary
   activity: Hiking
+  group: Outdoor
   name: Slow and Steady Hikers
   kind: Meetup group
   tier: T3
@@ -474,6 +498,7 @@
 - id: core
   city: Calgary
   activity: Hiking
+  group: Outdoor
   name: CORE (Calgary Outdoor Recreation Enthusiasts)
   kind: Club
   tier: T3
@@ -496,6 +521,7 @@
 - id: fastfriends
   city: Calgary
   activity: Social
+  group: Social groups
   name: Calgary Local and International Friends Social (Fast Friends)
   kind: Meetup group
   tier: T3
@@ -518,6 +544,7 @@
 - id: cnsa
   city: Calgary
   activity: Social
+  group: Social groups
   name: Calgary Nature and Social Adventures
   kind: Meetup group
   tier: T3
@@ -540,6 +567,7 @@
 - id: cssc
   city: Calgary
   activity: Social
+  group: Social groups
   name: Calgary Sport & Social Club (all leagues)
   kind: Social league
   tier: T1

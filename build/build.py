@@ -95,6 +95,14 @@ for c in CATS:
     check(c.get("name") and isinstance(c.get("keywords"), list), f"interests.yml: category needs name and keywords: {c}")
     c["_re"] = [(k, re.compile(r"(?<![\w-])" + re.escape(str(k).lower()) + r"(?![\w-])")) for k in c.get("keywords", [])]
 MINE = [c["name"] for c in CATS if c.get("mine")]
+GROUPS = INT.get("groups") or []
+GNAMES = [g["name"] for g in GROUPS]
+check("Other" in GNAMES, "interests.yml: groups must include Other")
+for g in GROUPS:
+    check(not g.get("fold_into") or g["fold_into"] in GNAMES, f"interests.yml: group {g.get('name')} folds into an unknown group")
+for c in CATS:
+    check(c.get("group") in GNAMES, f"interests.yml: category {c.get('name')} needs a group from the groups list")
+CAT_GROUP = {c["name"]: c.get("group") for c in CATS}
 NOT_SUG = [re.compile(r"(?<![\w-])" + re.escape(str(k).lower()) + r"(?![\w-])") for k in INT.get("not_suggested", [])]
 LEGACY = {"Festival": "Festivals and one-of-a-kind", "Unique": "Festivals and one-of-a-kind", "Outdoors": "Hiking and outdoors",
           "Hiking & walking": "Hiking and outdoors", "Arts": "Arts and theatre", "Film": "Arts and theatre",
@@ -139,7 +147,7 @@ CLUBS = load("data/clubs.yml")
 ids = [c.get("id") for c in CLUBS]
 check(len(ids) == len(set(ids)), "clubs.yml: two clubs share an id")
 for c in CLUBS:
-    for k in ("id", "city", "activity", "name", "url", "checked"):
+    for k in ("id", "city", "activity", "group", "name", "url", "checked"):
         check(c.get(k), f"clubs.yml: {c.get('id', '?')} is missing {k}")
     check(str(c.get("url", "")).startswith("http"), f"clubs.yml: {c.get('id')} url must start with http")
     check(c.get("tier") in {"T1", "T2", "T3"}, f"clubs.yml: {c.get('id')} tier must be T1, T2 or T3")
@@ -234,6 +242,7 @@ for e in EVENTS:  # make ids unique if two feed items collide
         e["id"] += "-" + short_hash(e["start"], e["name"])
 
 for e in EVENTS:
+    e["groups"] = list(dict.fromkeys(CAT_GROUP[c] for c in e["cats"] if c in CAT_GROUP)) or ["Other"]
     t = e["name"].lower()
     e["sug"] = any(c in MINE for c in e["cats"]) and not any(rx.search(t) for rx in NOT_SUG)
 
@@ -253,7 +262,8 @@ src_rows.append(dict(id="hand-picked", name="Hand-picked festivals and seasons",
                      last_success="", note="", shown=sum(1 for e in EVENTS if e["source"] == "hand-picked")))
 META = dict(built=NOW.isoformat(timespec="minutes"), repo=REPO, mine=MINE,
             cats=[dict(name=c["name"], mine=bool(c.get("mine")), keywords=[str(k) for k in c["keywords"]]) for c in CATS],
-            not_suggested=[str(x) for x in INT.get("not_suggested", [])], sources=src_rows,
+            not_suggested=[str(x) for x in INT.get("not_suggested", [])],
+            groups=[dict(name=g["name"], fold=g.get("fold_into") or "") for g in GROUPS], sources=src_rows,
             days_ahead=int(SETTINGS.get("days_ahead", 180)), default_city=CITY, city=CITY)
 
 os.makedirs(OUT, exist_ok=True)

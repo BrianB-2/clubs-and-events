@@ -33,7 +33,7 @@ Select **Commit changes**. The page rebuilds in a few minutes at
 | Clubs | [`data/clubs.yml`](data/clubs.yml) | Delete the Calgary clubs and add your own. Each needs `id`, `city`, `activity`, `name`, `url` and `checked` (the date you checked it). |
 | Hand-picked festivals | [`data/curated-events.yml`](data/curated-events.yml) | Delete the Calgary entries and add your city's big events. |
 | Event calendars | [`config/sources.yml`](config/sources.yml) | Set the Calgary sources to `enabled: false` (or delete them) and add your city's calendars (step 4). |
-| Interests | [`config/interests.yml`](config/interests.yml) | Set `mine: true` on what you want suggested, and add keywords for new interests. |
+| Interests | [`config/interests.yml`](config/interests.yml) | Set `mine: true` on what you want suggested, add keywords for new interests, and set which button (`group`) each sits under. A button with fewer than 5 events folds into a broader one automatically. |
 
 If an edit has a mistake, the update stops, your live page stays as it was, and the **Actions** tab
 shows the reason in plain words.
