@@ -53,8 +53,8 @@ sources:
     home: https://www.sentrybox.com/events
     location: The Sentry Box, 1835 10 Ave SW, Calgary
     tags: [Board games]
-    terms: "Public Google Calendar embedded on sentrybox.com/events; robots.txt allows. Checked 2026-12-12."
-    enabled: true
+    terms: "Public Google Calendar embedded on sentrybox.com/events. Off because calendar.google.com robots.txt disallows automated fetching (checked 2026-12-12). Turn on only with the store's OK."
+    enabled: false
 
   - id: ticketmaster-calgary
     name: Ticketmaster (concerts, sports, theatre)
