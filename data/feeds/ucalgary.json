@@ -1,40 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-12T12:13-06:00",
+"fetched": "2026-12-13T19:58-06:00",
 "events": [
-{
-"uid": "20261212T060000Z-530007@events.ucalgary.ca",
-"title": "Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)",
-"start": "2026-12-12",
-"end": "",
-"location": "HMRB 104",
-"url": "https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap",
-"desc": "HBI AMP is hosting a demo of the new Leica Viventis SCAPE Microscope (https://www.leica-microsystems.com/products/p/viventis-scape/), Dec 7 to Dec 18, HMRB 104. Combining OPM (Oblique Plane Microscopy – Optics Express 2008 16:25 20306-316) and SCAPE (Swept Confocally Aligned Planar Excitation – Nature Photonics 2015 9: 113-119) technologies, this unique single objective lightsheet microscope uses standard sample carriers (plates, dishes, slides) which enables high-throughput, fast and gentle volumetric (3D) imaging of a wider range of samples (vs. traditional lightsheet systems), from cell…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261212T060000Z-523450@events.ucalgary.ca",
-"title": "Exhibition - All Netted Together: Charles Darwin, Alfred Russel Wallace, and the Social Life of a Theory",
-"start": "2026-12-12",
-"end": "",
-"location": "Nickle Galleries, Taylor Family Digital Library",
-"url": "https://events.ucalgary.ca/live/events/523402-exhibition-all-netted-together-charles-darwin",
-"desc": "This exhibition draws upon Libraries and Cultural Resources recently acquired D. Hall Darwin-Wallace Collection, which brings together over one hundred works by and about Charles Darwin (1809-1882) and Alfred Russel Wallace (1823-1913), the British naturalists who independently formulated the theory of evolution by natural selection in the late 1850s. Highlights include first editions, original Darwin letters, and a rare 1868 photograph of Darwin by Julia Margaret Cameron. The emergence of natural selection, the mechanism by which biological evolution occurs, was among the most momentous and…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261212T060000Z-533192@events.ucalgary.ca",
-"title": "Nat Christie Assistive Technology Lab Closure",
-"start": "2026-12-12",
-"end": "",
-"location": "MSC 456",
-"url": "https://events.ucalgary.ca/student-accessibility-services/event/533192-nat-christie-assistive-technology-lab-closure",
-"desc": "The Nat Christie Assistive Technology Lab will be closed from Friday 4 December at 4:30 pm until Monday 21 December 2026 at 4:30 pm. There will be no student access during this time.",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261213T060000Z-530007@events.ucalgary.ca",
 "title": "Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)",
@@ -6783,6 +6750,17 @@
 "title": "Electricity Centre Research Lunch",
 "start": "2027-05-14T12:00",
 "end": "2027-05-14T13:00",
+"location": "Hunter Hub Collison Space",
+"url": "https://events.ucalgary.ca/electricity-centre/event/526439-electricity-centre-research-lunch",
+"desc": "Join us for the monthly Electricity Lunch at the Hunter Hub Collision Space, an opportunity for researchers across campus to share their work, generate discussion, and connect over policy-relevant electricity and energy transition research. Visit the UCalgary Electricity Centre website (https://researchdirectory.ucalgary.ca/electricity-centre/events) to find more related events.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270212T180000Z-526439@events.ucalgary.ca",
+"title": "Electricity Centre Research Lunch",
+"start": "2027-06-11T12:00",
+"end": "2027-06-11T13:00",
 "location": "Hunter Hub Collison Space",
 "url": "https://events.ucalgary.ca/electricity-centre/event/526439-electricity-centre-research-lunch",
 "desc": "Join us for the monthly Electricity Lunch at the Hunter Hub Collision Space, an opportunity for researchers across campus to share their work, generate discussion, and connect over policy-relevant electricity and energy transition research. Visit the UCalgary Electricity Centre website (https://researchdirectory.ucalgary.ca/electricity-centre/events) to find more related events.",
