@@ -1,6 +1,6 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-15T22:46-06:00",
+"fetched": "2026-12-16T13:56-06:00",
 "events": [
 {
 "uid": "20261216T060000Z-530007@events.ucalgary.ca",
@@ -9591,6 +9591,17 @@
 "location": "",
 "url": "https://www.eventbrite.ca/e/mid-career-accelerator-in-person-tickets-2003969712355?aff=oddtdtcreator",
 "desc": "Do you see challenges in your workplace or community that need change but feel unsure how to make an impact? Are you frustrated by policies, inequities, or systemic barriers in your clinical or research environment that limit your ability to do your best work? Advocacy is a powerful tool that can transform frustration into action, reconnect you with purpose, and drive meaningful change. This training will equip you with the confidence, skills, and community needed to translate concern into meaningful, sustainable action. Join experienced advocates Dr. Fabreau and Dr. Coakley, for a two-part,…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270614T160000Z-530155@events.ucalgary.ca",
+"title": "Getting Started with Systematic and Scoping Reviews",
+"start": "2027-06-14T10:00",
+"end": "2027-06-14T11:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/event/4089087",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 }

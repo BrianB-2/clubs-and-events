@@ -1,20 +1,7 @@
 {
 "source": "calgary-city",
-"fetched": "2026-12-15T22:46-06:00",
+"fetched": "2026-12-16T13:56-06:00",
 "events": [
-{
-"uid": "Coffee, Conversation & Community - Thornhill Aquatic & Recreation Centre|2026-12-15T10:45",
-"title": "Coffee, Conversation & Community - Thornhill Aquatic & Recreation Centre",
-"start": "2026-12-15T10:45",
-"end": "2026-12-15T13:15",
-"location": "6715 Centre Street NW",
-"url": "https://liveandplay.calgary.ca/regprog/public/category/browse/ThornhillDropIn",
-"desc": "Enjoy a cup of coffee or tea while connecting and sharing experiences with others. Our coffee social is a great way for people of all ages to make new friends in a welcoming and safe space. Feel free to drop in anytime during the event, while supplies last. Please consider bringing your own reusable coffee mug to help reduce waste.",
-"cost": "",
-"cats": [
-"Recreation and leisure"
-]
-},
 {
 "uid": "Coffee, conversations & community – Acadia Aquatic & Fitness Centre|2026-12-22T13:00",
 "title": "Coffee, conversations & community – Acadia Aquatic & Fitness Centre",

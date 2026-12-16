@@ -1,33 +1,7 @@
 {
 "source": "yw-calgary",
-"fetched": "2026-12-15T22:46-06:00",
+"fetched": "2026-12-16T13:56-06:00",
 "events": [
-{
-"uid": "33090",
-"title": "Story Telling Time: Meet our Puppet Friends",
-"start": "2026-12-15T10:00",
-"end": "2026-12-15T11:00",
-"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/story-telling-time-meet-our-puppet-friends-4/",
-"desc": "The Family Champions Puppet Theatre will be set up for dramatic storybook readings as well as free-play with our puppets.",
-"cost": "",
-"cats": [
-"Family Resource Network"
-]
-},
-{
-"uid": "33092",
-"title": "Grown-up Games (see details)",
-"start": "2026-12-15T13:00",
-"end": "2026-12-15T14:00",
-"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/grown-up-games-see-details-3/",
-"desc": "Being a parent is a full-time job, but that doesn’t mean you don’t get to have any fun! Grown-up Games is a chance for parents and older children to break loose and have some fun playing Minute To Win-it style games.",
-"cost": "",
-"cats": [
-"Family Resource Network"
-]
-},
 {
 "uid": "33094",
 "title": "Yoga for You (Little Ones Welcome)",
