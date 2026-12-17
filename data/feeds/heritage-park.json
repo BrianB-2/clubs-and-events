@@ -1,18 +1,7 @@
 {
 "source": "heritage-park",
-"fetched": "2026-12-16T13:56-06:00",
+"fetched": "2026-12-17T10:39-06:00",
 "events": [
-{
-"uid": "10004320",
-"title": "Story Time",
-"start": "2026-12-16T10:30",
-"end": "2026-12-16T11:30",
-"location": "",
-"url": "https://heritagepark.ca/events/story-time-4/2026-12-16/",
-"desc": "",
-"cost": "",
-"cats": []
-},
 {
 "uid": "10004318",
 "title": "Once Upon A Christmas Breakfast Buffet",
@@ -22,7 +11,11 @@
 "url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-19/",
 "desc": "",
 "cost": "",
-"cats": []
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
 },
 {
 "uid": "10004277",
@@ -55,7 +48,11 @@
 "url": "https://heritagepark.ca/events/once-upon-a-christmas-breakfast-buffet-3/2026-12-20/",
 "desc": "",
 "cost": "",
-"cats": []
+"cats": [
+"Breakfast",
+"Christmas",
+"Dining"
+]
 },
 {
 "uid": "10004278",

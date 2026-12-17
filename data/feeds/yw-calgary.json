@@ -1,33 +1,7 @@
 {
 "source": "yw-calgary",
-"fetched": "2026-12-16T13:56-06:00",
+"fetched": "2026-12-17T10:39-06:00",
 "events": [
-{
-"uid": "33094",
-"title": "Yoga for You (Little Ones Welcome)",
-"start": "2026-12-16T13:00",
-"end": "2026-12-16T14:30",
-"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-6/",
-"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
-"cost": "",
-"cats": [
-"Family Resource Network"
-]
-},
-{
-"uid": "31675",
-"title": "Vision to Venture",
-"start": "2026-12-16T14:00",
-"end": "2026-12-16T15:30",
-"location": "Women’s Economic Prosperity",
-"url": "https://www.ywcalgary.ca/event/vision-to-venture-8/",
-"desc": "Learn the Business Model Canvas, map your idea in real time, and network with entrepreneurs in this fast-paced 1.5-hour workshop. Turn your ideas into a clear, workable business model in this 1.5-hour interactive workshop designed for entrepreneurs, innovators, and anyone looking to sharpen their business thinking. Whether you’re exploring a new idea, validating an existing one, or simply refreshing your knowledge of the Business Model Canvas (BMC), this session will give you practical tools you can use right away. What to Expect Introduction to the Business Model Canvas We’ll start with a…",
-"cost": "",
-"cats": [
-"Women's Economic Prosperity"
-]
-},
 {
 "uid": "33096",
 "title": "Show and Tell (see details)",

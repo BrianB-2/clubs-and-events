@@ -1,513 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-16T13:56-06:00",
+"fetched": "2026-12-17T10:39-06:00",
 "events": [
-{
-"uid": "20261216T060000Z-530007@events.ucalgary.ca",
-"title": "Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)",
-"start": "2026-12-16",
-"end": "",
-"location": "HMRB 104",
-"url": "https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap",
-"desc": "HBI AMP is hosting a demo of the new Leica Viventis SCAPE Microscope (https://www.leica-microsystems.com/products/p/viventis-scape/), Dec 7 to Dec 18, HMRB 104. Combining OPM (Oblique Plane Microscopy – Optics Express 2008 16:25 20306-316) and SCAPE (Swept Confocally Aligned Planar Excitation – Nature Photonics 2015 9: 113-119) technologies, this unique single objective lightsheet microscope uses standard sample carriers (plates, dishes, slides) which enables high-throughput, fast and gentle volumetric (3D) imaging of a wider range of samples (vs. traditional lightsheet systems), from cell…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T060000Z-533192@events.ucalgary.ca",
-"title": "Nat Christie Assistive Technology Lab Closure",
-"start": "2026-12-16",
-"end": "",
-"location": "MSC 456",
-"url": "https://events.ucalgary.ca/student-accessibility-services/event/533192-nat-christie-assistive-technology-lab-closure",
-"desc": "The Nat Christie Assistive Technology Lab will be closed from Friday 4 December at 4:30 pm until Monday 21 December 2026 at 4:30 pm. There will be no student access during this time.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T140000Z-532364@events.ucalgary.ca",
-"title": "Rheumatology Rounds (Hybrid)",
-"start": "2026-12-16T08:00",
-"end": "2026-12-16T08:50",
-"location": "Libin Theatre, HSC, Foothills Campus",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/532364-rheumatology-rounds-hybrid",
-"desc": "\"M&M Rounds\"No Industry",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T140000Z-525978@events.ucalgary.ca",
-"title": "Zoomside Chat: Making the Most of Your Sabbatical (Online)",
-"start": "2026-12-16T08:00",
-"end": "2026-12-16T09:00",
-"location": "Online",
-"url": "https://www.eventbrite.ca/e/zoomside-chat-making-the-most-of-your-sabbatical-online-tickets-2002840914089?aff=oddtdtcreator",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T150000Z-521120@events.ucalgary.ca",
-"title": "Senya Wickramasinghe",
-"start": "2026-12-16T09:00",
-"end": "2026-12-16T10:00",
-"location": "HSC 1405A",
-"url": "https://events.ucalgary.ca/irn/event/521120-senya-wickramasinghe",
-"desc": "IRN Seminar SeriesSenya Wickramasinghe PhD Student, MDIM Supervisors: Drs. Eduardo Cobo & Kris Chadee Department of Microbiology, Immunology & Infectious Diseases Talk Title: Investigating the Effects of Brachyspira hyodysenteriae on Porcine Colonic Mucus",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T170000Z-505073@events.ucalgary.ca",
-"title": "Fresh Routes Mobile Market",
-"start": "2026-12-16T11:00",
-"end": "2026-12-16T12:00",
-"location": "Health Sciences Centre Mall (Hippocrates Mall) (By stairs to library)",
-"url": "https://events.ucalgary.ca/live/events/504348-fresh-routes-mobile-market",
-"desc": "Fresh Routesis a not-for-profit social enterprise on a mission to make healthy and affordable food accessible to Calgarians. Everyone is welcome to shop the Fresh Routes Market at the Foothills campus in the Health Sciences Centre Mall (Hippocrates Mall) to purchase fresh, healthy and affordable vegetables, fruit and eggs. Bring your reusable bag. The Market is available weekly on Wednesdays from 11:00am – 1:00pm.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2026-12-16T12:00",
-"end": "2026-12-16T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2026-12-23T12:00",
-"end": "2026-12-23T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2026-12-30T12:00",
-"end": "2026-12-30T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-06T12:00",
-"end": "2027-01-06T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-13T12:00",
-"end": "2027-01-13T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-20T12:00",
-"end": "2027-01-20T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-27T12:00",
-"end": "2027-01-27T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-03T12:00",
-"end": "2027-02-03T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-10T12:00",
-"end": "2027-02-10T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-17T12:00",
-"end": "2027-02-17T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-24T12:00",
-"end": "2027-02-24T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-03-03T12:00",
-"end": "2027-03-03T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-03-10T12:00",
-"end": "2027-03-10T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-531936@events.ucalgary.ca",
-"title": "Sleep & Respiration Rounds (Hybrid)",
-"start": "2026-12-16T12:00",
-"end": "2026-12-16T13:00",
-"location": "W21C Multipurpose Room",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/531936-sleep-respiration-rounds-hybrid",
-"desc": "\"From Genesis to CPAP: Part II - Dr. John Remmers and the Airway Revolution\" Dr. Raj Atkar",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-525075@events.ucalgary.ca",
-"title": "Grandmother Tea Ceremony with Elder Kerrie Moore",
-"start": "2026-12-16T12:00",
-"end": "2026-12-16T14:30",
-"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
-"url": "https://events.ucalgary.ca/live/events/524574-grandmother-tea-ceremony-with-elder-kerrie-moore",
-"desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T180000Z-533902@events.ucalgary.ca",
-"title": "PASS: ENGG 225 Final Exam Review Session",
-"start": "2026-12-16T12:00",
-"end": "2026-12-16T15:00",
-"location": "ENE 243",
-"url": "https://events.ucalgary.ca/live/events/532393-pass-engg-225-final-exam-review-session",
-"desc": "No registration is required! In Peer-Assisted Study Sessions (PASS) you can join your classmates in free, regularly scheduled group study. With PASS, you'll gain an understanding of and practice applying your course content, all supported by a PASS student leader.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T183000Z-524169@events.ucalgary.ca",
-"title": "Unwind Your Mind Peer Support Meeting",
-"start": "2026-12-16T12:30",
-"end": "2026-12-16T13:30",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524169-unwind-your-mind-peer-support-meeting",
-"desc": "Join a supportive community of students and staff dedicated to exploring recovery through mindfulness and self-reflection. Grounded in Buddhist-inspired practices and free from religious affiliation, this peer-led meeting offers a safe space to share experiences, cultivate personal growth, and build resilience. Open to anyone seeking recovery, connection, or a deeper understanding of themselves. No experience with meditation or Unwind Your Mind is necessary—just come as you are.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2026-12-16T14:00",
-"end": "2026-12-16T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-01-06T14:00",
-"end": "2027-01-06T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-01-13T14:00",
-"end": "2027-01-13T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-01-20T14:00",
-"end": "2027-01-20T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-01-27T14:00",
-"end": "2027-01-27T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-02-03T14:00",
-"end": "2027-02-03T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-02-10T14:00",
-"end": "2027-02-10T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-02-17T14:00",
-"end": "2027-02-17T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-02-24T14:00",
-"end": "2027-02-24T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-03-03T14:00",
-"end": "2027-03-03T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-03-10T14:00",
-"end": "2027-03-10T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-03-17T14:00",
-"end": "2027-03-17T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-03-24T14:00",
-"end": "2027-03-24T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-03-31T14:00",
-"end": "2027-03-31T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-524135@events.ucalgary.ca",
-"title": "SMART Recovery Peer Support Meeting",
-"start": "2027-04-07T14:00",
-"end": "2027-04-07T15:00",
-"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
-"url": "https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting",
-"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-528505@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-16T14:00",
-"end": "2026-12-16T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525620-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-528505@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-21T14:00",
-"end": "2026-12-21T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525620-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T200000Z-528505@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-23T14:00",
-"end": "2026-12-23T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525620-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T210000Z-533901@events.ucalgary.ca",
-"title": "PASS: ECON 301 Final Exam Review Session",
-"start": "2026-12-16T15:00",
-"end": "2026-12-16T18:00",
-"location": "SA 129",
-"url": "https://events.ucalgary.ca/live/events/532394-pass-econ-301-final-exam-review-session",
-"desc": "No registration is required! In Peer-Assisted Study Sessions (PASS) you can join your classmates in free, regularly scheduled group study. With PASS, you'll gain an understanding of and practice applying your course content, all supported by a PASS student leader.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T220000Z-533344@events.ucalgary.ca",
-"title": "Christmas Gingerbread Cookie and Craft Making",
-"start": "2026-12-16T16:00",
-"end": "2026-12-16T18:00",
-"location": "International Student Services (MSC 275)",
-"url": "https://events.ucalgary.ca/international-student-services/event/533344-christmas-gingerbread-cookie-and-craft-making",
-"desc": "Looking to spend a cozy evening indoors with friends and family? Swing on by International Student Services for some Christmas craft making and gingerbread cookie building. Also take the chance to take some cute Christmas-themed pictures at our photobooth! ⛄ This evening will include:Gingerbread cookie decoratingCreating and decorating DIY ornamentsBuilding your own Filipino ParolUsing our photobooth to take cute pictures to take homeAnd some yummy snacks!Graduate and Undergraduate students are welcome to attend!",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261216T220000Z-532918@events.ucalgary.ca",
-"title": "Drop-in with Chris: Community Connections",
-"start": "2026-12-16T16:00",
-"end": "2026-12-16T18:30",
-"location": "Schulich Wellness Room ENA06",
-"url": "https://events.ucalgary.ca/recovery-community/event/532918-drop-in-with-chris-community-connections",
-"desc": "This casual, welcoming space is open to students, staff and faculty who are in recovery, curious about recovery, or simply looking to meet new people and build community. Stop by to chat, take part in a fun activity, learn more about recovery supports, or just hang out.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261217T000000Z-530569@events.ucalgary.ca",
-"title": "Heart Health for Her: Empowering Women at Every Beat",
-"start": "2026-12-16T18:00",
-"end": "2026-12-16T19:30",
-"location": "Memorial Park Library",
-"url": "https://events.ucalgary.ca/libin/event/530569-heart-health-for-her-empowering-women-at-every",
-"desc": "Presented in partnership with the Libin Cardiovascular Institute – Women's Cardiovascular Health Initiative. No matter your age, heart health matters! Did you know that cardiovascular disease is the leading cause of early death in Canadian women? Discover how heart disease can look different in men and women and learn practical tips to protect your heart at every stage of life. Join us to learn more from local experts about maintaining a healthy heart! This event brings women's heart health experts directly to your community. Don't miss this opportunity to learn, ask questions, and…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261217T000000Z-534119@events.ucalgary.ca",
-"title": "Understanding Your Child's Learning Profile: A Parent's Guide to Psychoeducational Assessments",
-"start": "2026-12-16T18:00",
-"end": "2026-12-16T19:30",
-"location": "Online",
-"url": "https://events.ucalgary.ca/live/events/533084-understanding-your-childs-learning-profile-a",
-"desc": "Psychoeducational assessments can provide valuable information about how a child learns, thinks, and responds to academic, social, and emotional demands. However, families are often unsure about when an assessment may be helpful, what information it provides, or what to expect throughout the process. This presentation will provide an overview of psychoeducational assessments, including common reasons for referral, the assessment process, and how results can be used to better understand and support a child's learning and development. In this session, parents will:Gain a clear understanding of…",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261217T060000Z-530007@events.ucalgary.ca",
 "title": "Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)",
@@ -527,17 +21,6 @@
 "location": "MSC 456",
 "url": "https://events.ucalgary.ca/student-accessibility-services/event/533192-nat-christie-assistive-technology-lab-closure",
 "desc": "The Nat Christie Assistive Technology Lab will be closed from Friday 4 December at 4:30 pm until Monday 21 December 2026 at 4:30 pm. There will be no student access during this time.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261217T140000Z-531934@events.ucalgary.ca",
-"title": "Renal Rounds (Hybrid)",
-"start": "2026-12-17T08:00",
-"end": "2026-12-17T08:50",
-"location": "Theatre One, Health Sciences Centre, Foothills Campus",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/531934-renal-rounds-hybrid",
-"desc": "\"A Hidden Burden: IPV in CKD\" Dr. Sandi Dumanski",
 "cost": "",
 "cats": []
 },
@@ -619,12 +102,12 @@
 "cats": []
 },
 {
-"uid": "20261217T180000Z-534317@events.ucalgary.ca",
+"uid": "20261217T180000Z-535015@events.ucalgary.ca",
 "title": "Relationships Before Results: Ethical Indigenous Engagement and Partnerships in Health and Social Service Systems to Improve Health, Wellness and Equity",
 "start": "2026-12-17T12:00",
 "end": "2026-12-17T13:30",
 "location": "",
-"url": "https://events.ucalgary.ca/nursing/event/534317-relationships-before-results-ethical-indigenous",
+"url": "https://events.ucalgary.ca/live/events/534317-relationships-before-results-ethical-indigenous",
 "desc": "Join us on Thursday, December 17th, as the AVA Webinar Series presents Relationships Before Results: Ethical Indigenous Engagement and Partnerships in Health and Social Service Systems to Improve Health, Wellness and Equity, featuring Alexandra King from the University of Waterloo and Malcolm King from the University of Saskatchewan.Thursday, December 17, 202612 – 1:30pm ABT Meaningful improvements in health, wellness and equity begin with relationships. This webinar explores how respectful and ethical engagement with Indigenous people can strengthen health and social service systems and…",
 "cost": "",
 "cats": []
@@ -1818,6 +1301,28 @@
 "cats": []
 },
 {
+"uid": "20261221T200000Z-528506@events.ucalgary.ca",
+"title": "Neurodiversity Support Advising drop-in",
+"start": "2026-12-21T14:00",
+"end": "2026-12-21T16:00",
+"location": "MacEwan Student Centre 450",
+"url": "https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in",
+"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261221T200000Z-528506@events.ucalgary.ca",
+"title": "Neurodiversity Support Advising drop-in",
+"start": "2026-12-23T14:00",
+"end": "2026-12-23T16:00",
+"location": "MacEwan Student Centre 450",
+"url": "https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in",
+"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20261221T203000Z-525321@events.ucalgary.ca",
 "title": "BRAIN BREAKS - Board Games",
 "start": "2026-12-21T14:30",
@@ -1983,6 +1488,149 @@
 "cats": []
 },
 {
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2026-12-23T12:00",
+"end": "2026-12-23T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2026-12-30T12:00",
+"end": "2026-12-30T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-06T12:00",
+"end": "2027-01-06T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-13T12:00",
+"end": "2027-01-13T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-20T12:00",
+"end": "2027-01-20T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-27T12:00",
+"end": "2027-01-27T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-03T12:00",
+"end": "2027-02-03T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-10T12:00",
+"end": "2027-02-10T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-17T12:00",
+"end": "2027-02-17T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-24T12:00",
+"end": "2027-02-24T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-03T12:00",
+"end": "2027-03-03T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-10T12:00",
+"end": "2027-03-10T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-17T12:00",
+"end": "2027-03-17T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20261224T140000Z-533330@events.ucalgary.ca",
 "title": "CANCELED: Renal Rounds (Hybrid)",
 "start": "2026-12-24T08:00",
@@ -2111,6 +1759,17 @@
 "location": "Rm. 214, Knowledge Exchange Centre, ACCC",
 "url": "https://events.ucalgary.ca/cumming/medicine/event/531943-hematology-rounds-hybrid",
 "desc": "No Rounds",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270101T060000Z-534993@events.ucalgary.ca",
+"title": "New Year's Day (university closure)",
+"start": "2027-01-01",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -3556,6 +3215,160 @@
 "cats": []
 },
 {
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-01-06T14:00",
+"end": "2027-01-06T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-01-13T14:00",
+"end": "2027-01-13T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-01-20T14:00",
+"end": "2027-01-20T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-01-27T14:00",
+"end": "2027-01-27T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-02-03T14:00",
+"end": "2027-02-03T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-02-10T14:00",
+"end": "2027-02-10T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-02-17T14:00",
+"end": "2027-02-17T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-02-24T14:00",
+"end": "2027-02-24T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-03-03T14:00",
+"end": "2027-03-03T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-03-10T14:00",
+"end": "2027-03-10T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-03-17T14:00",
+"end": "2027-03-17T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-03-24T14:00",
+"end": "2027-03-24T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-03-31T14:00",
+"end": "2027-03-31T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T200000Z-532874@events.ucalgary.ca",
+"title": "SMART Recovery Peer Support Meeting",
+"start": "2027-04-07T14:00",
+"end": "2027-04-07T15:00",
+"location": "Unit 5, 3500 24 Ave NW, Calgary, AB",
+"url": "https://events.ucalgary.ca/recovery-community/event/532874-smart-recovery-peer-support-meeting",
+"desc": "This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT), that supports people with substance use or process and behavioural addictions to build and maintain motivation, cope with urges and cravings, manage thoughts, feelings and behaviours, and live a balanced life. While not a substitute for professional therapy, the meeting aims to normalize experiences and build connections among students, staff, and faculty at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270106T200000Z-532097@events.ucalgary.ca",
 "title": "Zotero Basics: Getting Started with Reference Management",
 "start": "2027-01-06T14:00",
@@ -4471,17 +4284,6 @@
 {
 "uid": "20270111T180000Z-534749@events.ucalgary.ca",
 "title": "Worship at The U",
-"start": "2027-02-15T12:00",
-"end": "2027-02-15T13:00",
-"location": "MH 317A - Large Multi-Faith Room",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534749-worship-at-the-u",
-"desc": "50 minutes of student-led songs, scripture and reflection in the Christian tradition: We get together and sing worship music to our loving God, pray, and bond in yearning for something more. Stick around after to share some food and discuss how and where God is at work in your life, research, and learning at UCalgary. This event runs every Monday during the semester (with the exception of holidays and term break) in the Large Multi-Faith Room (MH 317A) from 12 p.m. - 1 p.m. Location: MH 317A is located on the 3rd floor of Mac Hall. To get there, take the elevator/stairs on the east side of…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270111T180000Z-534749@events.ucalgary.ca",
-"title": "Worship at The U",
 "start": "2027-02-22T12:00",
 "end": "2027-02-22T13:00",
 "location": "MH 317A - Large Multi-Faith Room",
@@ -4564,6 +4366,17 @@
 "location": "MH 317A - Large Multi-Faith Room",
 "url": "https://events.ucalgary.ca/faith-spirituality/event/534749-worship-at-the-u",
 "desc": "50 minutes of student-led songs, scripture and reflection in the Christian tradition: We get together and sing worship music to our loving God, pray, and bond in yearning for something more. Stick around after to share some food and discuss how and where God is at work in your life, research, and learning at UCalgary. This event runs every Monday during the semester (with the exception of holidays and term break) in the Large Multi-Faith Room (MH 317A) from 12 p.m. - 1 p.m. Location: MH 317A is located on the 3rd floor of Mac Hall. To get there, take the elevator/stairs on the east side of…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270111T180000Z-535002@events.ucalgary.ca",
+"title": "Child Health and Wellness Seminar: An Update on the ACH Centre for Research + Innovative Care",
+"start": "2027-01-11T12:00",
+"end": "2027-01-11T13:00",
+"location": "Zoom",
+"url": "https://events.ucalgary.ca/live/events/jan-11chws",
+"desc": "Jane Ferrabee, Architectural Consultant Christina Hirota, ACHRI Strategic Development Manager How can physical space support excellent, innovative, integrated and impactful research? Learn about the hubs and specialized research spaces at the new Centre.Child Health and Wellness (https://research.ucalgary.ca/research/research-plan/child-health-and-wellness) The University of Calgary (https://www.ucalgary.ca/) is driving science and innovation to transform the health and well-being of children and families. Led by the Alberta Children's Hospital Research Institute…",
 "cost": "",
 "cats": []
 },
@@ -4726,17 +4539,6 @@
 "title": "Christian Campus Prayers",
 "start": "2027-02-10T10:00",
 "end": "2027-02-10T11:00",
-"location": "MH 317A (Large Multi-Faith Room)",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534845-christian-campus-prayers",
-"desc": "Christian Campus Prayers is an opportunity for Christian UCalgary members to get together and pray for each other and for our campus. All students, staff, and faculty are welcome to join. This event runs every Wednesday of the Winter Semester (with the exception of Feb. 17 due to Reading Week) from 10 a.m. - 11 a.m. Location: the Mac Hall Multi-Faith Room is located on the 3rd floor of Mac Hall. To get there from the food court, take the stairs or elevator near Mr. Pretzels.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270113T160000Z-534845@events.ucalgary.ca",
-"title": "Christian Campus Prayers",
-"start": "2027-02-17T10:00",
-"end": "2027-02-17T11:00",
 "location": "MH 317A (Large Multi-Faith Room)",
 "url": "https://events.ucalgary.ca/faith-spirituality/event/534845-christian-campus-prayers",
 "desc": "Christian Campus Prayers is an opportunity for Christian UCalgary members to get together and pray for each other and for our campus. All students, staff, and faculty are welcome to join. This event runs every Wednesday of the Winter Semester (with the exception of Feb. 17 due to Reading Week) from 10 a.m. - 11 a.m. Location: the Mac Hall Multi-Faith Room is located on the 3rd floor of Mac Hall. To get there from the food court, take the stairs or elevator near Mr. Pretzels.",
@@ -5010,17 +4812,6 @@
 {
 "uid": "20270113T223000Z-534764@events.ucalgary.ca",
 "title": "Simple Supper",
-"start": "2027-02-17T16:30",
-"end": "2027-02-17T19:30",
-"location": "Faith & Spirituality Centre (MSC 487)",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534764-simple-supper",
-"desc": "Join Lutheran Campus Ministry every Wednesday from 4:30 to 7:30 p.m. to experience a cozy and inclusive community through activities, shared meals and conversations. Supper always has vegetarian and halal options. This event is open to all students, regardless of faith background.Location: The Faith & Spirituality Centre is located on the 4th floor of MacEwan Student Centre. To get here from the Mac Hall food court, take the stairs/elevator by Dairy Queen. Follow signs to our Centre (room MSC 487).",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270113T223000Z-534764@events.ucalgary.ca",
-"title": "Simple Supper",
 "start": "2027-02-24T16:30",
 "end": "2027-02-24T19:30",
 "location": "Faith & Spirituality Centre (MSC 487)",
@@ -5285,17 +5076,6 @@
 {
 "uid": "20270114T220000Z-534828@events.ucalgary.ca",
 "title": "Catholic Mass",
-"start": "2027-02-18T16:00",
-"end": "2027-02-18T16:45",
-"location": "Vitruvian Space (DC 12) - Firmitas B",
-"url": "https://events.ucalgary.ca/live/events/534813-catholic-mass",
-"desc": "All are welcome to the weekday celebration of the Holy Mass where Catholics gather to observe their ritual of worship of God. This is a drop-in event, so come as you are and you will be welcomed. Join Fr. Troy Nguyen for Catholic Mass in the Vitruvian Space every Thursday at 4:00 pm. The Vitruvian Space (DC 12) is located inside the Dining Centre building on the lower floor.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270114T220000Z-534828@events.ucalgary.ca",
-"title": "Catholic Mass",
 "start": "2027-02-25T16:00",
 "end": "2027-02-25T16:45",
 "location": "Vitruvian Space (DC 12) - Firmitas B",
@@ -5439,17 +5219,6 @@
 {
 "uid": "20270115T150000Z-534781@events.ucalgary.ca",
 "title": "Soul Fuel Breakfast",
-"start": "2027-02-19T09:00",
-"end": "2027-02-19T10:30",
-"location": "Faith and Spirituality Centre (MSC 487)",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534781-soul-fuel-breakfast",
-"desc": "Join Campus United for a warm and welcoming weekly breakfast hosted at the Faith and Spirituality Centre. We serve up free food, meaningful conversation, and a spark of inspiration to start your day - whether it's a poem, a song, or just a shared laugh over a hot cup of tea. Students of all faith backgrounds or no faith background are welcome to attend! Who is Campus United (https://campusunited.ca/university-of-calgary)? An inclusive Christian community that hosts multi-faith events, operating out of UCalgary's Faith and Spirituality Centre.Location: The Faith and Spirituality Centre is…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270115T150000Z-534781@events.ucalgary.ca",
-"title": "Soul Fuel Breakfast",
 "start": "2027-02-26T09:00",
 "end": "2027-02-26T10:30",
 "location": "Faith and Spirituality Centre (MSC 487)",
@@ -5584,17 +5353,6 @@
 "title": "Queerness and Faith Chats",
 "start": "2027-02-12T10:30",
 "end": "2027-02-12T12:00",
-"location": "Faith and Spirituality Centre (MSC 487) - Pluralism Room",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534868-queerness-and-faith-chats",
-"desc": "Join us in the cozy FSC Pluralism Room for casual & affirming explorations dismantling harmful rhetoric around queerness and faith. Drop in for any of our sessions on Fridays! For more info or to volunteer to lead a session from your own faith background- email jessica.andrews2@ucalgary.ca (mailto:jessica.andrews2@ucalgary.ca)Location: The Faith and Spirituality Centre is located on the 4th floor of MacEwan Student Centre. To get here from the Mac Hall food court, take the stairs/elevator near Dairy Queen up to the 4th floor.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270115T163000Z-534868@events.ucalgary.ca",
-"title": "Queerness and Faith Chats",
-"start": "2027-02-19T10:30",
-"end": "2027-02-19T12:00",
 "location": "Faith and Spirituality Centre (MSC 487) - Pluralism Room",
 "url": "https://events.ucalgary.ca/faith-spirituality/event/534868-queerness-and-faith-chats",
 "desc": "Join us in the cozy FSC Pluralism Room for casual & affirming explorations dismantling harmful rhetoric around queerness and faith. Drop in for any of our sessions on Fridays! For more info or to volunteer to lead a session from your own faith background- email jessica.andrews2@ucalgary.ca (mailto:jessica.andrews2@ucalgary.ca)Location: The Faith and Spirituality Centre is located on the 4th floor of MacEwan Student Centre. To get here from the Mac Hall food court, take the stairs/elevator near Dairy Queen up to the 4th floor.",
@@ -5791,17 +5549,6 @@
 {
 "uid": "20270115T203000Z-534799@events.ucalgary.ca",
 "title": "Heart to Heart",
-"start": "2027-02-19T14:30",
-"end": "2027-02-19T16:00",
-"location": "Faith and Spirituality Centre (MSC 487)",
-"url": "https://events.ucalgary.ca/faith-spirituality/event/534799-heart-to-heart",
-"desc": "You're invited to an open exploration and sharing on various themes of spirituality as we find our way in a material world. Guided by scripture of all traditions, and open to people of all or no faith backgrounds.When: every Friday afternoon, 2:30 - 4 p.m.Register below or feel free to drop in.Topics for discussion include:What does it mean to be spiritual?Is spirituality innate or learned?Is spiritual the same as emotional?What have virtues got to do with it?Finding spirituality in work and schoolUnderstanding body, mind, and soulBuilding a better world Facilitated by the Baháʼí Faith…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270115T203000Z-534799@events.ucalgary.ca",
-"title": "Heart to Heart",
 "start": "2027-02-26T14:30",
 "end": "2027-02-26T16:00",
 "location": "Faith and Spirituality Centre (MSC 487)",
@@ -5899,6 +5646,17 @@
 "cats": []
 },
 {
+"uid": "20270118T180000Z-535001@events.ucalgary.ca",
+"title": "Child Health and Wellness Seminar: From Gene Sequencing to Clinical Impact",
+"start": "2027-01-18T12:00",
+"end": "2027-01-18T13:00",
+"location": "Zoom",
+"url": "https://events.ucalgary.ca/live/events/jan18chws",
+"desc": "Dr. P.Y. Billie Au, MD, PhD, FRCPC (https://profiles.ucalgary.ca/ping-yee-au) Clinical Associate Professor, University of Calgary Gene sequencing technologies have advanced rapidly, and our ability to find variants in genes linked to disease has improved greatly. However, there is not always much known about those genes and it can be difficult to demonstrate a gene-disease link and gather information that will actually help families with rare disease. This talk will discuss the path and process for getting a candidate gene to a clinically useful diagnosis.Child Health and Wellness…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270118T180000Z-530782@events.ucalgary.ca",
 "title": "REALISE | Career Planning Using Life Design Principles",
 "start": "2027-01-18T12:00",
@@ -5928,6 +5686,17 @@
 "location": "HRIC North Atrium",
 "url": "https://events.ucalgary.ca/woww/event/532114-active-in-the-atrium-tbw-with-stephanie",
 "desc": "Total Body Workout with Stephanie: Get a complete workout with a combination of aerobic training and full-body resistance exercises, alternating intervals to boost cardiovascular fitness and muscular strength! Classes are available for all UCalgary Staff, Students, Faculty, and Active Living members.To register for the Active in the Atrium program please sign the waiver Active in the Atrium Waiver at the link below. This waiver must be signed prior to participating in your first class!Sign Waiver (http://%20https://activelivingportal.ucalgary.ca/Program/2447)",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270118T200000Z-534251@events.ucalgary.ca",
+"title": "Interview Prep",
+"start": "2027-01-18T14:00",
+"end": "2027-01-18T15:00",
+"location": "Life Design Hub MSC 171",
+"url": "https://events.ucalgary.ca/career-personal-development/event/534251-interview-prep",
+"desc": "Don't wait for an interview invitation to start preparing. In this interactive workshop, you'll learn what employers look for in candidates and how to communicate your skills, experience, and personality with confidence. You'll explore how to: Prepare for common types of interview questions and structure effective answers. Research employers and demonstrate your knowledge of the organization. Ask insightful questions that show your interest in the role. Follow up after an interview and leave a positive impression. Whether you're months away from applying or actively job hunting, you'll leave…",
 "cost": "",
 "cats": []
 },
@@ -6075,21 +5844,10 @@
 "cats": []
 },
 {
-"uid": "20270119T200000Z-534251@events.ucalgary.ca",
-"title": "Interview Prep",
+"uid": "20270119T200000Z-534660@events.ucalgary.ca",
+"title": "Speed Interviewing",
 "start": "2027-01-19T14:00",
 "end": "2027-01-19T15:00",
-"location": "Life Design Hub MSC 171",
-"url": "https://events.ucalgary.ca/career-personal-development/event/534251-interview-prep",
-"desc": "Don't wait for an interview invitation to start preparing. In this interactive workshop, you'll learn what employers look for in candidates and how to communicate your skills, experience, and personality with confidence. You'll explore how to: Prepare for common types of interview questions and structure effective answers. Research employers and demonstrate your knowledge of the organization. Ask insightful questions that show your interest in the role. Follow up after an interview and leave a positive impression. Whether you're months away from applying or actively job hunting, you'll leave…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270119T213000Z-534660@events.ucalgary.ca",
-"title": "Speed Interviewing",
-"start": "2027-01-19T15:30",
-"end": "2027-01-19T16:30",
 "location": "Life Design Hub (MSC 171)",
 "url": "https://events.ucalgary.ca/career-personal-development/event/534660-speed-interviewing",
 "desc": "Put your interview skills to the test in this interactive speed interview session. You'll practise answering interview questions under time constraints, giving you the opportunity to think on your feet, demonstrate active listening, and communicate your skills and experience effectively. You'll gain experience in how to:Respond to a variety of interview questions and scenarios. Listen carefully and provide clear, relevant answers. Manage interview nerves and think on your feet. Adapt to the time pressures of a real interview. Whether you're preparing for your first interview or looking to…",
@@ -6163,7 +5921,7 @@
 "cats": []
 },
 {
-"uid": "20270120T183000Z-532131@events.ucalgary.ca",
+"uid": "20270120T183000Z-535009@events.ucalgary.ca",
 "title": "CAR Promotions: Drop-In Q&A Session (Online)",
 "start": "2027-01-20T12:30",
 "end": "2027-01-20T14:30",
@@ -6213,7 +5971,7 @@
 "end": "",
 "location": "Banff Park Lodge, 222 Lynx Street, Banff AB",
 "url": "https://events.ucalgary.ca/cumming/cme-pd/event/cfd-2027",
-"desc": "This course is limited to 24 participants. Don't miss out, register now!COURSE OVERVIEWThiscourse is designed to learn hands-on skills to deal with common fractures and dislocations seen inthe ruralemergency departments. The course will include short case-based presentations on specific fractures, a discussion of diagnosis and treatment, demonstration of the applicable cast and/or splint and hands-on practice. The morning will focus on fractures and dislocation of the upperlimbsand the afternoon will focus on the lower limbs. Participants will practiceoneach other, including applying splints…",
+"desc": "LIMITED SPOTS AVAILABLE. Don't miss out, register now!COURSE OVERVIEWThiscourse is designed to learn hands-on skills to deal with common fractures and dislocations seen inthe ruralemergency departments. The course will include short case-based presentations on specific fractures, a discussion of diagnosis and treatment, demonstration of the applicable cast and/or splint and hands-on practice. The morning will focus on fractures and dislocation of the upperlimbsand the afternoon will focus on the lower limbs. Participants will practiceoneach other, including applying splints and casts.…",
 "cost": "",
 "cats": []
 },
@@ -6251,6 +6009,17 @@
 "cats": []
 },
 {
+"uid": "20270121T170000Z-534986@events.ucalgary.ca",
+"title": "2027 Dr. David M. Kovitz Visiting Professorship Lecture",
+"start": "2027-01-21T11:00",
+"end": "2027-01-21T12:00",
+"location": "Theatre 4, Health Sciences Centre",
+"url": "https://events.ucalgary.ca/charbonneau/event/534986-2027-dr-david-m-kovitz-visiting-professorship",
+"desc": "The Arnie Charbonneau Cancer Institute is pleased to welcome Dr. Tak Wah Mak, PhD, as this year's speaker for the 2027 Dr. David M. Kovitz Visiting Professorship Lecture on January 21, 2027, from 11:00 am - 12:00 pm.Dr. Tak Makis a professor at the University of Toronto and a world-renowned cancer researcher, scientific trailblazer, and co-discoverer of the T-cell receptor. From groundbreaking discoveries in immunology to advances that helped pave the way for cancer immunotherapy, Dr. Mak's work has transformed our understanding of cancer and the immune system. Dr. Mak will be giving a…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270121T170000Z-529502@events.ucalgary.ca",
 "title": "Education Career Fair",
 "start": "2027-01-21T11:00",
@@ -6258,6 +6027,17 @@
 "location": "MacEwan Hall A/B",
 "url": "https://events.ucalgary.ca/live/events/529329-education-career-fair",
 "desc": "Have a passion for teaching and sharing knowledge? At the Education Career Fair, you can meet employers from various areas of the education sector to discover opportunities across Canada and around the world. Recruiters will be available to share information about the work they do and share advice for anyone interested in a career in teaching or education. This fair is ideal for current and prospective students in the Werklund School of Education but many opportunities are open to students with an undergraduate degree in other disciplines. If you're curious to learn how your area of study…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270121T180000Z-534982@events.ucalgary.ca",
+"title": "Beyond CIHR: Building a diversified research funding portfolio",
+"start": "2027-01-21T12:00",
+"end": "2027-01-21T13:00",
+"location": "Rose Room and Zoom",
+"url": "https://events.ucalgary.ca/obrien/event/534982-beyond-cihr-building-a-diversified-research",
+"desc": "Beyond CIHR: Building a diversified research funding portfolio A panel discussion on grant strategy hosted by the Department of Community Health Sciences & the O'Brien Institute for Public Health In the Spring 2026 Project Grant competition, CIHR funded about 1 in 8 applications. A research program that depends on a single funder is risky. This panel looks at how to find, win and manage funding beyond CIHR, including provincial agencies, health charities, foundations, partnerships and smaller grants. Panellists will share what has worked for them, what hasn't, and what they'd do…",
 "cost": "",
 "cats": []
 },
@@ -6323,7 +6103,7 @@
 "end": "",
 "location": "Banff Park Lodge, 222 Lynx Street, Banff AB",
 "url": "https://events.ucalgary.ca/cumming/cme-pd/event/ra-2027",
-"desc": "COURSE OVERVIEWThis intensive course is designed primarily for Family Practice Anesthesiologists (FPAs), offering a blend of expert-led didactic teaching and interactive group workshops with hands-on learning. The target audience also includes Anesthesia Assistants (AAs), anesthesiologists, residents, and other medical professionals working in rural anesthesia settings, providing valuable opportunities for networking and the exchange of ideas among rural anesthesia practitioners and leaders in the field.Click here to view the current program and planning committee…",
+"desc": "COURSE OVERVIEWThis intensive course is designed primarily for Family Practice Anesthesiologists (FPAs), offering a blend of expert-led didactic teaching and interactive group workshops with hands-on learning. The target audience also includes Anesthesia Assistants (AAs), anesthesiologists, residents, and other medical professionals working in rural anesthesia settings, providing valuable opportunities for networking and the exchange of ideas among rural anesthesia practitioners and leaders in the field.Click here to view the planning committee…",
 "cost": "",
 "cats": []
 },
@@ -6559,6 +6339,17 @@
 "cats": []
 },
 {
+"uid": "20270126T230000Z-535017@events.ucalgary.ca",
+"title": "The Perks of Being a Wallflower",
+"start": "2027-01-26T17:00",
+"end": "2027-01-26T18:00",
+"location": "Central Library, 800 3 St SE, Calgary, AB",
+"url": "https://ucgo.ucalgary.ca/T/WF/39260/pqeCm8/Register/en-US/Form.ofsys",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270127T143000Z-532148@events.ucalgary.ca",
 "title": "Challenging OCD Cases",
 "start": "2027-01-27T08:30",
@@ -6603,7 +6394,18 @@
 "cats": []
 },
 {
-"uid": "20270127T200000Z-532141@events.ucalgary.ca",
+"uid": "20270127T193000Z-533856@events.ucalgary.ca",
+"title": "Unwind - Mini Canva Paint",
+"start": "2027-01-27T13:30",
+"end": "2027-01-27T15:00",
+"location": "Life Design Hub (MSC 171)",
+"url": "https://events.ucalgary.ca/live/events/531402-unwind-mini-canva-paint",
+"desc": "Take a break and unleash your creativity! Paint your own mini canvas, relax with fellow peers, and create a small masterpiece to take home. No experience needed. All supplies provided while supplies last.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270127T200000Z-535010@events.ucalgary.ca",
 "title": "CAR Promotions: Drop-In Q&A Session (In-Person)",
 "start": "2027-01-27T14:00",
 "end": "2027-01-27T16:00",
@@ -6680,6 +6482,17 @@
 "cats": []
 },
 {
+"uid": "20270128T210000Z-535084@events.ucalgary.ca",
+"title": "[HYBRID] Book launch! Using Artificial Intelligence in Language Education",
+"start": "2027-01-28T15:00",
+"end": "2027-01-28T16:30",
+"location": "Doucette Library EDC370",
+"url": "https://workrooms.ucalgary.ca/calendar/lcr-workshops/AI-language-education",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270129T000000Z-534140@events.ucalgary.ca",
 "title": "Speed Mentoring: Turn Your Next Conversation into a Career",
 "start": "2027-01-28T18:00",
@@ -6742,6 +6555,17 @@
 "location": "Zoom",
 "url": "https://events.ucalgary.ca/live/events/531157-responding-to-disclosures-of-sexual-and-gender-based-",
 "desc": "A positive first response to disclosures of sexual and gender-based violence (SGBV) can have a powerful impact on the person disclosing. Learn all about how to support disclosures of SGBV in this important workshop. In this workshop, participants will learn about the issue of SGBV, the three components of a positive first response and become aware of different community and campus resources. Join the Sexual and Gender-Based Violence Prevention and Support Office and enhance your support skills!",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270129T183000Z-534962@events.ucalgary.ca",
+"title": "Community Helpers: Skills for Supporting Others Training",
+"start": "2027-01-29T12:30",
+"end": "2027-01-29T16:00",
+"location": "Hunter Student Commons, Room 330 (HNSC 330)",
+"url": "https://events.ucalgary.ca/wellness-services/event/534962-community-helpers-skills-for-supporting-others",
+"desc": "Want to learn skills to help others and contribute to a supportive campus community?Community Helpers is a3.5 hour certified trainingthat gives you practical tools to support mental health, help others with confidence, and strengthen your own well-being.In this interactive training, you'll:Learn to recognize signs that someone may be strugglingGain tools for having supportive conversations Develop strategies for setting healthy boundaries Discover on and off campus wellness resources Build your own wellness toolkit Open to all UCalgary Students:Skills taught in training are transferable to…",
 "cost": "",
 "cats": []
 },
@@ -6955,6 +6779,17 @@
 "cats": []
 },
 {
+"uid": "20270203T203000Z-534968@events.ucalgary.ca",
+"title": "Community Helpers: Skills for Supporting Others Training",
+"start": "2027-02-03T14:30",
+"end": "2027-02-03T16:15",
+"location": "The Hive (MT 116)",
+"url": "https://events.ucalgary.ca/wellness-services/event/534968-community-helpers-skills-for-supporting-others",
+"desc": "Want to learn skills to help others and contribute to a supportive campus community?Community Helpers is acertified trainingthat gives you practical tools to support mental health, help others with confidence, and strengthen your own well-being.Date:Wednesday, February 3 (PART 1) & Wednesday, February 10 (PART 2)Time: 2:30 - 4:15 p.m. (both days)Location:The Hive- main floor of MacKimmie Tower, Room 116 (MT 116)*Please note that this is a 2-part training session. When students register in part 1, they are automatically registered in part 2. Students are required to attend both to receive a…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270203T230000Z-532894@events.ucalgary.ca",
 "title": "Recovery Ally Training",
 "start": "2027-02-03T17:00",
@@ -7039,6 +6874,17 @@
 "location": "HSC Theatre One & Zoom",
 "url": "https://events.ucalgary.ca/cumming/surgery/event/518675-city-wide-surgical-rounds",
 "desc": "Zoom Registration Link: https://albertahealthservices.zoom.us/webinar/register/WN_HKYGfi3KQA2C5sth-7XJZg (https://albertahealthservices.zoom.us/webinar/register/WN_HKYGfi3KQA2C5sth-7XJZg) Note: If attending via Zoom, you must register at the above link. A unique passcode will be emailed directly to the address you registered with.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270205T160000Z-535075@events.ucalgary.ca",
+"title": "Reading the Transcriptome",
+"start": "2027-02-05T10:00",
+"end": "2027-02-05T11:00",
+"location": "Health Sciences Center (HSC), Theatre 3",
+"url": "https://events.ucalgary.ca/snyder/event/535075-reading-the-transcriptome",
+"desc": "Over the past two decades, gene expression analysis has evolved from microarrays to bulk RNA-seq, single-cell RNA-seq, and spatial transcriptomics. This seminar explores that evolution through a central theme: each technological limitation opened the door to a new biological question. For each technology, we examine why it was developed, what it enabled us to discover, and what questions remained unanswered. Bioinformatics has evolved alongside these technologies. Advances in computational and analytical methods have transformed how we interpret gene expression data, enabling us to address…",
 "cost": "",
 "cats": []
 },
@@ -7362,12 +7208,12 @@
 "cats": []
 },
 {
-"uid": "20270211T173000Z-532149@events.ucalgary.ca",
+"uid": "20270211T173000Z-535007@events.ucalgary.ca",
 "title": "Libin Wears Red Symposium",
 "start": "2027-02-11T11:30",
 "end": "2027-02-11T13:30",
 "location": "HRIC Atrium",
-"url": "https://events.ucalgary.ca/libin/event/532149-libin-wears-red-symposium",
+"url": "https://events.ucalgary.ca/live/events/532149-libin-wears-red-symposium",
 "desc": "Women's Hearts: What We Know and What We Miss The inaugural Libin Wears Red Public Symposium brings together cardiovascular experts and the community to raise awareness of heart health and heart disease in women. The hybrid event is presented by the Libin Women's Cardiovascular Health Initiative. Through engaging presentations and discussion, experts from the Libin Cardiovascular Institute will explore important issues affecting women's hearts, from pregnancy-related cardiovascular risks and autonomic disorders to coronary artery disease, atrial fibrillation and heart failure. The goal is…",
 "cost": "",
 "cats": []
@@ -7538,7 +7384,7 @@
 "cats": []
 },
 {
-"uid": "20270217T140000Z-532147@events.ucalgary.ca",
+"uid": "20270217T140000Z-535008@events.ucalgary.ca",
 "title": "AI in Medicine Symposium: Agents & Agency",
 "start": "2027-02-17T08:00",
 "end": "2027-02-17T16:30",
@@ -7725,7 +7571,7 @@
 "cats": []
 },
 {
-"uid": "20270224T160000Z-532144@events.ucalgary.ca",
+"uid": "20270224T160000Z-535016@events.ucalgary.ca",
 "title": "CAR Promotions: Drop-In Q&A Session (In-Person)",
 "start": "2027-02-24T10:00",
 "end": "2027-02-24T12:00",
@@ -8022,6 +7868,17 @@
 "cats": []
 },
 {
+"uid": "20270303T180000Z-535020@events.ucalgary.ca",
+"title": "Wednesday Seminar - Lilian Rebaï (TSE PhD student)",
+"start": "2027-03-03T12:00",
+"end": "2027-03-03T13:00",
+"location": "SS 423",
+"url": "https://events.ucalgary.ca/arts/economics/event/535020-wednesday-seminar-lilian-rebai-tse-phd-student",
+"desc": "Department of Economics is a research-active department and offer internal seminars. The talks are held from 12:00 pm to 1:00 pm in SS 423 unless otherwise indicated. Upon invitation only.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270303T183000Z-532409@events.ucalgary.ca",
 "title": "2027 FSW Research Symposium: Calgary On-campus Event",
 "start": "2027-03-03T12:30",
@@ -8066,7 +7923,7 @@
 "cats": []
 },
 {
-"uid": "20270305T150000Z-533567@events.ucalgary.ca",
+"uid": "20270305T150000Z-535011@events.ucalgary.ca",
 "title": "Taming the 'F' Word: Transforming Feedback Conversations Level 1 (Online)",
 "start": "2027-03-05T09:00",
 "end": "2027-03-05T11:30",
@@ -8128,6 +7985,17 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/event/4089081",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270308T190000Z-534969@events.ucalgary.ca",
+"title": "Community Helpers: Skills for Supporting Others Training",
+"start": "2027-03-08T13:00",
+"end": "2027-03-08T14:45",
+"location": "Main Campus, location to be determined",
+"url": "https://events.ucalgary.ca/wellness-services/event/534969-community-helpers-skills-for-supporting-others",
+"desc": "Want to learn skills to help others and contribute to a supportive campus community?Community Helpers is acertified trainingthat gives you practical tools to support mental health, help others with confidence, and strengthen your own well-being.Date:Monday, March 8(PART 1) & Monday, March 15 (PART 2)Time:1:00 - 2:45 p.m. (both days)Location:in-person, exact location is to be determined and will be emailed to those registered closer to the training date*Please note that this is a 2-part training session. When students register in part 1, they are automatically registered in part 2. Students…",
 "cost": "",
 "cats": []
 },
@@ -9089,7 +8957,7 @@
 "cats": []
 },
 {
-"uid": "20270415T190000Z-533568@events.ucalgary.ca",
+"uid": "20270415T190000Z-535012@events.ucalgary.ca",
 "title": "Taming the 'F' Word: Transforming Feedback Conversations Level 1 (In-Person)",
 "start": "2027-04-15T13:00",
 "end": "2027-04-15T15:30",
@@ -9162,6 +9030,17 @@
 "location": "Main Campus: MacKimmie Tower 701 (MT 701)",
 "url": "https://events.ucalgary.ca/people-and-culture/event/519124-the-art-of-giving-receiving-feedback",
 "desc": "As a leader, giving feedback can be both productive and challenging. Sometimes, those conversations don't always go as we anticipated. This course is designed specifically for leaders seeking to enhance their feedback effectiveness and delivery. Facilitated by the Organizational Development Team, this course will provide practical tools and approaches to delivering feedback with psychological safety, team dynamics and emotional regulation in mind. The purpose is to increase your comfort and competency in giving and delivering feedback so you can leverage feedback opportunities to strengthen…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270420T190000Z-534970@events.ucalgary.ca",
+"title": "Community Helpers: Skills for Supporting Others",
+"start": "2027-04-20T13:00",
+"end": "2027-04-20T14:45",
+"location": "Online (Zoom)",
+"url": "https://events.ucalgary.ca/wellness-services/event/534970-community-helpers-skills-for-supporting-others",
+"desc": "Want to learn skills to help others and contribute to a supportive campus community?Community Helpers is acertified trainingthat gives you practical tools to support mental health, help others with confidence, and strengthen your own well-being.Date:Tuesday, Apr. 20(PART 1) & Wednesday, Apr. 21 (PART 2)Time:1:00 - 2:45 p.m. (both days)Location: Online (Zoom) *Please note that this is a 2-part training session. When students register in part 1, they are automatically registered in part 2. Students are required to attend both to receive a certificate. In this interactive training, you’ll:Learn…",
 "cost": "",
 "cats": []
 },
@@ -9430,7 +9309,7 @@
 "cats": []
 },
 {
-"uid": "20270512T190000Z-533569@events.ucalgary.ca",
+"uid": "20270512T190000Z-535013@events.ucalgary.ca",
 "title": "Taming the 'F' Word: Transforming Feedback Conversations Level 2 (In-Person)",
 "start": "2027-05-12T13:00",
 "end": "2027-05-12T15:30",
@@ -9573,7 +9452,7 @@
 "cats": []
 },
 {
-"uid": "20270604T150000Z-533571@events.ucalgary.ca",
+"uid": "20270604T150000Z-535014@events.ucalgary.ca",
 "title": "Taming the 'F' Word: Transforming Feedback Conversations Level 2 (Online)",
 "start": "2027-06-04T09:00",
 "end": "2027-06-04T11:30",
