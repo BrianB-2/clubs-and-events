@@ -1,33 +1,7 @@
 {
 "source": "yw-calgary",
-"fetched": "2026-12-17T10:39-06:00",
+"fetched": "2026-12-18T10:20-06:00",
 "events": [
-{
-"uid": "33096",
-"title": "Show and Tell (see details)",
-"start": "2026-12-17T14:00",
-"end": "2026-12-17T15:00",
-"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/show-and-tell-see-details/",
-"desc": "We know your children are growing and learning new skills every day! Our Show and Tell day provides the opportunity to put those skills on display, share stories from the past month, or show videos or pictures for those kids that get struck with some performance anxiety when the spotlight is on them.",
-"cost": "",
-"cats": [
-"Family Resource Network"
-]
-},
-{
-"uid": "33233",
-"title": "Foundations for Starting a Childcare Program: Daycares and Dayhomes – AB",
-"start": "2026-12-17T14:00",
-"end": "2026-12-17T15:00",
-"location": "Online",
-"url": "https://www.ywcalgary.ca/event/foundations-for-starting-a-childcare-program-daycares-and-dayhomes-ab/",
-"desc": "Learn the basics of starting a daycare or dayhome in Alberta, from planning to getting your program off the ground. Starting a childcare program takes more than a passion for working with children. It means making decisions about business structure, funding, risk, and leadership in a sector shaped by government policy. Join Krystal Churcher, Founder and Principal Consultant of The Churcher Group, for a free, one-hour introduction to starting, operating, and leading a daycare or dayhome in Alberta. Drawing on the Childcare Operators Academy, this session introduces four foundations that help…",
-"cost": "",
-"cats": [
-"Women's Economic Prosperity"
-]
-},
 {
 "uid": "33098",
 "title": "Youth Drop-In: Cooking Class (ages 9-17)",
@@ -120,6 +94,19 @@
 ]
 },
 {
+"uid": "33417",
+"title": "Financial Futures Info Session",
+"start": "2027-01-09T09:00",
+"end": "2027-01-09T09:30",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/financial-futures-info-session/",
+"desc": "Is your financial situation holding you back? Come find out whether Financial Futures is for you. Support your financial wellness and invest in your financial future with our six-week program, designed to move you from avoidance to action. To learn more and register for our upcoming cohort beginning January 20, visit: First Day: Financial Futures – Jan 20, 2027 | YWCA Calgary.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
 "uid": "33236",
 "title": "PowerUP Ready: First Day",
 "start": "2027-01-12T10:00",
@@ -146,6 +133,19 @@
 ]
 },
 {
+"uid": "33418",
+"title": "Financial Futures Info Session",
+"start": "2027-01-12T12:00",
+"end": "2027-01-12T12:30",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/financial-futures-info-session-2/",
+"desc": "Is your financial situation holding you back? Come find out whether Financial Futures is for you. Support your financial wellness and invest in your financial future with our six-week program, designed to move you from avoidance to action. To learn more and register for our upcoming cohort beginning January 20, visit: First Day: Financial Futures – Jan 20, 2027 | YWCA Calgary.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
 "uid": "33370",
 "title": "Grown-up Games",
 "start": "2027-01-12T13:00",
@@ -169,6 +169,19 @@
 "cost": "",
 "cats": [
 "Family Resource Network"
+]
+},
+{
+"uid": "33409",
+"title": "Career Compass – Info Session",
+"start": "2027-01-13T12:00",
+"end": "2027-01-13T12:30",
+"location": "",
+"url": "https://www.ywcalgary.ca/event/career-compass-info-session/",
+"desc": "Join us online for a Career Compass Info Session for a breakdown of the 6-week program. Career Compass Information Session Curious about Career Compass? Join us for a free information session to learn how this six-week program can help you build confidence, explore career opportunities, strengthen your job search, and connect with mentors. We’ll walk through what the program includes, who it’s for, and how to apply, with plenty of time for questions. Whether you’re looking for a new job, considering a career change, or wanting more direction in your career, Career Compass can help you take…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
 ]
 },
 {
@@ -224,6 +237,19 @@
 ]
 },
 {
+"uid": "33419",
+"title": "Financial Futures Info Session",
+"start": "2027-01-14T15:00",
+"end": "2027-01-14T15:30",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/financial-futures-info-session-3/",
+"desc": "Is your financial situation holding you back? Come find out whether Financial Futures is for you. Support your financial wellness and invest in your financial future with our six-week program, designed to move you from avoidance to action. To learn more and register for our upcoming cohort beginning January 20, visit: First Day: Financial Futures – Jan 20, 2027 | YWCA Calgary.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
 "uid": "33380",
 "title": "Youth Drop-In: Games & Play (ages 9-17)",
 "start": "2027-01-15T14:00",
@@ -250,6 +276,19 @@
 ]
 },
 {
+"uid": "33420",
+"title": "PowerUP Explore",
+"start": "2027-01-18T12:00",
+"end": "2027-01-18T13:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/powerup-explore-5/",
+"desc": "If you’re curious about self-employment and wondering if entrepreneurship is right for you, PowerUP Explore is a 2 week (4 session) introductory program designed for women who want to explore the idea of starting their own business. This program offers interactive assessments and practical training to help you kickstart your entrepreneurial journey. In this program, you’ll learn what self-employment really means—and whether it’s a fit for you, how to develop a Minimum Viable Product (MVP), financial basics (including personal budgeting) and more.",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
 "uid": "33382",
 "title": "Ages and Stages Questionnaires",
 "start": "2027-01-19T10:00",
@@ -260,6 +299,19 @@
 "cost": "",
 "cats": [
 "Family Resource Network"
+]
+},
+{
+"uid": "33411",
+"title": "Career Compass Info Session",
+"start": "2027-01-19T12:00",
+"end": "2027-01-19T12:30",
+"location": "Women’s Economic Prosperity",
+"url": "https://www.ywcalgary.ca/event/career-compass-info-session-2/",
+"desc": "Join us online for a Career Compass Info Session for a breakdown of the 6-week program. Career Compass Information Session Curious about Career Compass? Join us for a free information session to learn how this six-week program can help you build confidence, explore career opportunities, strengthen your job search, and connect with mentors. We’ll walk through what the program includes, who it’s for, and how to apply, with plenty of time for questions. Whether you’re looking for a new job, considering a career change, or wanting more direction in your career, Career Compass can help you take…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
 ]
 },
 {
@@ -374,6 +426,19 @@
 "location": "Women’s Economic Prosperity",
 "url": "https://www.ywcalgary.ca/event/first-day-powerup-ready-3/",
 "desc": "YW Calgary offers support to women entrepreneurs, whether new or already established, by providing tailored coaching, business plan training, and mentoring. The program is completely free and will help you develop the necessary skills to successfully launch, manage, and expand your business idea. Are you looking for a business coach to get you to that next step on your business journey? The PowerUP Ready program offers a flexible 10-week business training for women entrepreneurs ready to start or grow their businesses. Accepted small businesses will attend a free, intensive ten-week program…",
+"cost": "",
+"cats": [
+"Women's Economic Prosperity"
+]
+},
+{
+"uid": "33421",
+"title": "PowerUP Explore",
+"start": "2027-01-25T12:00",
+"end": "2027-01-25T13:00",
+"location": "Online",
+"url": "https://www.ywcalgary.ca/event/powerup-explore-6/",
+"desc": "If you’re curious about self-employment and wondering if entrepreneurship is right for you, PowerUP Explore is a 2 week (4 session) introductory program designed for women who want to explore the idea of starting their own business. This program offers interactive assessments and practical training to help you kickstart your entrepreneurial journey. In this program, you’ll learn what self-employment really means—and whether it’s a fit for you, how to develop a Minimum Viable Product (MVP), financial basics (including personal budgeting) and more.",
 "cost": "",
 "cats": [
 "Women's Economic Prosperity"
