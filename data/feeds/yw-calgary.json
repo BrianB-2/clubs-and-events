@@ -1,20 +1,7 @@
 {
 "source": "yw-calgary",
-"fetched": "2026-12-18T10:20-06:00",
+"fetched": "2026-12-19T09:29-06:00",
 "events": [
-{
-"uid": "33098",
-"title": "Youth Drop-In: Cooking Class (ages 9-17)",
-"start": "2026-12-18T14:00",
-"end": "2026-12-18T16:00",
-"location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/youth-drop-in-cooking-class-ages-9-17-6/",
-"desc": "Looking for something to do after school? Come chill, play games, make art, meet new people, and enjoy a fun afternoon with other youth in the community. Snacks will be provided!",
-"cost": "",
-"cats": [
-"Family Resource Network"
-]
-},
 {
 "uid": "33355",
 "title": "Worth the Risk? Parent Games",
