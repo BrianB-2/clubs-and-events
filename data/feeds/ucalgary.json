@@ -1,18 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-19T09:29-06:00",
+"fetched": "2026-12-20T09:43-06:00",
 "events": [
-{
-"uid": "20261219T060000Z-533192@events.ucalgary.ca",
-"title": "Nat Christie Assistive Technology Lab Closure",
-"start": "2026-12-19",
-"end": "",
-"location": "MSC 456",
-"url": "https://events.ucalgary.ca/student-accessibility-services/event/533192-nat-christie-assistive-technology-lab-closure",
-"desc": "The Nat Christie Assistive Technology Lab will be closed from Friday 4 December at 4:30 pm until Monday 21 December 2026 at 4:30 pm. There will be no student access during this time.",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261220T060000Z-533192@events.ucalgary.ca",
 "title": "Nat Christie Assistive Technology Lab Closure",
@@ -10559,6 +10548,28 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/event/4089088",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270618T060000Z-528072@events.ucalgary.ca",
+"title": "Bayfield Meeting: Save the Dates & Call for Presenters | June 17-18, 2027",
+"start": "2027-06-18",
+"end": "",
+"location": "Bayfield, ON, Canada",
+"url": "https://events.ucalgary.ca/cumming/rihse/event/528072-bayfield-meeting-save-the-dates-call-for",
+"desc": "**Forwarded on behalf of Jacqueline Torti and Vicki LeBlanc, Co-Chairs of the Bayfield Meeting** Dear Colleagues: We are excited to announce that planning is underway for the 2027 Bayfield Meeting, which will take place June 17th and 18th, 2027! For any of you receiving this email without having attended the Bayfield Meeting in the past, this conference is meant to be an informal opportunity for theory-oriented researchers working in health professions education to do some networking and to share their thinking with one another, in an extended and reflective way. We look forward to putting…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270618T140000Z-533687@events.ucalgary.ca",
+"title": "Surgeons' Day Reseach Symposium",
+"start": "2027-06-18T08:00",
+"end": "2027-06-18T16:00",
+"location": "Health Sciences Centre, Theatre One & Azrieli Atrium",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/surgeons-day",
+"desc": "Save the date for the 45th annual Surgeons' Day Research Symposium.Date: June 18, 2027 Time: 8 a.m. to 4 p.m. Location: Health Sciences Centre, Theatre One & Azrieli Atrium Additional details will be shared as they become available.The Surgeon's Day Research Symposium is an annual event established in 1983. Originally founded to highlight the research activities of residents, it has since evolved and showcases both resident and faculty research.",
 "cost": "",
 "cats": []
 }
