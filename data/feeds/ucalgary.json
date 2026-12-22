@@ -1,205 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-21T13:51-06:00",
+"fetched": "2026-12-22T11:35-06:00",
 "events": [
-{
-"uid": "20261221T060000Z-533192@events.ucalgary.ca",
-"title": "Nat Christie Assistive Technology Lab Closure",
-"start": "2026-12-21",
-"end": "",
-"location": "MSC 456",
-"url": "https://events.ucalgary.ca/student-accessibility-services/event/533192-nat-christie-assistive-technology-lab-closure",
-"desc": "The Nat Christie Assistive Technology Lab will be closed from Friday 4 December at 4:30 pm until Monday 21 December 2026 at 4:30 pm. There will be no student access during this time.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2026-12-21T12:00",
-"end": "2026-12-21T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2026-12-28T12:00",
-"end": "2026-12-28T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-04T12:00",
-"end": "2027-01-04T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-11T12:00",
-"end": "2027-01-11T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-18T12:00",
-"end": "2027-01-18T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-25T12:00",
-"end": "2027-01-25T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-01T12:00",
-"end": "2027-02-01T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-08T12:00",
-"end": "2027-02-08T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-15T12:00",
-"end": "2027-02-15T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-22T12:00",
-"end": "2027-02-22T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-01T12:00",
-"end": "2027-03-01T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-08T12:00",
-"end": "2027-03-08T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-526557@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-15T12:00",
-"end": "2027-03-15T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T180000Z-535359@events.ucalgary.ca",
-"title": "Winter Solstice Celebration: Honouring Relationships, Gratitude and Reciprocity",
-"start": "2026-12-21T12:00",
-"end": "2026-12-21T15:00",
-"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
-"url": "https://events.ucalgary.ca/live/events/533738-winter-solstice-celebration-honouring",
-"desc": "Please join Kiipitakyoyis, Grandmother's Lodge, as we gather in community to celebrate the Winter Solstice on December 21, 2026! Within many Indigenous worldviews, the Winter Solstice holds deep cultural and spiritual significance, reminding us of our interconnectedness with Mother Earth and her natural cycles. As we enter a season of rest and renewal, we are invited to slow down, reflect, gather together to share stories and teachings, and nurture our wholistic well-being. The gradual return of light brings opportunities for hope, renewal and reconnection. In honour of this seasonal…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T200000Z-528506@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-21T14:00",
-"end": "2026-12-21T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T200000Z-528506@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-23T14:00",
-"end": "2026-12-23T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261221T203000Z-525321@events.ucalgary.ca",
-"title": "BRAIN BREAKS - Board Games",
-"start": "2026-12-21T14:30",
-"end": "2026-12-21T15:30",
-"location": "Sensory-Friendly Lounge (MSC 450)",
-"url": "https://events.ucalgary.ca/wellness-services/event/525321-brain-breaks-board-games",
-"desc": "Feeling overwhelmed? The Neurodiversity Support Office (https://ucalgary.ca/student-services/access/current-students/neurodiversity-support) welcomes all UCalgary students to take a break from the demands of university life and enjoy a Brain Break. When your mind is already full, sometimes a simple, creative activity is exactly what you need. Join us for a weekly rotation of engaging activities, including art, crafts, fun games, and more.Activity Details: Take a break and join us this Monday for some board game fun! Meet other students, explore your creativity, and unwind in our cozy…",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261222T180000Z-526544@events.ucalgary.ca",
 "title": "Diagnostic Radiology - Resident Rounds -",
@@ -494,6 +296,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
 "desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261223T200000Z-528507@events.ucalgary.ca",
+"title": "Neurodiversity Support Advising drop-in",
+"start": "2026-12-23T14:00",
+"end": "2026-12-23T16:00",
+"location": "MacEwan Student Centre 450",
+"url": "https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in",
+"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
 "cost": "",
 "cats": []
 },
@@ -1374,6 +1187,149 @@
 "location": "HSC G382 or via Zoom",
 "url": "https://events.ucalgary.ca/live/events/524656-rihse-rounds-copy",
 "desc": "There will be no RIHSE Rounds on Dec 28, 2026. The University of Calgary is closed from Dec 25 - 31, 2026. RIHSE Rounds will return in the new year on Jan 11, 2027. Happy Holidays! RIHSE Rounds RIHSE Rounds are held weekly on Monday mornings at 08:00 in HSC, G382 or via Zoom. Sessions may include research presentations and updates, health sciences education (HSE) research journal club, best practices in teaching and learning, debates in HSE, and more. These are informal, welcoming, thought-provoking, and fun! RIHSE rounds are open to all faculty and learners (graduate students, postdocs,…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2026-12-28T12:00",
+"end": "2026-12-28T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-04T12:00",
+"end": "2027-01-04T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-11T12:00",
+"end": "2027-01-11T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-18T12:00",
+"end": "2027-01-18T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-25T12:00",
+"end": "2027-01-25T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-01T12:00",
+"end": "2027-02-01T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-08T12:00",
+"end": "2027-02-08T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-15T12:00",
+"end": "2027-02-15T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-22T12:00",
+"end": "2027-02-22T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-01T12:00",
+"end": "2027-03-01T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-08T12:00",
+"end": "2027-03-08T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-15T12:00",
+"end": "2027-03-15T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261228T180000Z-526557@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-22T12:00",
+"end": "2027-03-22T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526557-diagnostic-radiology-resident-rounds-",
+"desc": "",
 "cost": "",
 "cats": []
 },
@@ -6603,6 +6559,17 @@
 "cats": []
 },
 {
+"uid": "20270120T150000Z-535619@events.ucalgary.ca",
+"title": "Laura Cook, PhD",
+"start": "2027-01-20T09:00",
+"end": "2027-01-20T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535619-laura-cook-phd",
+"desc": "Laura Cook, PhD Department of Microbiology and Immunology University of Melbourne at the Peter Doherty Institute for Infection and Immunity Talk Title: TBA",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270120T180000Z-529990@events.ucalgary.ca",
 "title": "External Speaker Series: Dr. Seth A. Berkowitz, MD, MPH",
 "start": "2027-01-20T12:00",
@@ -7149,6 +7116,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/cumming/tourette-ocd-alberta-network/event/532148-challenging-ocd-cases",
 "desc": "Dr. Iliana Ortega will briefly review the diagnosis and treatment of OCD before offering clinical insights and responses to real-world cases submitted by attendees. This webinar is accredited for MOC credit through the Royal College of Physicians and Surgeons of Canada Maintenance of Certification (MOC) Program. The Tourette OCD Alberta Network is approved by the Canadian Psychological Association to offer continuing education for psychologists. The Tourette OCD Alberta Network maintains responsibility for the program.The CPA's approval of an individual, group, or organization as a CE…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270127T150000Z-535620@events.ucalgary.ca",
+"title": "Parker Volk",
+"start": "2027-01-27T09:00",
+"end": "2027-01-27T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535620-parker-volk",
+"desc": "Parker Volk PhD Student Supervisor: Department of Physiology and Pharmacology Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -7732,6 +7710,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/recovery-community/event/532894-recovery-ally-training",
 "desc": "Recovery Ally Training is a 2-hour session will equip you with the knowledge and tools to support recovery on your campus. It provides you with the essential tools of being a Recovery Ally and deepen your understanding of addiction, recovery, and stigma. In the training we will explore:Models of Addiction All-Pathways Approach to Recovery Recovery Capital Stigma and Bias Collegiate Recovery Practicing Recovery Allyship Please use this link (https://zoom.us/meeting/register/LJjl-HwnRdaqCxVJHdPq9Q) to register!",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270204T003000Z-535610@events.ucalgary.ca",
+"title": "Radiant Creatures: Visions of Beauty and Wonder in Religion, Ecology, and Film",
+"start": "2027-02-03T18:30",
+"end": "2027-02-03T20:00",
+"location": "Calgary Central Library",
+"url": "https://events.ucalgary.ca/live/events/535609-radiant-creatures-visions-of-beauty-and-wonder-in",
+"desc": "The Chair of Christian Thought, University of Calgary, in partnership with the Calgary Public Library and Calgary Interfaith Council, presents The Iwaasa Lecture on Urban Theology: An Evening with Dr. Brett David Potter. The famous astronomer Carl Sagan, in his book Pale Blue Dot, wrote that contemporary science has \"far surpassed religion in delivering awe.\" The immensity and complexity of the universe revealed by scientific inquiry, in which human beings are but a tiny part of a much larger and older cosmic story, informs modern \"deep ecology,\" where human existence is embedded not only in…",
 "cost": "",
 "cats": []
 },
@@ -8568,6 +8557,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/recovery-community/event/535116-roc-talk-rise-father-mentorship-from-hopelessness",
 "desc": "RISE Father Mentorship: From Hopelessness to Hope, Rebuilding Fatherhood Through Recovery Featuring Matthew Branicki, Program Case Manager at the Calgary Dream Centre and Founder of RISE Father Mentorship ROC Talks bring together lived, professional, academic, and community expertise to challenge stigma, broaden understandings of recovery, and build more recovery-supportive communities. What does it mean to rebuild your identity as a father while navigating addiction, recovery, and family reunification? Drawing on his personal recovery journey and professional experience, Matthew Branicki…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270224T180000Z-535599@events.ucalgary.ca",
+"title": "[ONLINE] Trials and triumphs in the development of an AI-first business communication course",
+"start": "2027-02-24T12:00",
+"end": "2027-02-24T13:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/calendar/lcr-workshops/trials-triumphs",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 },
