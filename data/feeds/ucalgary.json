@@ -1,150 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-22T11:35-06:00",
+"fetched": "2026-12-23T11:25-06:00",
 "events": [
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2026-12-22T12:00",
-"end": "2026-12-22T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2026-12-29T12:00",
-"end": "2026-12-29T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-05T12:00",
-"end": "2027-01-05T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-12T12:00",
-"end": "2027-01-12T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-19T12:00",
-"end": "2027-01-19T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-01-26T12:00",
-"end": "2027-01-26T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-02T12:00",
-"end": "2027-02-02T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-09T12:00",
-"end": "2027-02-09T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-16T12:00",
-"end": "2027-02-16T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-02-23T12:00",
-"end": "2027-02-23T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-02T12:00",
-"end": "2027-03-02T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-09T12:00",
-"end": "2027-03-09T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261222T180000Z-526544@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Rounds -",
-"start": "2027-03-16T12:00",
-"end": "2027-03-16T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261223T140000Z-532367@events.ucalgary.ca",
 "title": "CANCELED: Rheumatology Rounds (Hybrid)",
@@ -1345,6 +1202,149 @@
 "cats": []
 },
 {
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2026-12-29T12:00",
+"end": "2026-12-29T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-05T12:00",
+"end": "2027-01-05T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-12T12:00",
+"end": "2027-01-12T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-19T12:00",
+"end": "2027-01-19T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-01-26T12:00",
+"end": "2027-01-26T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-02T12:00",
+"end": "2027-02-02T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-09T12:00",
+"end": "2027-02-09T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-16T12:00",
+"end": "2027-02-16T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-02-23T12:00",
+"end": "2027-02-23T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-02T12:00",
+"end": "2027-03-02T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-09T12:00",
+"end": "2027-03-09T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-16T12:00",
+"end": "2027-03-16T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261229T180000Z-526544@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Rounds -",
+"start": "2027-03-23T12:00",
+"end": "2027-03-23T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526544-diagnostic-radiology-resident-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20261230T060000Z-515664@events.ucalgary.ca",
 "title": "Holiday observance (University closure)",
 "start": "2026-12-30",
@@ -1785,7 +1785,7 @@
 "cats": []
 },
 {
-"uid": "20270105T160000Z-535324@events.ucalgary.ca",
+"uid": "20270105T160000Z-535684@events.ucalgary.ca",
 "title": "Global Experiences Application Advising",
 "start": "2027-01-05T10:00",
 "end": "2027-01-05T11:00",
@@ -1796,7 +1796,7 @@
 "cats": []
 },
 {
-"uid": "20270105T160000Z-535324@events.ucalgary.ca",
+"uid": "20270105T160000Z-535684@events.ucalgary.ca",
 "title": "Global Experiences Application Advising",
 "start": "2027-01-06T10:00",
 "end": "2027-01-06T11:00",
@@ -1807,7 +1807,7 @@
 "cats": []
 },
 {
-"uid": "20270105T160000Z-535324@events.ucalgary.ca",
+"uid": "20270105T160000Z-535684@events.ucalgary.ca",
 "title": "Global Experiences Application Advising",
 "start": "2027-01-07T10:00",
 "end": "2027-01-07T11:00",
@@ -1818,7 +1818,7 @@
 "cats": []
 },
 {
-"uid": "20270105T160000Z-535324@events.ucalgary.ca",
+"uid": "20270105T160000Z-535684@events.ucalgary.ca",
 "title": "Global Experiences Application Advising",
 "start": "2027-01-08T10:00",
 "end": "2027-01-08T11:00",
@@ -3930,7 +3930,7 @@
 "cats": []
 },
 {
-"uid": "20270112T060000Z-535328@events.ucalgary.ca",
+"uid": "20270112T060000Z-535688@events.ucalgary.ca",
 "title": "Global Experiences Deadline",
 "start": "2027-01-12",
 "end": "",
@@ -6152,6 +6152,17 @@
 "cats": []
 },
 {
+"uid": "20270115T193000Z-535707@events.ucalgary.ca",
+"title": "Winter 2027 Tunnel Tour",
+"start": "2027-01-15T13:30",
+"end": "2027-01-15T15:30",
+"location": "International Student Services (MSC 275)",
+"url": "https://events.ucalgary.ca/international-student-services/event/535707-winter-2027-tunnel-tour",
+"desc": "Want to stay away from Calgary's unpredictable weather? Stay comfortable all year round by taking the campus tunnels! Almost every building is connected, so you're safe from every weather possibility imaginable. Come join us at International Student Services (MSC 275) for a tunnel tour around campus!",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270115T203000Z-534799@events.ucalgary.ca",
 "title": "Heart to Heart",
 "start": "2027-01-15T14:30",
@@ -7186,6 +7197,17 @@
 "cats": []
 },
 {
+"uid": "20270127T180000Z-535677@events.ucalgary.ca",
+"title": "Grandmother Tea Ceremony with Elder Kerrie Moore",
+"start": "2027-01-27T12:00",
+"end": "2027-01-27T14:30",
+"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
+"url": "https://events.ucalgary.ca/social-work/event/535677-grandmother-tea-ceremony-with-elder-kerrie-moore",
+"desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270127T193000Z-533856@events.ucalgary.ca",
 "title": "Unwind - Mini Canva Paint",
 "start": "2027-01-27T13:30",
@@ -7472,7 +7494,7 @@
 "cats": []
 },
 {
-"uid": "20270130T160000Z-535329@events.ucalgary.ca",
+"uid": "20270130T160000Z-535683@events.ucalgary.ca",
 "title": "Global Health Case Competition",
 "start": "2027-01-30T10:00",
 "end": "2027-01-30T17:00",
@@ -7714,7 +7736,7 @@
 "cats": []
 },
 {
-"uid": "20270204T003000Z-535610@events.ucalgary.ca",
+"uid": "20270204T003000Z-535709@events.ucalgary.ca",
 "title": "Radiant Creatures: Visions of Beauty and Wonder in Religion, Ecology, and Film",
 "start": "2027-02-03T18:30",
 "end": "2027-02-03T20:00",
@@ -7769,7 +7791,7 @@
 "cats": []
 },
 {
-"uid": "20270204T190000Z-535361@events.ucalgary.ca",
+"uid": "20270204T190000Z-535710@events.ucalgary.ca",
 "title": "Towards Being A Good Relative",
 "start": "2027-02-04T13:00",
 "end": "2027-02-04T15:00",
@@ -8220,6 +8242,17 @@
 "cats": []
 },
 {
+"uid": "20270211T213000Z-534999@events.ucalgary.ca",
+"title": "Alumni Field Trip: Monsters, Giggles and Good Health",
+"start": "2027-02-11T15:30",
+"end": "2027-02-11T18:30",
+"location": "Canyon Meadows Theatre (13226 Macleod Tr. S.E.)",
+"url": "https://events.ucalgary.ca/alumni/event/534999-alumni-field-trip-monsters-giggles-and-good-health",
+"desc": "Bring your family and friends for a screening ofMonsters, Inc.,followed by an engaging presentation from laughter expert Cheryl Oberg on how laughter can reduce stress, strengthenconnectionsand support overall well-being.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270212T180000Z-526439@events.ucalgary.ca",
 "title": "Electricity Centre Research Lunch",
 "start": "2027-02-12T12:00",
@@ -8568,6 +8601,17 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/calendar/lcr-workshops/trials-triumphs",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270224T180000Z-535678@events.ucalgary.ca",
+"title": "Grandmother Tea Ceremony with Elder Kerrie Moore",
+"start": "2027-02-24T12:00",
+"end": "2027-02-24T14:30",
+"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
+"url": "https://events.ucalgary.ca/social-work/event/535678-grandmother-tea-ceremony-with-elder-kerrie-moore",
+"desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
 "cost": "",
 "cats": []
 },
@@ -9463,6 +9507,17 @@
 "cats": []
 },
 {
+"uid": "20270324T180000Z-535689@events.ucalgary.ca",
+"title": "Grandmother Tea Ceremony with Elder Kerrie Moore",
+"start": "2027-03-24T12:00",
+"end": "2027-03-24T14:30",
+"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
+"url": "https://events.ucalgary.ca/social-work/event/535689-grandmother-tea-ceremony-with-elder-kerrie-moore",
+"desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270325T143000Z-532411@events.ucalgary.ca",
 "title": "Online webinar: Concurrent Substance Use and Psychotic Disorders",
 "start": "2027-03-25T08:30",
@@ -10178,6 +10233,17 @@
 "cats": []
 },
 {
+"uid": "20270428T180000Z-535690@events.ucalgary.ca",
+"title": "Grandmother Tea Ceremony with Elder Kerrie Moore",
+"start": "2027-04-28T12:00",
+"end": "2027-04-28T14:30",
+"location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
+"url": "https://events.ucalgary.ca/social-work/event/535690-grandmother-tea-ceremony-with-elder-kerrie-moore",
+"desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270430T131500Z-526468@events.ucalgary.ca",
 "title": "Orthopaedic City-Wide Rounds",
 "start": "2027-04-30T07:15",
@@ -10548,6 +10614,17 @@
 "location": "Health Sciences Centre, Theatre One & Azrieli Atrium",
 "url": "https://events.ucalgary.ca/cumming/surgery/event/surgeons-day",
 "desc": "Save the date for the 45th annual Surgeons' Day Research Symposium.Date: June 18, 2027 Time: 8 a.m. to 4 p.m. Location: Health Sciences Centre, Theatre One & Azrieli Atrium Additional details will be shared as they become available.The Surgeon's Day Research Symposium is an annual event established in 1983. Originally founded to highlight the research activities of residents, it has since evolved and showcases both resident and faculty research.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270621T160000Z-530171@events.ucalgary.ca",
+"title": "Search Strategies for Health and Social Science Reviews",
+"start": "2027-06-21T10:00",
+"end": "2027-06-21T11:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/event/4089103",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 }
