@@ -1,172 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-23T11:25-06:00",
+"fetched": "2026-12-24T11:19-06:00",
 "events": [
-{
-"uid": "20261223T140000Z-532367@events.ucalgary.ca",
-"title": "CANCELED: Rheumatology Rounds (Hybrid)",
-"start": "2026-12-23T08:00",
-"end": "2026-12-23T08:50",
-"location": "Theatre One, HSC, Foothills Campus",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/532367-rheumatology-rounds-hybrid",
-"desc": "Rounds CancelledHappy holidays!",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2026-12-23T12:00",
-"end": "2026-12-23T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2026-12-30T12:00",
-"end": "2026-12-30T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-06T12:00",
-"end": "2027-01-06T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-13T12:00",
-"end": "2027-01-13T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-20T12:00",
-"end": "2027-01-20T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-01-27T12:00",
-"end": "2027-01-27T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-03T12:00",
-"end": "2027-02-03T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-10T12:00",
-"end": "2027-02-10T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-17T12:00",
-"end": "2027-02-17T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-02-24T12:00",
-"end": "2027-02-24T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-03-03T12:00",
-"end": "2027-03-03T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-03-10T12:00",
-"end": "2027-03-10T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T180000Z-526531@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Staff Rounds -",
-"start": "2027-03-17T12:00",
-"end": "2027-03-17T13:00",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261223T200000Z-528507@events.ucalgary.ca",
-"title": "Neurodiversity Support Advising drop-in",
-"start": "2026-12-23T14:00",
-"end": "2026-12-23T16:00",
-"location": "MacEwan Student Centre 450",
-"url": "https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in",
-"desc": "WHAT: One-to-one info & supports with a Neurodiversity Support Advisor (NSA).WHY: Ask questions, access neuro-affirming care, get connected to helpful resources.WHERE: Sensory-Friendly Student Lounge, office (MSC 450A).WHEN: Mondays, Wednesdays. 2:00pm - 4:00pm. (OPEN Fall and Winter terms. CLOSED Spring and Summer terms.)HOW: Come by & sign up for a 20 minute session.",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261224T140000Z-533330@events.ucalgary.ca",
 "title": "CANCELED: Renal Rounds (Hybrid)",
@@ -1367,6 +1202,149 @@
 "cats": []
 },
 {
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2026-12-30T12:00",
+"end": "2026-12-30T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-06T12:00",
+"end": "2027-01-06T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-13T12:00",
+"end": "2027-01-13T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-20T12:00",
+"end": "2027-01-20T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-01-27T12:00",
+"end": "2027-01-27T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-03T12:00",
+"end": "2027-02-03T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-10T12:00",
+"end": "2027-02-10T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-17T12:00",
+"end": "2027-02-17T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-02-24T12:00",
+"end": "2027-02-24T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-03T12:00",
+"end": "2027-03-03T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-10T12:00",
+"end": "2027-03-10T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-17T12:00",
+"end": "2027-03-17T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261230T180000Z-526531@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Staff Rounds -",
+"start": "2027-03-24T12:00",
+"end": "2027-03-24T13:00",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526531-diagnostic-radiology-staff-rounds-",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20261231T060000Z-515664@events.ucalgary.ca",
 "title": "Holiday observance (University closure)",
 "start": "2026-12-31",
@@ -1406,6 +1384,28 @@
 "end": "",
 "location": "",
 "url": "https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270104T060000Z-535788@events.ucalgary.ca",
+"title": "Block Week",
+"start": "2027-01-04",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535788-block-week",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270104T060000Z-535789@events.ucalgary.ca",
+"title": "Last day to drop a Block Week course",
+"start": "2027-01-04",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535789-last-day-to-drop-a-block-week-course",
 "desc": "Winter 2027",
 "cost": "",
 "cats": []
@@ -1785,43 +1785,21 @@
 "cats": []
 },
 {
+"uid": "20270105T060000Z-535788@events.ucalgary.ca",
+"title": "Block Week",
+"start": "2027-01-05",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535788-block-week",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270105T160000Z-535684@events.ucalgary.ca",
 "title": "Global Experiences Application Advising",
 "start": "2027-01-05T10:00",
 "end": "2027-01-05T11:00",
-"location": "SB101",
-"url": "https://events.ucalgary.ca/live/events/535205-global-experiences-application-advising",
-"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270105T160000Z-535684@events.ucalgary.ca",
-"title": "Global Experiences Application Advising",
-"start": "2027-01-06T10:00",
-"end": "2027-01-06T11:00",
-"location": "SB101",
-"url": "https://events.ucalgary.ca/live/events/535205-global-experiences-application-advising",
-"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270105T160000Z-535684@events.ucalgary.ca",
-"title": "Global Experiences Application Advising",
-"start": "2027-01-07T10:00",
-"end": "2027-01-07T11:00",
-"location": "SB101",
-"url": "https://events.ucalgary.ca/live/events/535205-global-experiences-application-advising",
-"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20270105T160000Z-535684@events.ucalgary.ca",
-"title": "Global Experiences Application Advising",
-"start": "2027-01-08T10:00",
-"end": "2027-01-08T11:00",
 "location": "SB101",
 "url": "https://events.ucalgary.ca/live/events/535205-global-experiences-application-advising",
 "desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
@@ -2467,6 +2445,17 @@
 "cats": []
 },
 {
+"uid": "20270106T060000Z-535788@events.ucalgary.ca",
+"title": "Block Week",
+"start": "2027-01-06",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535788-block-week",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270106T143000Z-533697@events.ucalgary.ca",
 "title": "WRC Peer Helper Application Deadline",
 "start": "2027-01-06T08:30",
@@ -2485,6 +2474,39 @@
 "location": "HSC 1405A",
 "url": "https://events.ucalgary.ca/irn/event/531257-tba",
 "desc": "TBA",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T160000Z-535325@events.ucalgary.ca",
+"title": "Global Experiences Application Advising",
+"start": "2027-01-06T10:00",
+"end": "2027-01-06T11:00",
+"location": "SB101",
+"url": "https://events.ucalgary.ca/live/events/535206-global-experiences-application-advising",
+"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T160000Z-535325@events.ucalgary.ca",
+"title": "Global Experiences Application Advising",
+"start": "2027-01-07T10:00",
+"end": "2027-01-07T11:00",
+"location": "SB101",
+"url": "https://events.ucalgary.ca/live/events/535206-global-experiences-application-advising",
+"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270106T160000Z-535325@events.ucalgary.ca",
+"title": "Global Experiences Application Advising",
+"start": "2027-01-08T10:00",
+"end": "2027-01-08T11:00",
+"location": "SB101",
+"url": "https://events.ucalgary.ca/live/events/535206-global-experiences-application-advising",
+"desc": "January 12 is the deadline to apply for Fall 2027/Winter 2028 semester exchanges (https://signaturelearning.ucalgary.ca/exchange-programs), as well as the last remaining seats on Spring/Summer 2027 Global Classrooms (https://signaturelearning.ucalgary.ca/global/classroom). Want to apply for a global experience? Do you have any last-minute questions about your application? Drop in for advising over Block Week! Monday January 4: office closedOur advisors will be responding to emails sent over the winter break. Tuesday January 5: drop-in advising at SB 101, 10am-3pm10am-12:30pm: advisors for…",
 "cost": "",
 "cats": []
 },
@@ -3072,6 +3094,17 @@
 "cats": []
 },
 {
+"uid": "20270107T060000Z-535788@events.ucalgary.ca",
+"title": "Block Week",
+"start": "2027-01-07",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535788-block-week",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270107T153000Z-532842@events.ucalgary.ca",
 "title": "[ONLINE] Beyond the Desktop: Advance your research with Supercomputers",
 "start": "2027-01-07T09:30",
@@ -3387,6 +3420,28 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/calendar/lcr-workshops/2026nvivo",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270108T060000Z-535788@events.ucalgary.ca",
+"title": "Block Week",
+"start": "2027-01-08",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535788-block-week",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270108T060000Z-535790@events.ucalgary.ca",
+"title": "Last day to withdraw from a Block Week course",
+"start": "2027-01-08",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535790-last-day-to-withdraw-from-a-block-week-course",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -3743,6 +3798,28 @@
 "cats": []
 },
 {
+"uid": "20270110T060000Z-535791@events.ucalgary.ca",
+"title": "Last day to join a Winter Term course waitlist",
+"start": "2027-01-10",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535791-last-day-to-join-a-winter-term-course-waitlist",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270111T060000Z-535792@events.ucalgary.ca",
+"title": "First day of Winter classes",
+"start": "2027-01-11",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535792-first-day-of-winter-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270111T060000Z-533726@events.ucalgary.ca",
 "title": "Teaching and Learning Online",
 "start": "2027-01-11",
@@ -3930,7 +4007,7 @@
 "cats": []
 },
 {
-"uid": "20270112T060000Z-535688@events.ucalgary.ca",
+"uid": "20270112T060000Z-535328@events.ucalgary.ca",
 "title": "Global Experiences Deadline",
 "start": "2027-01-12",
 "end": "",
@@ -4157,6 +4234,17 @@
 "location": "White Buffalo Lodge (EDT 314)",
 "url": "https://events.ucalgary.ca/live/events/485400-land-acknowledgement-workshop",
 "desc": "The Land Acknowledgment workshop is an opportunity for UCalgary campus community to come together and learn how to develop a meaningful Land Acknowledgment. Workshop participants will learn the history of how Land Acknowledgments came to be in Academia, how to pronounce the Indigenous Languages in the Territorial Land Acknowledgment, how Indigenous People acknowledge the land, tips and tricks and time for questions and answers. Participants will increase their knowledge of Indigenous peoples, cultures and history in Treaty 7 and will gain more confidence in acknowledging the land in a…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270113T124500Z-535856@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-01-13T06:45",
+"end": "2027-01-13T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/jan-surgical-quality-council-session",
+"desc": "The January Surgical Quality Council session features guest presenter Dr. Peter Lewkonia, presenting on \"Large language learning models for case identification.\"",
 "cost": "",
 "cats": []
 },
@@ -5371,6 +5459,17 @@
 "cats": []
 },
 {
+"uid": "20270114T060000Z-535793@events.ucalgary.ca",
+"title": "Spring/Summer Term course schedule available to view",
+"start": "2027-01-14",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535793-springsummer-term-course-schedule-available-to",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270114T140000Z-535318@events.ucalgary.ca",
 "title": "Renal Rounds (Hybrid)",
 "start": "2027-01-14T08:00",
@@ -5664,6 +5763,28 @@
 "location": "Vitruvian Space (DC 12) - Firmitas B",
 "url": "https://events.ucalgary.ca/live/events/534813-catholic-mass",
 "desc": "All are welcome to the weekday celebration of the Holy Mass where Catholics gather to observe their ritual of worship of God. This is a drop-in event, so come as you are and you will be welcomed. Join Fr. Troy Nguyen for Catholic Mass in the Vitruvian Space every Thursday at 4:00 pm. The Vitruvian Space (DC 12) is located inside the Dining Centre building on the lower floor.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270115T060000Z-535795@events.ucalgary.ca",
+"title": "Alberta Student Aid Awards application closes (Winter disbursement)",
+"start": "2027-01-15",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535795-alberta-student-aid-awards-application-closes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270115T060000Z-535794@events.ucalgary.ca",
+"title": "Deadline to apply for Winter conferral of degree",
+"start": "2027-01-15",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535794-deadline-to-apply-for-winter-conferral-of-degree",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -6306,6 +6427,17 @@
 "cats": []
 },
 {
+"uid": "20270118T060000Z-535796@events.ucalgary.ca",
+"title": "All waitlists cleared (purge)",
+"start": "2027-01-18",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535796-all-waitlists-cleared-purge",
+"desc": "Course enrolment becomes first-come, first-served. Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270118T160000Z-532413@events.ucalgary.ca",
 "title": "Getting Started with Systematic and Scoping Reviews",
 "start": "2027-01-18T10:00",
@@ -6576,7 +6708,7 @@
 "end": "2027-01-20T10:00",
 "location": "HSC 1405A",
 "url": "https://events.ucalgary.ca/irn/event/535619-laura-cook-phd",
-"desc": "Laura Cook, PhD Department of Microbiology and Immunology University of Melbourne at the Peter Doherty Institute for Infection and Immunity Talk Title: TBA",
+"desc": "IRN Seminar SeriesLaura Cook, PhD Department of Microbiology and Immunology University of Melbourne at the Peter Doherty Institute for Infection and Immunity Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -6687,6 +6819,17 @@
 "location": "Banff Park Lodge, 222 Lynx Street, Banff AB",
 "url": "https://events.ucalgary.ca/cumming/cme-pd/event/enpc-2027",
 "desc": "Registration is closed as the course is now full. Please contact cmereg@ucalgary.ca (mailto:cmereg@ucalgary.ca) to have your name added to a wait list in case of a cancellation.COURSE OVERVIEWEmergency NursingPediatricCourse is widely recognized by hospitals and trauma centers worldwide, this course, taught by qualified nurses, delivers the knowledge, critical thinking skills and application-based training needed to keep trauma patients safe and improve outcomes.Click here to view the course program (https://ecme.ucalgary.ca/programs/banff-enpc-2027/)LEARNING OBJECTIVESAt the end of this…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270121T060000Z-535797@events.ucalgary.ca",
+"title": "Last day to drop a Winter class without financial penalty",
+"start": "2027-01-21",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535797-last-day-to-drop-a-winter-class-without-financial",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -6852,6 +6995,17 @@
 "location": "Banff Park Lodge, 222 Lynx Street, Banff AB",
 "url": "https://events.ucalgary.ca/cumming/cme-pd/event/enpc-2027",
 "desc": "Registration is closed as the course is now full. Please contact cmereg@ucalgary.ca (mailto:cmereg@ucalgary.ca) to have your name added to a wait list in case of a cancellation.COURSE OVERVIEWEmergency NursingPediatricCourse is widely recognized by hospitals and trauma centers worldwide, this course, taught by qualified nurses, delivers the knowledge, critical thinking skills and application-based training needed to keep trauma patients safe and improve outcomes.Click here to view the course program (https://ecme.ucalgary.ca/programs/banff-enpc-2027/)LEARNING OBJECTIVESAt the end of this…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270122T060000Z-535798@events.ucalgary.ca",
+"title": "Last day to add/swap a Winter course",
+"start": "2027-01-22",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535798-last-day-to-addswap-a-winter-course",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -7137,7 +7291,7 @@
 "end": "2027-01-27T10:00",
 "location": "HSC 1405A",
 "url": "https://events.ucalgary.ca/irn/event/535620-parker-volk",
-"desc": "Parker Volk PhD Student Supervisor: Department of Physiology and Pharmacology Talk Title: TBA",
+"desc": "IRN Seminar SeriesParker VolkPhD Student Supervisor: Dr. Derek McKay Department of Physiology and Pharmacology Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -7417,6 +7571,50 @@
 "cats": []
 },
 {
+"uid": "20270129T060000Z-535800@events.ucalgary.ca",
+"title": "Last day to enrol in a Winter payment plan",
+"start": "2027-01-29",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535800-last-day-to-enrol-in-a-winter-payment-plan",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270129T060000Z-535802@events.ucalgary.ca",
+"title": "Last day to opt in for UPass",
+"start": "2027-01-29",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535802-last-day-to-opt-in-for-upass",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270129T060000Z-535801@events.ucalgary.ca",
+"title": "Last day to submit third party sponsorship applications",
+"start": "2027-01-29",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535801-last-day-to-submit-third-party-sponsorship",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270129T060000Z-535799@events.ucalgary.ca",
+"title": "Tuition and fee payment deadline",
+"start": "2027-01-29",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535799-tuition-and-fee-payment-deadline",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270129T160000Z-528990@events.ucalgary.ca",
 "title": "An Introduction to Creating Effective Prompts using GenAI",
 "start": "2027-01-29T10:00",
@@ -7655,6 +7853,17 @@
 "location": "Eckhardt-Gramatté Hall, Rozsa Centre",
 "url": "https://events.ucalgary.ca/live/events/520410-ucalgary-orchestra-wind-ensemble",
 "desc": "Join the UCalgary Orchestra and Wind Ensemble for an evening of music with a rich and diverse program, ranging from classic masterpieces to contemporary compositions. Part of the Claim Your Seat (https://arts.ucalgary.ca/creative-performing-arts/news-and-events/school-events/claim-your-seat) program. UCalgary students can request their free ticket in-person at the box office or online, limited quantity available! UCalgary employees and alumni receive 50% off for themselves and one guest.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270203T150000Z-535824@events.ucalgary.ca",
+"title": "Nazanin Arjomand Fard, PhD",
+"start": "2027-02-03T09:00",
+"end": "2027-02-03T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535824-nazanin-arjomand-fard-phd",
+"desc": "IRN Seminar SeriesNazanin Arjomand Fard, PhD Postdoctoral Fellow Supervisor: Dr. Kathy McCoy Department of Physiology and Pharmacology Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -8077,6 +8286,17 @@
 "cats": []
 },
 {
+"uid": "20270210T124500Z-535857@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-02-10T06:45",
+"end": "2027-02-10T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/feb-surgical-quality-council-session",
+"desc": "The February Surgical Quality Council session features guest speaker Dr. Karim Manji, who will present on \"Remote patient monitoring program and diabetic foot work.\"",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270210T143000Z-532159@events.ucalgary.ca",
 "title": "Selective Mutism: Diagnosis and Treatment",
 "start": "2027-02-10T08:30",
@@ -8084,6 +8304,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/cumming/tourette-ocd-alberta-network/event/532159-selective-mutism-diagnosis-and-treatment",
 "desc": "Dr. Andrea Bliss will provide an overview of selective mutism, including key considerations in diagnosis and evidence-based approaches to treatment. This webinar is accredited for MOC credit through the Royal College of Physicians and Surgeons of Canada Maintenance of Certification (MOC) Program. The Tourette OCD Alberta Network is approved by the Canadian Psychological Association to offer continuing education for psychologists. The Tourette OCD Alberta Network maintains responsibility for the program.The CPA's approval of an individual, group, or organization as a CE Sponsor or Provider is…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270210T150000Z-535826@events.ucalgary.ca",
+"title": "Spencer Abbott",
+"start": "2027-02-10T09:00",
+"end": "2027-02-10T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535826-spencer-abbott",
+"desc": "IRN Seminar SeriesSpencer Abbott PhD Student Supervisor: Dr. Kathy McCoy Department of Physiology and Pharmacology Talk Title: TBD",
 "cost": "",
 "cats": []
 },
@@ -8330,6 +8561,50 @@
 "cats": []
 },
 {
+"uid": "20270213T060000Z-535803@events.ucalgary.ca",
+"title": "Winter Conferral of Degree",
+"start": "2027-02-13",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535803-winter-conferral-of-degree",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270214T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-14",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270215T060000Z-535805@events.ucalgary.ca",
+"title": "Family Day (university closure)",
+"start": "2027-02-15",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535805-family-day-university-closure",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270215T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-15",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270216T060000Z-534041@events.ucalgary.ca",
 "title": "Philosophy Statements and Teaching Dossiers",
 "start": "2027-02-16",
@@ -8337,6 +8612,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/taylor-institute/event/534041-philosophy-statements-and-teaching-dossiers",
 "desc": "This badge provides participants with the opportunity to integrate their understanding about teaching and learning into a portfolio format known as a teaching dossier.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270216T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-16",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -8363,6 +8649,17 @@
 "cats": []
 },
 {
+"uid": "20270217T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-17",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270217T140000Z-535008@events.ucalgary.ca",
 "title": "AI in Medicine Symposium: Agents & Agency",
 "start": "2027-02-17T08:00",
@@ -8370,6 +8667,17 @@
 "location": "HMRB G43A",
 "url": "https://www.eventbrite.com/e/ai-in-medicine-symposium-agents-agency-registration-1997777004800?aff=oddtdtcreator",
 "desc": "This workshop will provide an overview of health policy and strategies to influence health policy to clinicians and researchers. We will use case examples to understand the process of actioning research and practice, including the use of op-eds and policy briefs.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270217T150000Z-535828@events.ucalgary.ca",
+"title": "Armaan Mohan",
+"start": "2027-02-17T09:00",
+"end": "2027-02-17T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535828-armaan-mohan",
+"desc": "IRN Seminar SeriesArmaan Mohan PhD Student Supervisor: Drs. Tim Shutt and Derek McKay Department of Medical Genetics and Physiology and Pharmacology Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -8418,6 +8726,17 @@
 "cats": []
 },
 {
+"uid": "20270218T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-18",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270218T143000Z-532410@events.ucalgary.ca",
 "title": "Online webinar: Eating Disorders",
 "start": "2027-02-18T08:30",
@@ -8462,6 +8781,17 @@
 "cats": []
 },
 {
+"uid": "20270219T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-19",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270219T131500Z-526465@events.ucalgary.ca",
 "title": "Orthopaedic City-Wide Rounds",
 "start": "2027-02-19T07:15",
@@ -8484,6 +8814,17 @@
 "cats": []
 },
 {
+"uid": "20270220T060000Z-535804@events.ucalgary.ca",
+"title": "Term Break (no classes)",
+"start": "2027-02-20",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535804-term-break-no-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270222T210000Z-532143@events.ucalgary.ca",
 "title": "Alumni Career Workshop: Resumé Resources",
 "start": "2027-02-22T15:00",
@@ -8502,6 +8843,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/event/524633-choms-dr-des-pauline-mcdonald-hunt",
 "desc": "\"Rationing Caesarian Birth: A Critical Examination of the Data and Discourse Constructing Maternity Services Policy and Practice in England\"",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270223T060000Z-535808@events.ucalgary.ca",
+"title": "Spring/Summer Term course registration for continuing students",
+"start": "2027-02-23",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535808-springsummer-term-course-registration-for",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -8546,6 +8898,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/admin/event/531696-giving-day-2027-champion-webinar",
 "desc": "UCalgary Giving Day returns from April 13-22, 2027. Join us to learn how you can be a UCalgary Giving Day Champion! This session will equip you with everything you need to rally support, maximize impact, and promote the causes you care about. What we'll cover:Overview of UCalgary Giving Day 2027Matching and Challenge Funds AvailableGiving Day Champion ToolkitAdvocacy Best PracticesLive Q&A",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270224T150000Z-535830@events.ucalgary.ca",
+"title": "Rebecca Jeffery, PhD",
+"start": "2027-02-24T09:00",
+"end": "2027-02-24T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535830-rebecca-jeffery-phd",
+"desc": "IRN Seminar SeriesRebecca Jeffery Postdoctoral Fellow Supervisor: Dr. Kathy McCoy Department of Physiology and Pharmacology",
 "cost": "",
 "cats": []
 },
@@ -8792,6 +9155,28 @@
 "cats": []
 },
 {
+"uid": "20270301T060000Z-535814@events.ucalgary.ca",
+"title": "Continuing undergraduate student awards application opens",
+"start": "2027-03-01",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535814-continuing-undergraduate-student-awards",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270301T060000Z-535815@events.ucalgary.ca",
+"title": "High School Awards application closes",
+"start": "2027-03-01",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535815-high-school-awards-application-closes",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270301T180000Z-532133@events.ucalgary.ca",
 "title": "Alumni Career Workshop: Career Planning",
 "start": "2027-03-01T12:00",
@@ -8814,6 +9199,17 @@
 "cats": []
 },
 {
+"uid": "20270302T060000Z-535816@events.ucalgary.ca",
+"title": "Fall 2027/Winter 2028 course schedule available to view",
+"start": "2027-03-02",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535816-fall-2027winter-2028-course-schedule-available-to",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270302T150000Z-524962@events.ucalgary.ca",
 "title": "Research Update Seminar Series",
 "start": "2027-03-02T09:00",
@@ -8832,6 +9228,17 @@
 "location": "Zoom Webinar",
 "url": "https://events.ucalgary.ca/social-work/event/532398-2027-fsw-research-symposium-online",
 "desc": "Join us online for the annual Faculty of Social Work Research Symposium:In Troubling Times: Action-Oriented Social Work Research for ChangeOnline Panel Discussions -Tentative schedule8:30 a.m. - 9:00 a.m. Welcome / Opening / Blessing9:00 a.m. - 11:00 a.m. Keynote address by Canada Research Chair (CRC) Dr. Marlyn Bennett, followed by a moderated panel on research methods that advance action-oriented Social Work research11 a.m. noon Student-led research presentationsNoon Online event closing Register below to receive the Zoom link, which will be emailed to registrants closer to the event…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270303T150000Z-535832@events.ucalgary.ca",
+"title": "Stephanie Sayson, PhD",
+"start": "2027-03-03T09:00",
+"end": "2027-03-03T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535832-stephanie-sayson-phd",
+"desc": "IRN Seminar SeriesStephanie Sayson, PhD Postdoctoral Fellow Supervisor: Dr. Shan Liao Department of Microbiology, Immunology, and Infectious Diseases Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -8909,6 +9316,17 @@
 "location": "Life Design Hub (MSC 171)",
 "url": "https://events.ucalgary.ca/live/events/534165-advanced-job-search-strategies",
 "desc": "Discover actionable job search strategies that go beyond job boards to help you uncover hidden opportunities and build meaningful connections. Learn how to research employers, network effectively, manage your search strategically, and understand when and how to ask for referrals.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270304T223000Z-535845@events.ucalgary.ca",
+"title": "Surgery Business Meeting",
+"start": "2027-03-04T16:30",
+"end": "2027-03-04T17:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/march-surgery-business-meeting",
+"desc": "Join us for the Department of Surgery Business Meeting, where department leadership will share updates on current activities and priorities. All faculty are encouraged to attend.",
 "cost": "",
 "cats": []
 },
@@ -9012,6 +9430,17 @@
 "cats": []
 },
 {
+"uid": "20270309T060000Z-535817@events.ucalgary.ca",
+"title": "Spring/Summer Term course registration opens for Open Studies students",
+"start": "2027-03-09",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535817-springsummer-term-course-registration-opens-for",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270309T150000Z-524963@events.ucalgary.ca",
 "title": "Cardiovascular Journal Club",
 "start": "2027-03-09T09:00",
@@ -9023,6 +9452,17 @@
 "cats": []
 },
 {
+"uid": "20270310T124500Z-535858@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-03-10T06:45",
+"end": "2027-03-10T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/mar-surgical-quality-council-session",
+"desc": "The March Surgical Quality Council session features guest speaker Dr. Mary Brindle, who will present on \"Intrapleural DNase and tissue plasminogen activator in pediatric empyema (DTPA trial).\"",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270310T143000Z-532271@events.ucalgary.ca",
 "title": "Challenging Tourette Syndrome Cases",
 "start": "2027-03-10T08:30",
@@ -9030,6 +9470,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/cumming/tourette-ocd-alberta-network/event/532271-challenging-tourette-syndrome-cases",
 "desc": "Dr. Tamara Pringsheim will explore the role of psychoeducation in ADHD care, highlighting key concepts, evidence-informed approaches, and practical strategies to support patients and their families in understanding and managing ADHD. This webinar is accredited for MOC credit through the Royal College of Physicians and Surgeons of Canada Maintenance of Certification (MOC) Program. The Tourette OCD Alberta Network is approved by the Canadian Psychological Association to offer continuing education for psychologists. The Tourette OCD Alberta Network maintains responsibility for the program.The…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270310T150000Z-535834@events.ucalgary.ca",
+"title": "Faith Regnier",
+"start": "2027-03-10T09:00",
+"end": "2027-03-10T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535834-faith-regnier",
+"desc": "IRN Seminar Series Faith Regnier MSc Student Supervisors: Drs. Yasmin Nasser & Braedon McDonald Department of Medicine Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -9265,6 +9716,17 @@
 "cats": []
 },
 {
+"uid": "20270317T150000Z-535836@events.ucalgary.ca",
+"title": "Naomi Chege",
+"start": "2027-03-17T09:00",
+"end": "2027-03-17T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535836-naomi-chege",
+"desc": "IRN Seminar SeriesNaomi Chege PhD Student Supervisor: Department of Talk Title: TBA",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270317T180000Z-529643@events.ucalgary.ca",
 "title": "Wednesday Seminar - Zhihao Wang",
 "start": "2027-03-17T12:00",
@@ -9463,6 +9925,17 @@
 "cats": []
 },
 {
+"uid": "20270323T060000Z-535818@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-03-23",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535818-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270323T150000Z-524965@events.ucalgary.ca",
 "title": "Cardiovascular Journal Club",
 "start": "2027-03-23T09:00",
@@ -9481,6 +9954,28 @@
 "location": "Eckhardt-Gramatté Hall, Rozsa Centre",
 "url": "https://events.ucalgary.ca/live/events/520414-ucalgary-brass-percussion-ensembles",
 "desc": "Join the UCalgary Brass & Percussion Ensemble for an evening of compelling music that showcases the talent of our dedicated musicians. This highly-skilled group of students demonstrates their expertise across a wide range of musical styles, from classical pieces to innovative contemporary works.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270324T060000Z-535818@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-03-24",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535818-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270324T150000Z-535837@events.ucalgary.ca",
+"title": "Priti Yadav",
+"start": "2027-03-24T09:00",
+"end": "2027-03-24T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535837-priti-yadav",
+"desc": "IRN Seminar SeriesPriti Yadav PhD Student Supervisor: Dr. Kris Chadee Department of Microbiology, Immunology and Infectious Diseases Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -9562,6 +10057,39 @@
 "cats": []
 },
 {
+"uid": "20270326T060000Z-535820@events.ucalgary.ca",
+"title": "Good Friday (university closure)",
+"start": "2027-03-26",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535820-good-friday-university-closure",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270329T060000Z-535821@events.ucalgary.ca",
+"title": "Easter Monday (university closure)",
+"start": "2027-03-29",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535821-easter-monday-university-closure",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270330T060000Z-535819@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-03-30",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535819-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270330T150000Z-524966@events.ucalgary.ca",
 "title": "Research Update Seminar Series",
 "start": "2027-03-30T09:00",
@@ -9606,6 +10134,39 @@
 "cats": []
 },
 {
+"uid": "20270331T060000Z-535822@events.ucalgary.ca",
+"title": "Deadline to apply for Spring Graduation",
+"start": "2027-03-31",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535822-deadline-to-apply-for-spring-graduation",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270331T060000Z-535819@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-03-31",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535819-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270331T150000Z-535838@events.ucalgary.ca",
+"title": "Sydney Comfort",
+"start": "2027-03-31T09:00",
+"end": "2027-03-31T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535838-sydney-comfort",
+"desc": "IRN Seminar SeriesSydney Comfort MSc Student Supervisor: Dr. Kathy McCoy Department of Physiology and Pharmacology Talk Title: TBA",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270331T180000Z-520869@events.ucalgary.ca",
 "title": "UCalgary Chamber Music Ensembles",
 "start": "2027-03-31T12:00",
@@ -9624,6 +10185,28 @@
 "location": "SS 423",
 "url": "https://events.ucalgary.ca/arts/economics/event/524472-wednesday-seminar-lukas-rodrian",
 "desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270401T060000Z-535819@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-04-01",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535819-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270401T060000Z-535823@events.ucalgary.ca",
+"title": "Registration opens for Spring Term payment plans",
+"start": "2027-04-01",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535823-registration-opens-for-spring-term-payment-plans",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -9668,6 +10251,17 @@
 "location": "Eckhardt-Gramatté Hall, Rozsa Centre",
 "url": "https://events.ucalgary.ca/live/events/520429-ucalgary-symphonic-band",
 "desc": "Dive into the musical brilliance of the UCalgary Symphonic Band! Discover an eclectic mix of classical and contemporary pieces, expertly performed by our dedicated student musicians. This event will be livestreamed on the School of Creative and Performing Arts YouTube channel. Part of the Claim Your Seat (https://arts.ucalgary.ca/creative-performing-arts/news-and-events/school-events/claim-your-seat) program. UCalgary students can request their free ticket in-person at the box office or online, limited quantity available! UCalgary employees and alumni receive 50% off for themselves and one…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270402T060000Z-535819@events.ucalgary.ca",
+"title": "Fall/Winter Term course registration for continuing students (enrolment start times vary)",
+"start": "2027-04-02",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535819-fallwinter-term-course-registration-for-continuing",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -9771,6 +10365,17 @@
 "cats": []
 },
 {
+"uid": "20270406T060000Z-535825@events.ucalgary.ca",
+"title": "Fall 2027/Winter 2028 registration begins for continuing graduate students",
+"start": "2027-04-06",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535825-fall-2027winter-2028-registration-begins-for",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270406T143000Z-528892@events.ucalgary.ca",
 "title": "Late-Career Day (In-Person)",
 "start": "2027-04-06T08:30",
@@ -9811,6 +10416,28 @@
 "location": "Eckhardt-Gramatté Hall, Rozsa Centre",
 "url": "https://events.ucalgary.ca/live/events/520427-ucalgary-chamber-music-ensembles",
 "desc": "The Chamber Music Program presents a concert of dynamic music for chamber ensembles comprised of some of the finest repertoire for strings, winds, and piano. Graduate and undergraduate performers collaborate together in small ensembles, with performances featuring musical excellence, friendship, and collective expression of repertoire across the ages.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270407T150000Z-535839@events.ucalgary.ca",
+"title": "Paige Robertson",
+"start": "2027-04-07T09:00",
+"end": "2027-04-07T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535839-paige-robertson",
+"desc": "IRN Seminar Series Paige Robertson MSc Student Supervisor: Department of Talk Title: TBA",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270407T150000Z-535840@events.ucalgary.ca",
+"title": "Jaida Fuder",
+"start": "2027-04-07T09:00",
+"end": "2027-04-07T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535840-jaida-fuder",
+"desc": "IRN Seminar SeriesJaida Fuder MSc Student Supervisor: Dr. Braedon McDonald Department of Critical Care Medicine Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -9958,6 +10585,28 @@
 "cats": []
 },
 {
+"uid": "20270413T060000Z-535829@events.ucalgary.ca",
+"title": "Last day of Winter classes",
+"start": "2027-04-13",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535829-last-day-of-winter-classes",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270413T060000Z-535827@events.ucalgary.ca",
+"title": "Last day to withdraw from a Winter course",
+"start": "2027-04-13",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535827-last-day-to-withdraw-from-a-winter-course",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270413T150000Z-524968@events.ucalgary.ca",
 "title": "Research Update Seminar Series",
 "start": "2027-04-13T09:00",
@@ -9976,6 +10625,39 @@
 "location": "University of Calgary",
 "url": "https://events.ucalgary.ca/live/events/533350-ucalgarystrong-festival-2027",
 "desc": "Join the biggest celebration on campus Since 2015, UCalgaryStrong Festival, or Festival for short, has brought the campus community together every year to celebrate the last day of classes, giving students a chance to unwind and have fun before the exam season begins. Festival is free to attend, and includes activities for everyone to enjoy, like live music, dancing, games, photo booths, free food and much more. If you're looking for a fun-filled day of activity on the last day of classes, the UCalgaryStrong Festival is where you want to be! Check the website…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270414T124500Z-535859@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-04-14T06:45",
+"end": "2027-04-14T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/apr-surgical-quality-council-session",
+"desc": "The April Surgical Quality Council session features guest speaker Dr. Miller Smith, who will provide an update from the Section of Oral and Maxillofacial Surgery.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270414T150000Z-535841@events.ucalgary.ca",
+"title": "Julia Willson",
+"start": "2027-04-14T09:00",
+"end": "2027-04-14T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535841-julia-willson",
+"desc": "IRN Seminar SeriesJulia Willson MSc Student Supervisor: Dr. Katharina Lahl Department of Microbiology, Immunology and Infectious Diseases Talk Title: TBA",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270414T150000Z-535842@events.ucalgary.ca",
+"title": "Dasiel Castellanos Perez",
+"start": "2027-04-14T09:00",
+"end": "2027-04-14T10:00",
+"location": "HSC 1405A",
+"url": "https://events.ucalgary.ca/irn/event/535842-dasiel-castellanos-perez",
+"desc": "IRN Seminar Series Dasiel Castellanos Perez MSc Student Supervisor: Dr. Katharina Lahl Department of Microbiology, Immunology and Infectious Diseases Talk Title: TBA",
 "cost": "",
 "cats": []
 },
@@ -10020,6 +10702,17 @@
 "location": "International Student Services (MSC 275)",
 "url": "https://events.ucalgary.ca/international-student-services/event/526416-ask-an-advisor-post-graduation-work-permit-pgwp",
 "desc": "This group advising session provides an opportunity for students to ask questions about applying for a post-graduation work permit (PGWP), including required documents, application timelines, eligibility requirements, and common application considerations. Students are encouraged to participate and learn from the questions raised by other participants during the session. No formal presentation will be provided. The format of this session is group advising. Students are encouraged to review the information available on the ISS website…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270416T060000Z-535831@events.ucalgary.ca",
+"title": "Start of Winter Term final exams",
+"start": "2027-04-16",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535831-start-of-winter-term-final-exams",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -10178,6 +10871,17 @@
 "cats": []
 },
 {
+"uid": "20270427T060000Z-535833@events.ucalgary.ca",
+"title": "End of Winter Term final exams",
+"start": "2027-04-27",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535833-end-of-winter-term-final-exams",
+"desc": "Winter 2027",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270427T150000Z-524970@events.ucalgary.ca",
 "title": "Research Update Seminar Series",
 "start": "2027-04-27T09:00",
@@ -10240,6 +10944,17 @@
 "location": "Kiipitakyoyis, Grandmother's Lodge, Faculty of Social Work, MT 330",
 "url": "https://events.ucalgary.ca/social-work/event/535690-grandmother-tea-ceremony-with-elder-kerrie-moore",
 "desc": "Grandmother Tea Ceremony with Elder Kerrie Moore-Honouring Women and Female-Identifying Individuals in Our Communities Once a month, Kiipitakyoyis, Grandmother's Lodge with the Faculty of Social Work, in partnership with Writing Symbols Lodge, invites female-identifying individuals from the campus community and beyond, to honour their strength and celebrate their important roles in our communities, with a traditional Cree Grandmother Tea Ceremony. This tea ceremony involves song, smudging, drumming and prayer, and is facilitated by Cree Métis Elder Kerrie Moore, Kiipitakyoyis Lodge Elder and…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270430T060000Z-535835@events.ucalgary.ca",
+"title": "End of term",
+"start": "2027-04-30",
+"end": "",
+"location": "",
+"url": "https://events.ucalgary.ca/registrar/event/535835-end-of-term",
+"desc": "Winter 2027",
 "cost": "",
 "cats": []
 },
@@ -10361,6 +11076,17 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/event/4089101",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270512T124500Z-535860@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-05-12T06:45",
+"end": "2027-05-12T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/may-surgical-quality-council-session",
+"desc": "The May Surgical Quality Council session features guest speaker Dr. Khara Sauro, who will present \"ERAS works, so why isn't it used? An implementation science approach.\"",
 "cost": "",
 "cats": []
 },
@@ -10519,6 +11245,17 @@
 "cats": []
 },
 {
+"uid": "20270609T124500Z-535861@events.ucalgary.ca",
+"title": "Surgical Quality Council Session",
+"start": "2027-06-09T06:45",
+"end": "2027-06-09T07:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/june-surgical-quality-council-session",
+"desc": "The June Surgical Quality Council session features guest speaker Dr. Jonathan Yip, who will provide an update from the Section of Otolaryngology-Head & Neck Surgery.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270610T143000Z-529322@events.ucalgary.ca",
 "title": "Mid-Career Accelerator (In-Person)",
 "start": "2027-06-10T08:30",
@@ -10526,6 +11263,17 @@
 "location": "",
 "url": "https://www.eventbrite.ca/e/mid-career-accelerator-in-person-tickets-2003969712355?aff=oddtdtcreator",
 "desc": "Do you see challenges in your workplace or community that need change but feel unsure how to make an impact? Are you frustrated by policies, inequities, or systemic barriers in your clinical or research environment that limit your ability to do your best work? Advocacy is a powerful tool that can transform frustration into action, reconnect you with purpose, and drive meaningful change. This training will equip you with the confidence, skills, and community needed to translate concern into meaningful, sustainable action. Join experienced advocates Dr. Fabreau and Dr. Coakley, for a two-part,…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270610T223000Z-535852@events.ucalgary.ca",
+"title": "Surgery Business Meeting",
+"start": "2027-06-10T16:30",
+"end": "2027-06-10T17:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/surgery/event/june-surgery-business-meeting",
+"desc": "Join us for the Department of Surgery Business Meeting, where department leadership will share updates on current activities and priorities. All faculty are encouraged to attend.",
 "cost": "",
 "cats": []
 },
@@ -10625,6 +11373,17 @@
 "location": "",
 "url": "https://workrooms.ucalgary.ca/event/4089103",
 "desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270622T193000Z-532175@events.ucalgary.ca",
+"title": "Inclusive Hiring for Academic Selection",
+"start": "2027-06-22T13:30",
+"end": "2027-06-22T15:00",
+"location": "Zoom",
+"url": "https://events.ucalgary.ca/people-and-culture/event/532175-inclusive-hiring-for-academic-selection",
+"desc": "All members of academic selection committees shall be required to participate in this session at least once every two years. This workshop provides academic selection committees with an overview of equitable and inclusive hiring, how to apply an EDI lens through the recruitment and selection process, implicit bias, and tools to mitigate bias.",
 "cost": "",
 "cats": []
 }

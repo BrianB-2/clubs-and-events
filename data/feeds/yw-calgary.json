@@ -1,6 +1,6 @@
 {
 "source": "yw-calgary",
-"fetched": "2026-12-23T11:25-06:00",
+"fetched": "2026-12-24T11:19-06:00",
 "events": [
 {
 "uid": "33355",
@@ -29,13 +29,13 @@
 ]
 },
 {
-"uid": "33359",
-"title": "Yoga for You (Little Ones Welcome)",
+"uid": "33374",
+"title": "Coffee & Playtime",
 "start": "2027-01-06T13:00",
 "end": "2027-01-06T14:30",
 "location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-7/",
-"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
+"url": "https://www.ywcalgary.ca/event/coffee-playtime-2/",
+"desc": "This session is all about building community. Come hang out in our space, enjoy a cup of coffee or tea. Connect with other caregivers and talk about the journey of raising children in today’s world.",
 "cost": "",
 "cats": [
 "Family Resource Network"
@@ -172,13 +172,13 @@
 ]
 },
 {
-"uid": "33374",
-"title": "Coffee & Playtime",
+"uid": "33388",
+"title": "Yoga for You (Little Ones Welcome)",
 "start": "2027-01-13T13:00",
 "end": "2027-01-13T14:30",
 "location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/coffee-playtime-2/",
-"desc": "This session is all about building community. Come hang out in our space, enjoy a cup of coffee or tea. Connect with other caregivers and talk about the journey of raising children in today’s world.",
+"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-8/",
+"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
 "cost": "",
 "cats": [
 "Family Resource Network"
@@ -341,13 +341,13 @@
 ]
 },
 {
-"uid": "33388",
-"title": "Yoga for You (Little Ones Welcome)",
+"uid": "33398",
+"title": "Birthday Celebration",
 "start": "2027-01-20T13:00",
 "end": "2027-01-20T14:30",
 "location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-8/",
-"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
+"url": "https://www.ywcalgary.ca/event/birthday-celebration-2/",
+"desc": "Celebrate children and parents with January birthdays – everyone is welcome to join!",
 "cost": "",
 "cats": [
 "Family Resource Network"
@@ -484,13 +484,13 @@
 ]
 },
 {
-"uid": "33398",
-"title": "Birthday Celebration",
+"uid": "33359",
+"title": "Yoga for You (Little Ones Welcome)",
 "start": "2027-01-27T13:00",
 "end": "2027-01-27T14:30",
 "location": "YW Family Resource Network, 1715 17 Ave SE, Calgary",
-"url": "https://www.ywcalgary.ca/event/birthday-celebration-2/",
-"desc": "Celebrate children and parents with January birthdays – everyone is welcome to join!",
+"url": "https://www.ywcalgary.ca/event/yoga-for-you-little-ones-welcome-7/",
+"desc": "Take some time to care for yourself with gentle yoga and mindful movement led by experienced yoga instructor Tracy. Bring your little one along (child-minding is provided) or come on your own. No previous yoga experience is needed.",
 "cost": "",
 "cats": [
 "Family Resource Network"
