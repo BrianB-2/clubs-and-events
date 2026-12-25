@@ -1,172 +1,7 @@
 {
 "source": "ucalgary",
-"fetched": "2026-12-24T11:19-06:00",
+"fetched": "2026-12-25T11:15-06:00",
 "events": [
-{
-"uid": "20261224T140000Z-533330@events.ucalgary.ca",
-"title": "CANCELED: Renal Rounds (Hybrid)",
-"start": "2026-12-24T08:00",
-"end": "2026-12-24T08:50",
-"location": "Theatre One, Health Sciences Centre, Foothills Campus",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/533330-renal-rounds-hybrid",
-"desc": "Rounds CancelledHappy Holidays!",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T180000Z-531942@events.ucalgary.ca",
-"title": "CANCELED: Hematology Rounds (Hybrid)",
-"start": "2026-12-24T12:00",
-"end": "2026-12-24T13:00",
-"location": "Rm. 214, Knowledge Exchange Centre, ACCC",
-"url": "https://events.ucalgary.ca/cumming/medicine/event/531942-hematology-rounds-hybrid",
-"desc": "No Rounds",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2026-12-24T13:30",
-"end": "2026-12-24T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2026-12-31T13:30",
-"end": "2026-12-31T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-01-07T13:30",
-"end": "2027-01-07T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-01-14T13:30",
-"end": "2027-01-14T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-01-21T13:30",
-"end": "2027-01-21T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-01-28T13:30",
-"end": "2027-01-28T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-02-04T13:30",
-"end": "2027-02-04T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-02-11T13:30",
-"end": "2027-02-11T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-02-18T13:30",
-"end": "2027-02-18T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-02-25T13:30",
-"end": "2027-02-25T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-03-04T13:30",
-"end": "2027-03-04T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-03-11T13:30",
-"end": "2027-03-11T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
-{
-"uid": "20261224T193000Z-526518@events.ucalgary.ca",
-"title": "Diagnostic Radiology - Resident Academic Half Day -",
-"start": "2027-03-18T13:30",
-"end": "2027-03-18T16:30",
-"location": "",
-"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
-"desc": "",
-"cost": "",
-"cats": []
-},
 {
 "uid": "20261225T060000Z-515664@events.ucalgary.ca",
 "title": "Holiday observance (University closure)",
@@ -1374,6 +1209,149 @@
 "location": "Rm. 214, Knowledge Exchange Centre, ACCC",
 "url": "https://events.ucalgary.ca/cumming/medicine/event/531943-hematology-rounds-hybrid",
 "desc": "No Rounds",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2026-12-31T13:30",
+"end": "2026-12-31T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-01-07T13:30",
+"end": "2027-01-07T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-01-14T13:30",
+"end": "2027-01-14T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-01-21T13:30",
+"end": "2027-01-21T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-01-28T13:30",
+"end": "2027-01-28T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-02-04T13:30",
+"end": "2027-02-04T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-02-11T13:30",
+"end": "2027-02-11T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-02-18T13:30",
+"end": "2027-02-18T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-02-25T13:30",
+"end": "2027-02-25T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-03-04T13:30",
+"end": "2027-03-04T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-03-11T13:30",
+"end": "2027-03-11T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-03-18T13:30",
+"end": "2027-03-18T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20261231T193000Z-526518@events.ucalgary.ca",
+"title": "Diagnostic Radiology - Resident Academic Half Day -",
+"start": "2027-03-25T13:30",
+"end": "2027-03-25T16:30",
+"location": "",
+"url": "https://events.ucalgary.ca/cumming/radiology/event/526518-diagnostic-radiology-resident-academic-half-day",
+"desc": "",
 "cost": "",
 "cats": []
 },
@@ -7824,6 +7802,17 @@
 "cats": []
 },
 {
+"uid": "20270202T170000Z-535938@events.ucalgary.ca",
+"title": "Systematic Reviews Workshop 1: Setting Yourself Up for Success [ONLINE]",
+"start": "2027-02-02T11:00",
+"end": "2027-02-02T13:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/event/4112754",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
+"cost": "",
+"cats": []
+},
+{
 "uid": "20270202T200000Z-534013@events.ucalgary.ca",
 "title": "Resume and Cover Letter Essentials",
 "start": "2027-02-02T14:00",
@@ -8132,17 +8121,6 @@
 "cats": []
 },
 {
-"uid": "20270208T160000Z-530178@events.ucalgary.ca",
-"title": "Search Strategies for Health and Social Science Reviews",
-"start": "2027-02-08T10:00",
-"end": "2027-02-08T11:00",
-"location": "",
-"url": "https://workrooms.ucalgary.ca/event/4089096",
-"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
-"cost": "",
-"cats": []
-},
-{
 "uid": "20270208T170000Z-532967@events.ucalgary.ca",
 "title": "Sexual and Gender Wellness Week Carnival",
 "start": "2027-02-08T11:00",
@@ -8183,6 +8161,17 @@
 "location": "",
 "url": "https://events.ucalgary.ca/taylor-institute/event/535106-building-feedback-fluency-helping-students-use",
 "desc": "Learners often get feedback that goes unread or never turns into action. This workshop looks at the instructor's part on both sides of that exchange- writing feedback that supports learning, and helping learners build the skills to understand it, and act on it. Participants will explore evidence-informed approaches to feedback design and practical ways to build feedback fluency into their courses. By the end of this workshop, participants will be able to:Write feedback for learners that is specific, actionable, and focused on learning Design activities that help learners interpret feedback…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270209T170000Z-535937@events.ucalgary.ca",
+"title": "Systematic Reviews Workshop 2: Developing Your Data Collection Strategy [ONLINE]",
+"start": "2027-02-09T11:00",
+"end": "2027-02-09T13:30",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/event/4112755",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 },
@@ -8634,6 +8623,17 @@
 "location": "HS 1405A",
 "url": "https://events.ucalgary.ca/libin/event/524960-research-update-seminar-series",
 "desc": "Join us for Research Update Seminar Series. This session features: TBD",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270216T170000Z-535936@events.ucalgary.ca",
+"title": "Systematic Reviews Workshop 3: The Next Steps: translating, tracking, reporting and study selection [ONLINE]",
+"start": "2027-02-16T11:00",
+"end": "2027-02-16T13:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/event/4112756",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 },
@@ -9503,6 +9503,17 @@
 "location": "Rose Room, 3rd floor, CWPH building",
 "url": "https://events.ucalgary.ca/obrien/event/534658-evidence-synthesis-consults",
 "desc": "O'Brien Institute LHS AcceleratorEvidence Synthesis ConsultsThinking about conducting an evidence synthesis?Not sure if you should be conducting a scoping review or systematic review - with or without a meta-analysis?Are you stuck and need help?The O'Brien Institute LHS Accelerator Evidence Synthesis Consultations offer support for researchers at any stage of their evidence synthesis project. Whether you're refining a research question, choosing a review methodology, figuring out where to start, or are stuck at a certain phase of your review, trained experts in evidence synthesis are here to…",
+"cost": "",
+"cats": []
+},
+{
+"uid": "20270310T180000Z-535918@events.ucalgary.ca",
+"title": "[ONLINE] Generative AI and Human Accountability in Classroom Assessment: Empowering Language Teachers",
+"start": "2027-03-10T12:00",
+"end": "2027-03-10T13:00",
+"location": "",
+"url": "https://workrooms.ucalgary.ca/calendar/lcr-workshops/empower-language",
+"desc": "Workshops for all libraries and units within Libraries & Cultural Resources at the University of Calgary.",
 "cost": "",
 "cats": []
 },

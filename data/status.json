@@ -4,9 +4,9 @@
   "city": "Calgary",
   "home": "https://data.calgary.ca/d/n625-9k5x",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "ok",
-  "last_success": "2026-12-24T11:19-06:00",
+  "last_success": "2026-12-25T11:15-06:00",
   "count": 16,
   "note": ""
  },
@@ -15,20 +15,20 @@
   "city": "Calgary",
   "home": "https://heritagepark.ca/events/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
-  "state": "ok",
+  "last_attempt": "2026-12-25T11:15-06:00",
+  "state": "failed",
   "last_success": "2026-12-24T11:19-06:00",
   "count": 43,
-  "note": ""
+  "note": "HTTPError: HTTP Error 403: Forbidden"
  },
  "yw-calgary": {
   "name": "YW Calgary",
   "city": "Calgary",
   "home": "https://www.ywcalgary.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "ok",
-  "last_success": "2026-12-24T11:19-06:00",
+  "last_success": "2026-12-25T11:15-06:00",
   "count": 47,
   "note": ""
  },
@@ -46,7 +46,7 @@
   "city": "Calgary",
   "home": "https://www.ticketmaster.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No key added yet",
   "count": 0
@@ -56,21 +56,21 @@
   "city": "Calgary",
   "home": "https://events.ucalgary.ca/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "ok",
   "note": "",
-  "last_success": "2026-12-24T11:19-06:00",
-  "count": 1035
+  "last_success": "2026-12-25T11:15-06:00",
+  "count": 1036
  },
  "nature-calgary": {
   "name": "Nature Calgary",
   "city": "Calgary",
   "home": "https://naturecalgary.com/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "ok",
-  "last_success": "2026-12-24T11:19-06:00",
-  "count": 1,
+  "last_success": "2026-12-25T11:15-06:00",
+  "count": 2,
   "note": ""
  },
  "ai-visit-calgary": {
@@ -78,7 +78,7 @@
   "city": "Calgary",
   "home": "https://www.visitcalgary.com/events",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No Gemini key added yet",
   "count": 0
@@ -88,7 +88,7 @@
   "city": "Calgary",
   "home": "https://www.calgary.ca/events.html",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No Gemini key added yet",
   "count": 0
@@ -98,7 +98,7 @@
   "city": "Calgary",
   "home": "https://calgarylibrary.ca/events-and-programs/",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No Gemini key added yet",
   "count": 0
@@ -108,7 +108,7 @@
   "city": "Calgary",
   "home": "https://www.artscommons.ca/whats-on",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No Gemini key added yet",
   "count": 0
@@ -118,7 +118,7 @@
   "city": "Calgary",
   "home": "https://www.studiobell.ca/whats-on",
   "enabled": true,
-  "last_attempt": "2026-12-24T11:19-06:00",
+  "last_attempt": "2026-12-25T11:15-06:00",
   "state": "not-set-up",
   "note": "No Gemini key added yet",
   "count": 0

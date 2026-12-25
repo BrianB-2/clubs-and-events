@@ -1,7 +1,22 @@
 {
 "source": "nature-calgary",
-"fetched": "2026-12-24T11:19-06:00",
+"fetched": "2026-12-25T11:15-06:00",
 "events": [
+{
+"uid": "21298",
+"title": "Inglewood Bird Sanctuary",
+"start": "2027-01-10T10:30",
+"end": "2027-01-10T12:00",
+"location": "Inglewood Bird Sanctuary, 2425 9 Ave SE, Calgary",
+"url": "https://naturecalgary.com/event/inglewood-bird-sanctuary-45/",
+"desc": "Inglewood Bird Sanctuary January 10, from 10:30 AM to 12:00 PM. This field trip is at the Inglewood Bird Sanctuary, 2425 – 9 Avenue SE. The paths are level and manageable by most. Indoor bathrooms are available on site. Please dress for the weather and have hiking boots with spikes available. The paths are not cleared all winter and the ice tends to remain, be slippery and not level. Leader John McFaul. Please meet in the parking lot. Register via alpglow@telus.net or by phone 403-289-9517.",
+"cost": "",
+"cats": [
+"Birding",
+"Field Trips",
+"Nature Calgary"
+]
+},
 {
 "uid": "21296",
 "title": "North Glenmore",
